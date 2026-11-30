@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Importar o XML de compra e vincular o produto ao fornecedor</title>
+</head>
+<body>
+<article>
+<h1>Importar o XML de compra e vincular o produto ao fornecedor</h1>
+<p>Em <strong>Notas Fiscais de Entrada</strong>, você importa o XML da nota fiscal eletrônica de compra (NF-e). No ERP da Olist, a importação relaciona os produtos da nota aos produtos já cadastrados e vincula o produto ao fornecedor da nota.</p>
+<p>Na importação, você pode informar marcadores e consultar as regras desse relacionamento.</p>
+<h2>Importante</h2>
+<ul>
+<li>O arquivo XML não deve ultrapassar 2Mb.</li>
+</ul>
+<h2>Instruções</h2>
+<ol>
+<li>Acesse <strong>Suprimentos &gt; Notas de Entrada</strong>.</li>
+<li>Clique em <strong>Ações</strong> e selecione <strong>Importar XML</strong>.</li>
+<li>Clique em <strong>Procurar arquivo</strong> e selecione o XML da NF-e de compra.</li>
+<li>Se quiser, preencha <strong>Marcadores</strong>. O campo é opcional. Separe os valores por vírgula ou tab.</li>
+<li>Clique em <strong>Importar</strong>. O ERP cria ou atualiza o vínculo entre o produto e o fornecedor da nota. Um vínculo que já existe não é duplicado.</li>
+</ol>
+<h2>Resultado</h2>
+<p>O produto aparece na aba de fornecedores do produto e no relatório de necessidade de compra.</p>
+<h2>Informações adicionais</h2>
+<h3>Ordem de relacionamento dos produtos</h3>
+<p>Na importação do XML, <strong>Regras de relacionamento</strong> mostra como os produtos da nota fiscal de compra são relacionados aos produtos já cadastrados. A ordem é:</p>
+<ol>
+<li>GTIN/EAN do produto</li>
+<li>Fornecedor + código no fabricante + descrição do produto</li>
+<li>Fornecedor + código no fabricante</li>
+<li>Código no fabricante + descrição do produto</li>
+</ol>
+<p>Se essas regras não encontrarem o produto, você pode selecionar <strong>Se não encontrar pelas regras acima, relacionar apenas pela descrição</strong> em <strong>Regras de relacionamento</strong>, antes de clicar em <strong>Importar</strong>.</p>
+</article>
+</body>
+</html>
