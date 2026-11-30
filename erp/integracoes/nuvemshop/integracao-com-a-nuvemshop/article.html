@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Integração com a Nuvemshop</title>
+</head>
+<body>
+<article>
+<h1>Integração com a Nuvemshop</h1>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Ter as naturezas de operação já cadastradas no ERP, para escolhê-las em <strong>Dados Fiscais</strong>.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Se aparecer <strong>Você não está logado na Nuvemshop</strong>, a conexão não segue só pelo nome. Abra o app <strong>Sistema ERP da Olist</strong> na loja de aplicativos da Nuvemshop e clique em <strong>Instalar aplicativo</strong>.</li>
+<li>Em <strong>Regras de Estoque</strong>, a empresa conectada não recebe dados. Os saldos dos depósitos dela ficam de fora.</li>
+<li>Com reserva de estoque habilitada, o lançamento automático ao salvar não é recomendado.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Conectar pela tela</h3>
+<ol>
+<li>
+<p>Acesse <strong>Início &gt; Integrações</strong>.</p>
+<p><img src="screenshots/61.png" alt="Lista de integrações com cards Nuvemshop" /></p>
+</li>
+<li>
+<p>Clique em <strong>Adicionar integração</strong>.</p>
+</li>
+<li>
+<p>No card <strong>Nuvemshop</strong>, categoria <strong>Plataforma de e-commerce</strong>, clique em <strong>instalar</strong>.</p>
+<p><img src="screenshots/62.png" alt="Card Nuvemshop no catálogo" /></p>
+</li>
+<li>
+<p>Em <strong>Nome da integração no ERP</strong>, mantenha <strong>Nuvemshop</strong> ou informe outro nome. O campo é opcional.</p>
+<p><img src="screenshots/63.png" alt="Conectar Integração com o nome padrão" /></p>
+<p><img src="screenshots/64.png" alt="Nome da integração preenchido" /></p>
+</li>
+<li>
+<p>Na seção <strong>Autenticação</strong>, clique em <strong>conectar com Nuvemshop</strong>. A tela <strong>Conectar Integração</strong> segue para a autenticação da loja.</p>
+</li>
+</ol>
+<h3>Instalar o aplicativo na loja da Nuvemshop</h3>
+<ol>
+<li>Na tela <strong>Conectar Integração</strong>, leia o aviso <strong>Você não está logado na Nuvemshop</strong>.</li>
+<li>Acesse o link <strong>Sistema ERP da Olist</strong> na loja de aplicativos da Nuvemshop.</li>
+<li>Clique em <strong>Instalar aplicativo</strong>. Esse é o caminho indicado na tela para autenticar a loja quando você não está logado na Nuvemshop.</li>
+</ol>
+<h3>Configurar pela tela de gerenciamento</h3>
+<ol>
+<li>
+<p>Acesse <strong>Início &gt; Integrações</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>gerenciar</strong> no card da integração <strong>Nuvemshop</strong>.</p>
+</li>
+<li>
+<p>Na aba <strong>Conexão</strong>, confira o nome da integração e o status <strong>conectada</strong>. Clique em <strong>salvar</strong> se alterar o nome.</p>
+<p><img src="screenshots/45.png" alt="Aba Conexão com status conectada" /></p>
+</li>
+</ol>
+<h4>Ajustar regras de estoque</h4>
+<p>Os campos desta tela são opcionais.</p>
+<ol>
+<li>
+<p>Em <strong>Produtos &gt; Regras de Estoque</strong>, em <strong>Atualizar estoque</strong>, escolha <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>.</p>
+<p><img src="screenshots/46.png" alt="Opções de atualização de estoque" /></p>
+</li>
+<li>
+<p>Selecione os depósitos. A empresa conectada não recebe dados, e os saldos desses depósitos ficam de fora.</p>
+<p><img src="screenshots/47.png" alt="Aviso sobre depósitos da empresa conectada" /></p>
+</li>
+<li>
+<p>Em <strong>Lançamento de estoque</strong>, escolha <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong>, <strong>Automático ao autorizar NF</strong>, <strong>Automático ao salvar NF</strong>, <strong>Automático ao salvar pedido</strong> ou <strong>Automático ao marcar enviado</strong>.</p>
+</li>
+<li>
+<p>Se quiser, preencha <strong>Identificador do depósito na Nuvemshop</strong> e <strong>Estoque de segurança</strong>.</p>
+<p><img src="screenshots/48.png" alt="Lançamento de estoque e estoque de segurança" /></p>
+</li>
+</ol>
+<h4>Definir preços</h4>
+<p>Os campos são opcionais.</p>
+<ol>
+<li>
+<p>Em <strong>Produtos &gt; Preços</strong>, em <strong>Regra de utilização de preços para o e-commerce</strong>, escolha <strong>Preço fixo</strong>, <strong>Conforme lista de preços</strong> ou <strong>Conforme regras de preço</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Conforme lista de preços</strong>, selecione <strong>Lista de preços utilizada nos produtos</strong>. Use uma lista já cadastrada no ERP.</p>
+</li>
+<li>
+<p>Em <strong>Conforme regras de preço</strong>, informe <strong>Percentual de acréscimo ou desconto</strong> com vírgula decimal e <strong>Forma para aplicar os valores adicionais</strong>. <strong>Base simples</strong> aplica o percentual sobre o preço do produto mais o frete. <strong>Base por dentro</strong> inclui o percentual na base, e os adicionais ficam maiores.</p>
+<p><img src="screenshots/51.png" alt="Preços com regras e base por dentro" /></p>
+</li>
+<li>
+<p>Clique em <strong>adicionar regra de preço e pesos</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Valor fixo</strong>, informe <strong>Para anúncios com preço até</strong> e <strong>Valor adicional</strong>, em reais com vírgula decimal. A tela mostra um teto calculado de adicional. Com preço até 150,00 e adicional 12,50, o teto exibido é R$ 134,99.</p>
+<p><img src="screenshots/58.png" alt="Modal de regra de preço em valor fixo" /></p>
+<p><img src="screenshots/59.png" alt="Valor fixo com teto calculado" /></p>
+</li>
+<li>
+<p>Em <strong>Por faixa de peso</strong>, use <strong>Definir um limite de preço máximo</strong> se quiser limitar o preço. Preencha <strong>De</strong> e <strong>Até</strong> em kg, com vírgula decimal, e <strong>Valor do frete</strong> em reais com vírgula decimal. Clique em <strong>adicionar nova regra</strong> para incluir outra faixa. Fechar o modal volta para <strong>Preços</strong> sem gravar.</p>
+<p><img src="screenshots/60.png" alt="Regra por faixa de peso" /></p>
+</li>
+</ol>
+<h4>Ajustar o fluxo de produtos</h4>
+<ol>
+<li>
+<p>Em <strong>Produtos &gt; Fluxo de Produtos</strong>, defina a importação de imagens, a atualização de SKU, o envio de imagens, o uso de variações como produto simples e o envio de categorias ao atualizar. A importação de imagens aceita <strong>como anexos</strong> ou <strong>URL externa</strong>. O envio de imagens aceita <strong>Apenas para novos</strong> ou <strong>Sim</strong>.</p>
+<p><img src="screenshots/52.png" alt="Fluxo de produtos" /></p>
+</li>
+</ol>
+<h4>Ajustar o fluxo de pedidos</h4>
+<ol>
+<li>
+<p>Em <strong>Pedidos &gt; Fluxo de Pedidos</strong>, ajuste sincronização, importação de frete, formatação de nomes, rastreamento, marcação de entregue, pagamento e intermediador. No pagamento, escolha <strong>Utilizar valor integrado (Recomendado)</strong> ou <strong>Não integrado</strong>. No intermediador, a opção <strong>Sem intermediador</strong> está disponível.</p>
+<p><img src="screenshots/54.png" alt="Fluxo de pedidos" /></p>
+</li>
+</ol>
+<h4>Definir dados fiscais</h4>
+<ol>
+<li>
+<p>Em <strong>Pedidos &gt; Dados Fiscais</strong>, escolha a emissão da NFe: <strong>Automático ao autorizar</strong> ou <strong>Manual</strong>.</p>
+</li>
+<li>
+<p>Selecione <strong>Natureza de operação de venda</strong> entre as naturezas já cadastradas no ERP.</p>
+</li>
+<li>
+<p>Se marcar <strong>ICMS</strong>, escolha a natureza para contribuintes.</p>
+<p><img src="screenshots/55.png" alt="Dados fiscais com ICMS" /></p>
+</li>
+</ol>
+<h4>Informar custos</h4>
+<ol>
+<li>
+<p>Em <strong>Pedidos &gt; Custos</strong>, informe <strong>Valor fixo (R$)</strong> e <strong>Taxa (%)</strong>, com vírgula decimal. Os campos são opcionais.</p>
+</li>
+<li>
+<p>Em <strong>Base de cálculo da comissão</strong>, escolha <strong>Total da venda</strong> ou <strong>Total da venda sem frete</strong>.</p>
+<p><img src="screenshots/56.png" alt="Custos do canal" /></p>
+</li>
+</ol>
+<h4>Escolher o modelo de etiqueta</h4>
+<ol>
+<li>
+<p>Em <strong>Pedidos &gt; Logística do canal</strong>, em <strong>Modelo de etiquetas para impressão</strong>, escolha <strong>PDF</strong> ou <strong>ZPL</strong>, conforme o método de impressão da sua operação.</p>
+<p><img src="screenshots/57.png" alt="Logística do canal com etiqueta em PDF" /></p>
+</li>
+</ol>
+<p>Em <strong>Mapeamentos</strong>, relacione <strong>Situações de Pedidos</strong>, <strong>Formas de Recebimento</strong>, <strong>Formas de Frete</strong> e <strong>Categorias</strong>.</p>
+<h3>Importar categorias do ecommerce</h3>
+<ol>
+<li>
+<p>Em <strong>gerenciar</strong>, abra <strong>Mapeamentos &gt; Categorias</strong>. A tabela tem <strong>Categoria no Sistema ERP</strong> e <strong>Código no E-commerce</strong>. O código é opcional.</p>
+<p><img src="screenshots/34.png" alt="Mapeamento de categorias" /></p>
+</li>
+<li>
+<p>Clique em <strong>importar categorias do e-commerce</strong> para trazer as categorias do canal.</p>
+</li>
+<li>
+<p>Para relacionar uma categoria na hora, busque no seletor e clique em <strong>Atribuir Categoria</strong>. Clique em <strong>Cancelar</strong> para sair sem atribuir.</p>
+</li>
+</ol>
+<h3>Relacionar forma de recebimento por código</h3>
+<ol>
+<li>
+<p>Em <strong>Mapeamentos &gt; Formas de Recebimento</strong>, se a lista estiver vazia, a tela informa que não há formas relacionadas. Use a opção de habilitar a importação, se quiser trazer as formas do canal.</p>
+</li>
+<li>
+<p>Abra o relacionamento da forma de recebimento.</p>
+</li>
+<li>
+<p>Escolha <strong>Informar código manualmente</strong> e digite o código em <strong>Código no E-commerce</strong>.</p>
+<p><img src="screenshots/44.png" alt="Código manual da forma de recebimento" /></p>
+</li>
+<li>
+<p>Clique em <strong>Selecionar</strong> ou em <strong>salvar</strong> para gravar o relacionamento.</p>
+</li>
+</ol>
+<h2>Resultado</h2>
+<p>Uma integração já conectada abre em <strong>gerenciar</strong> com o status <strong>conectada</strong> na aba <strong>Conexão</strong>. Na lista de <strong>Integrações</strong>, cards <strong>Nuvemshop</strong> ainda não conectados exibem <strong>NÃO CONECTADA</strong>.</p>
+<h2>Informações adicionais</h2>
+<ul>
+<li>As abas do gerenciar são <strong>Conexão</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Mapeamentos</strong>. Em <strong>Produtos</strong>: <strong>Regras de Estoque</strong>, <strong>Preços</strong> e <strong>Fluxo de Produtos</strong>. Em <strong>Pedidos</strong>: <strong>Fluxo de Pedidos</strong>, <strong>Dados Fiscais</strong>, <strong>Custos</strong> e <strong>Logística do canal</strong>.</li>
+<li>Situações do ecommerce já listadas no mapeamento: pending, authorized, voided, refunded, abandoned, cancelled, unpacked e shipped, além da situação de pronto para envio.</li>
+<li>Situações do ERP na lista: <strong>Em aberto</strong>, <strong>Faturado</strong>, <strong>Cancelado</strong>, <strong>Aprovado</strong>, <strong>Preparando envio</strong>, <strong>Enviado</strong>, <strong>Entregue</strong>, <strong>Pronto para envio</strong>, <strong>Dados incompletos</strong>, <strong>Não entregue</strong> e <strong>Em devolução</strong>. Em <strong>Situação no ERP</strong>, use uma situação já existente no ERP para o código do ecommerce.</li>
+</ul>
+</article>
+</body>
+</html>
