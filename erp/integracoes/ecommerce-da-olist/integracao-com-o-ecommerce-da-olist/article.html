@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Integração com o Ecommerce da Olist</title>
+</head>
+<body>
+<article>
+<h1>Integração com o Ecommerce da Olist</h1>
+<h2>Importante</h2>
+<ul>
+<li>Os campos visitados nesta configuração não são obrigatórios.</li>
+<li>Formas de envio, formas de frete, formas de recebimento, categorias financeiras, naturezas de operação, categorias e chaves de variação usadas nos seletores precisam já estar cadastradas no ERP.</li>
+<li>Depósitos exibidos como não habilitado ficam de fora da seleção, porque a empresa conectada não recebe os dados da integração.</li>
+<li>A autenticação com o Ecommerce da Olist é automática.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Instalar a integração</h3>
+<ol>
+<li>
+<p>Acesse <strong>Início &gt; Integrações</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>adicionar integração</strong>.</p>
+</li>
+<li>
+<p>Selecione <strong>Ecommerce da Olist</strong>, identificado como <strong>Plataforma de e-commerce</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>instalar</strong>.</p>
+<p><img src="screenshots/38.png" alt="Formulário de Conexão vazio, com Nome, Token e URL" /></p>
+</li>
+<li>
+<p>Preencha <strong>Nome</strong>, <strong>Token</strong> e <strong>URL</strong>. Em <strong>URL</strong>, informe o endereço de acesso à loja, como www.minhalojavirtual.com.br. A tela informa: você será autenticado automaticamente com Ecommerce da Olist.</p>
+<p><img src="screenshots/39.png" alt="Formulário de Conexão preenchido, com aviso de autenticação automática" /></p>
+</li>
+<li>
+<p>Clique em <strong>Conectar</strong>. A autenticação com o Ecommerce da Olist ocorre de forma automática.</p>
+</li>
+</ol>
+<h3>Conferir a conexão</h3>
+<ol>
+<li>
+<p>Em <strong>Início &gt; Integrações</strong>, no card <strong>Ecommerce da Olist</strong>, clique em <strong>gerenciar</strong>.</p>
+</li>
+<li>
+<p>Abra a aba <strong>Conexão</strong>.</p>
+</li>
+<li>
+<p>Confira o nome preenchido e o status <strong>conectada</strong>.</p>
+</li>
+<li>
+<p>Copie a URL de notificação e a URL de importação de pedidos.</p>
+</li>
+<li>
+<p>Abra a aba <strong>Outros</strong>. Nessa integração instalada, a aba não exibe campos.</p>
+<p><img src="screenshots/71.png" alt="Aba Outros sem campos adicionais" /></p>
+</li>
+</ol>
+<p>As outras abas são <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Mapeamentos</strong>.</p>
+<h3>Configurar produtos</h3>
+<ol>
+<li>Na integração instalada, abra a aba <strong>Produtos</strong>.</li>
+</ol>
+<h4>Regras de estoque</h4>
+<ol start="2">
+<li>
+<p>Em <strong>Atualizar estoque</strong>, escolha <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Depósitos</strong>, escolha <strong>Todos</strong>, <strong>Próprios</strong> ou um depósito já cadastrado.</p>
+</li>
+<li>
+<p>Em <strong>Lançamento saídas</strong>, escolha <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong> ou o lançamento automático ao autorizar a NF, ao salvar a NF, ao salvar o pedido ou ao marcar enviado.</p>
+</li>
+<li>
+<p>Marque ou desmarque <strong>Estoque de segurança</strong>.</p>
+<p><img src="screenshots/5.png" alt="Regras de estoque, com atualização de saldo, depósitos e lançamento de saídas" /></p>
+</li>
+</ol>
+<h4>Preços</h4>
+<ol start="6">
+<li>
+<p>Em <strong>Preço</strong>, escolha <strong>Preço fixo</strong>, <strong>Conforme lista</strong> ou <strong>Conforme regras</strong>. Em <strong>Conforme lista</strong>, use uma lista de preços já cadastrada.</p>
+<p><img src="screenshots/8.png" alt="Preço conforme regras, com percentual e adicional de frete" /></p>
+</li>
+<li>
+<p>Em <strong>Conforme regras</strong>, informe o percentual e o <strong>Adicional de frete</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>Adicionar regra de preço</strong>.</p>
+</li>
+<li>
+<p>Defina o adicional por valor fixo ou por faixa de peso. A forma de cálculo pode ser <strong>Base simples</strong> (base = preço + frete) ou <strong>Base por dentro</strong>. Na faixa de peso, a tela exibe um teto de frete associado ao limite da faixa.</p>
+<p><img src="screenshots/10.png" alt="Regra de preço com percentual e adicional de frete" /></p>
+</li>
+</ol>
+<h4>Fluxo do anúncio</h4>
+<ol start="10">
+<li>Em <strong>Enviar imagens</strong>, escolha <strong>Sim</strong> ou <strong>Apenas novos</strong>.</li>
+<li>Em <strong>Ao importar imagens</strong>, escolha <strong>Importar imagens como anexos</strong> ou <strong>Apenas URL externa</strong>.</li>
+<li>Marque ou desmarque <strong>atualizar Código (SKU)</strong>, <strong>Enviar dias preparação</strong>, <strong>Enviar descrição complementar</strong>, <strong>Criar com status ativo</strong> e <strong>Enviar imagem do pai como principal</strong>.</li>
+</ol>
+<p><img src="screenshots/14.png" alt="Fluxo de produtos, com imagens, SKU, descrição, status e imagem do pai" /></p>
+<ol start="13">
+<li>Clique em <strong>Salvar</strong> para gravar as regras de estoque, preço e anúncio.</li>
+</ol>
+<h3>Configurar pedidos</h3>
+<ol>
+<li>Abra a aba <strong>Pedidos</strong>.</li>
+<li>Em <strong>Fluxo</strong>, marque o que importar e como tratar cada item:</li>
+</ol>
+<ul>
+<li><strong>Importar frete</strong></li>
+<li><strong>Formatar nome contatos</strong></li>
+<li><strong>Sincronização automática</strong></li>
+<li><strong>Enviar rastreamento ao marcar enviado</strong></li>
+<li><strong>Importar bônus como desconto</strong></li>
+<li><strong>Importar vale-troca</strong></li>
+<li><strong>Marcar entregue</strong></li>
+</ul>
+<ol start="3">
+<li>
+<p>Em <strong>Brindes</strong>, escolha <strong>Preço de venda</strong> ou <strong>Valor zerado</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Observações</strong>, escolha <strong>Internas</strong> ou <strong>Externas</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Divergência entre NF e pagamento</strong>, escolha <strong>Utilizar valor de pagamento integrado (Recomendado)</strong> ou <strong>Considerar Não integrado</strong>.</p>
+<p><img src="screenshots/16.png" alt="Fluxo de pedidos, com importação, brindes, observações e divergência de pagamento" /></p>
+</li>
+<li>
+<p>Em <strong>Dados Fiscais</strong>, escolha a natureza de operação da venda em <strong>Natureza de venda</strong>.</p>
+</li>
+<li>
+<p>Se quiser outra natureza para contribuintes de ICMS, marque <strong>Natureza diferente para contribuintes de ICMS</strong> e escolha a natureza no segundo seletor.</p>
+<p><img src="screenshots/18.png" alt="Dados fiscais com natureza diferente para contribuintes de ICMS" /></p>
+</li>
+<li>
+<p>Clique em <strong>Salvar</strong> para gravar como os pedidos importados entram no ERP e qual natureza de operação usar.</p>
+</li>
+</ol>
+<h3>Mapear situações de pedidos</h3>
+<ol>
+<li>
+<p>Abra <strong>Mapeamentos &gt; Situações de Pedidos</strong>.</p>
+</li>
+<li>
+<p>Relacione cada situação recebida do ecommerce a uma <strong>Situação no ERP</strong>: <strong>Em aberto</strong>, <strong>Faturado</strong>, <strong>Cancelado</strong>, <strong>Aprovado</strong>, <strong>Preparando envio</strong>, <strong>Enviado</strong>, <strong>Entregue</strong>, <strong>Pronto para envio</strong>, <strong>Dados incompletos</strong>, <strong>Não entregue</strong> ou <strong>Em devolução</strong>.</p>
+<p><img src="screenshots/20.png" alt="Mapeamento de situações de pedidos" /></p>
+</li>
+<li>
+<p>Clique em <strong>adicionar situações padrão</strong> ou em <strong>adicionar mapeamento</strong> para incluir linhas.</p>
+</li>
+<li>
+<p>Marque ou desmarque <strong>retroceder situação</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>Salvar</strong> para o ERP usar a situação interna correspondente a cada situação da loja.</p>
+</li>
+</ol>
+<h3>Mapear formas de recebimento</h3>
+<ol>
+<li>
+<p>Abra <strong>Mapeamentos &gt; Formas de Recebimento</strong>.</p>
+</li>
+<li>
+<p>Marque ou desmarque <strong>Importar forma de recebimento nos pedidos</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Forma padrão</strong>, escolha <strong>Não definida</strong> ou uma forma já cadastrada, como <strong>Dinheiro</strong>, <strong>Cartão de crédito</strong>, <strong>Cartão de débito</strong>, <strong>Boleto</strong>, <strong>Depósito</strong>, <strong>Crediário</strong>, <strong>Vale-troca</strong> ou <strong>Pix</strong>. A conta pode ter outras formas.</p>
+</li>
+<li>
+<p>Em <strong>Categoria financeira padrão</strong>, escolha <strong>Selecione</strong> ou uma categoria financeira já cadastrada.</p>
+</li>
+<li>
+<p>Adicione uma linha, escolha a forma, o <strong>Meio</strong> (<strong>Banco</strong> ou <strong>Gateway</strong>), a conta e informe o código da integração.</p>
+<p><img src="screenshots/25.png" alt="Formas de recebimento com linha preenchida" /></p>
+</li>
+<li>
+<p>Clique em <strong>Salvar</strong> para os pedidos importados receberem a forma de recebimento e a categoria financeira mapeadas.</p>
+</li>
+</ol>
+<h3>Mapear formas de frete</h3>
+<ol>
+<li>
+<p>Abra <strong>Mapeamentos &gt; Formas de Frete</strong>. A tabela começa sem linhas, com as colunas <strong>Forma de envio</strong>, <strong>Forma de frete</strong> e <strong>Código na integração</strong>. O mapeamento faz o ERP preencher a forma de frete dos pedidos importados. Acesse o link <strong>vídeo explicativo</strong> se quiser ver a explicação da tela.</p>
+<p><img src="screenshots/74.png" alt="Formas de Frete sem linhas, com vídeo explicativo e Adicionar" /></p>
+</li>
+<li>
+<p>Clique em <strong>Adicionar</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Forma de envio</strong>, abra a busca, escolha um cadastro existente e clique em <strong>Confirmar</strong>. <strong>Cancelar</strong> fecha a busca sem escolher.</p>
+<p><img src="screenshots/75.png" alt="Busca de Forma de envio, com Confirmar e Cancelar" /></p>
+</li>
+<li>
+<p>Escolha a <strong>Forma de frete</strong> daquele cadastro.</p>
+</li>
+<li>
+<p>Informe o <strong>Código na integração</strong>.</p>
+<p><img src="screenshots/77.png" alt="Linha de frete com forma de envio, forma de frete e código" /></p>
+</li>
+<li>
+<p>Clique em <strong>Salvar</strong> para o ERP identificar a forma de frete dos pedidos importados.</p>
+</li>
+</ol>
+<h3>Mapear categorias</h3>
+<ol>
+<li>
+<p>Abra <strong>Mapeamentos &gt; Categorias</strong>.</p>
+</li>
+<li>
+<p>Para cada categoria do ERP, informe o <strong>Código da categoria no E-commerce</strong>.</p>
+<p><img src="screenshots/72.png" alt="Categorias do ERP e código no ecommerce" /></p>
+</li>
+<li>
+<p>Clique em <strong>Salvar</strong> para associar cada categoria do ERP a um código da loja.</p>
+</li>
+</ol>
+<h3>Mapear variações</h3>
+<ol>
+<li>
+<p>Abra <strong>Mapeamentos &gt; Variações</strong>.</p>
+</li>
+<li>
+<p>Aguarde o fim da mensagem <strong>Carregando variações do e-commerce</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Chave no e-commerce</strong>, escolha <strong>Cor</strong>, <strong>Origem</strong> ou <strong>Tamanho</strong> para a chave do ERP. Enquanto a chave não é escolhida, <strong>Valor no e-commerce</strong> só oferece <strong>Selecione</strong>.</p>
+<p><img src="screenshots/73.png" alt="Variações com chave, valores e Relacionar valores pelo nome" /></p>
+</li>
+<li>
+<p>Relacione os valores do ERP aos valores da loja.</p>
+</li>
+<li>
+<p>Se quiser, clique em <strong>Relacionar valores pelo nome</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>Salvar</strong> para as variações do ERP corresponderem a <strong>Cor</strong>, <strong>Origem</strong> ou <strong>Tamanho</strong> da loja.</p>
+</li>
+</ol>
+<h2>Resultado</h2>
+<p>Na integração já instalada, a aba <strong>Conexão</strong> mostra o nome preenchido e o status <strong>conectada</strong>, com as URLs de notificação e de importação de pedidos. Estoque, preços, pedidos e mapeamentos passam a valer no ERP depois de <strong>Salvar</strong>.</p>
+<h2>Informações adicionais</h2>
+<ul>
+<li>A aba <strong>Outros</strong> da integração já instalada não apresenta configurações.</li>
+<li>No adicional de frete por faixa, a tela mostra um teto de frete ligado ao limite da faixa.</li>
+</ul>
+</article>
+</body>
+</html>
