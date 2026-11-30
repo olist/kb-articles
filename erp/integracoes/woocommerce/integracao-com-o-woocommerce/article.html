@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Integração com o WooCommerce</title>
+</head>
+<body>
+<article>
+<h1>Integração com o WooCommerce</h1>
+<p>A integração com o WooCommerce liga a loja virtual ao ERP da Olist para importar pedidos e produtos da loja. Na conexão, você informa o nome da integração, a URL da loja, a Consumer Key, o Consumer secret e a versão do WooCommerce.</p>
+<p>O formulário mostra como gerar as chaves na loja e deixar os links Restful. A versão escolhida define se o mapeamento de categorias e o webhook de pedidos ficam disponíveis. A integração fica em <strong>Início &gt; Integrações</strong>, no card <strong>WooCommerce</strong>.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Ter uma loja WooCommerce compatível com a versão 2.2 ou superior.</li>
+<li>Ter permissão na loja para gerar a API key no perfil.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Para a API REST funcionar, os links da loja precisam ser Restful. Em <strong>Settings &gt; Permalink</strong>, troque para <strong>Day and name</strong>.</li>
+<li>A opção <strong>2.2+</strong> vem selecionada. Com ela, o mapeamento de categorias não é suportado e o webhook de pedidos não é permitido.</li>
+<li>A opção <strong>3.0+</strong> libera o mapeamento de categorias e o webhook de pedidos.</li>
+<li>Nenhum campo da conexão é obrigatório.</li>
+</ul>
+<h2>Instruções</h2>
+<ol>
+<li>Na loja, acesse <strong>Users &gt; Your Profile</strong>.</li>
+<li>Marque <strong>Generate API Key</strong> e clique em <strong>Update Profile</strong>.</li>
+<li>Copie a Consumer Key e o Consumer secret.</li>
+<li>Em <strong>Settings &gt; Permalink</strong>, troque para <strong>Day and name</strong>.</li>
+<li>No ERP, acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>Em <strong>Adicionar integração</strong>, na categoria <strong>Plataformas de e-commerce</strong>, localize o card <strong>WooCommerce</strong> e clique em <strong>instalar</strong>.</li>
+<li>Na tela <strong>Integração com WooCommerce</strong>, preencha <strong>Nome da integração no ERP</strong>.</li>
+<li>Preencha <strong>URL da loja</strong> com a URL de acesso à loja, com protocolo, no formato https://www.minhalojavirtual.com.br.</li>
+<li>Preencha <strong>Consumer Key</strong> com o valor copiado da loja depois de <strong>Generate API Key</strong>.</li>
+<li>Preencha <strong>Consumer secret</strong> com o valor copiado junto com a Consumer Key.</li>
+<li>Em <strong>Versão do WooCommerce</strong>, mantenha <strong>2.2+</strong> ou selecione <strong>3.0+</strong>.</li>
+</ol>
+<p><img src="screenshots/9.png" alt="Formulário de conexão preenchido com a versão 2.2+ selecionada" /></p>
+<ol start="12">
+<li>Se precisar, abra <strong>Tutorial para geração de chaves WooCommerce</strong> ou acesse o link <strong>Acesse a ajuda sobre a integração</strong>.</li>
+<li>Clique em <strong>conectar com WooCommerce</strong> para concluir a autenticação da loja.</li>
+</ol>
+<h2>Informações adicionais</h2>
+<h3>A versão 2.2+ não libera categorias nem webhook de pedidos</h3>
+<ul>
+<li>Em <strong>Categorias</strong>, em <strong>Mapeamentos</strong>, a tela mostra o aviso <strong>Versão não suportada</strong> e o texto <strong>A versão selecionada do WooCommerce não suporta o mapeamento de categorias</strong>.</li>
+<li>O webhook de pedidos não é permitido.</li>
+</ul>
+<h3>A versão 3.0+ libera categorias e webhook de pedidos</h3>
+<ul>
+<li>O mapeamento de categorias fica disponível.</li>
+<li>O webhook de pedidos fica permitido.</li>
+</ul>
+</article>
+</body>
+</html>
