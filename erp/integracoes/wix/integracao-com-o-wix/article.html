@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Integração com o Wix</title>
+</head>
+<body>
+<article>
+<h1>Integração com o Wix</h1>
+<p>A integração com o Wix conecta a loja desse canal ao ERP da Olist. Com ela, você nomeia a conexão, autentica a loja e define como produtos, estoque, preços, imagens, pedidos, dados fiscais e mapeamentos de situações, recebimentos, frete e categorias serão tratados.</p>
+<p>A conexão nova começa em <strong>Início &gt; Integrações &gt; Adicionar integração</strong>. Uma integração já conectada é ajustada em <strong>gerenciar</strong>.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Conta no Wix, para concluir a autenticação.</li>
+<li>Integração Wix já conectada, para usar as abas de configuração.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Listas de preços, naturezas de operação, categorias financeiras, formas de envio e a árvore de categorias usadas nos mapeamentos precisam já estar cadastradas na conta. A tela não cria esses cadastros. No modal de categorias, a lista é a da loja Wix.</li>
+<li>Depósitos de uma empresa conectada que não recebe dados ficam de fora da tabela de estoque.</li>
+<li>Se a conta usa reserva de estoque, evite o lançamento automático de estoque ao salvar.</li>
+<li>Os campos destas telas não são obrigatórios.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Conectar a loja</h3>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>Clique em <strong>Adicionar integração</strong>.</li>
+<li>Busque Wix.
+<img src="screenshots/33.png" alt="Catálogo de adicionar integração filtrado por Wix, com instalar" /></li>
+<li>Clique em <strong>instalar</strong>.
+<img src="screenshots/34.png" alt="Tela Conectar Integração com o nome pré-preenchido" /></li>
+<li>Em <strong>Nome da integração no ERP</strong>, informe o nome usado no ERP. O campo já vem preenchido com Wix.
+<img src="screenshots/35.png" alt="Nome da integração preenchido como Loja Exemplo Wix" /></li>
+<li>Se precisar de orientação antes de autenticar, acesse o link <strong>Acesse a ajuda sobre a integração</strong>. O artigo abre em uma nova aba.</li>
+<li>Clique em <strong>conectar com Wix</strong>. Você sai do ERP e segue para a autenticação padrão do Wix.</li>
+</ol>
+<h3>Configurar a integração conectada</h3>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong> e localize o card Wix.
+<img src="screenshots/1.png" alt="Card Wix em Minhas Integrações, com gerenciar" /></li>
+<li>Clique em <strong>gerenciar</strong>. A tela <strong>Integração com Wix</strong> abre na aba <strong>Conexão</strong>, com status conectada. Confira <strong>Nome da integração no ERP</strong>. As abas são <strong>Conexão</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Mapeamentos</strong>.
+<img src="screenshots/2.png" alt="Aba Conexão com status conectada e nome da integração" /></li>
+</ol>
+<h4>Estoque</h4>
+<ol start="3">
+<li>Abra <strong>Produtos &gt; Regras de Estoque</strong>. Em <strong>Atualizar estoque</strong>, escolha <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>. Inclua os depósitos que entram no envio ou use <strong>Todos Próprios</strong>.
+<img src="screenshots/3.png" alt="Regras de estoque com atualização de saldo e depósitos" /></li>
+<li>Em <strong>Lançamento de estoque para saídas</strong>, escolha <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong>, <strong>Automático ao autorizar a nota fiscal</strong>, <strong>Automático ao salvar a nota fiscal</strong>, <strong>Automático ao salvar o pedido</strong> ou <strong>Automático ao marcar pedido como enviado</strong>. Marque <strong>Utilizar estoque de segurança</strong> se quiser usar esse saldo.
+<img src="screenshots/4.png" alt="Lançamento de estoque para saídas e estoque de segurança" /></li>
+</ol>
+<h4>Preços</h4>
+<ol start="5">
+<li>Em <strong>Preços</strong>, escolha <strong>Preço fixo</strong>, <strong>Conforme lista de preços</strong> ou <strong>Conforme regras de preço</strong>.
+<img src="screenshots/5.png" alt="Preços com lista ou regras de preço" /></li>
+<li>Em <strong>Conforme lista de preços</strong>, escolha <strong>Lista de preços utilizada nos produtos</strong> entre <strong>Selecione</strong> e as listas da conta.</li>
+<li>Em <strong>Conforme regras de preço</strong>, informe <strong>Percentual de acréscimo ou desconto</strong> e <strong>Adicional de frete</strong>. Em <strong>Forma para aplicar os valores adicionais</strong>, escolha <strong>Base simples</strong> ou <strong>Base por dentro</strong>.
+<img src="screenshots/7.png" alt="Regras de preço com percentual, adicional de frete e forma de aplicação" /></li>
+<li>Clique em <strong>Adicionar regra de preço e pesos</strong>. No modo <strong>Valor fixo</strong>, informe <strong>Para anúncios com preço até</strong> e <strong>Valor adicional</strong>.
+<img src="screenshots/8.png" alt="Modal de regra de preço no modo Valor fixo" /></li>
+<li>No modo <strong>Por faixa de peso</strong>, marque <strong>Definir um limite de preço máximo</strong> se quiser limitar o preço. Preencha <strong>De</strong> e <strong>Até</strong> em kg e <strong>Valor do frete</strong>. Use <strong>adicionar nova regra</strong> para outra faixa.
+<img src="screenshots/9.png" alt="Modal por faixa de peso com limite e tabela de frete" />
+<img src="screenshots/10.png" alt="Faixa de peso preenchida no modal" /></li>
+<li>Clique em <strong>Salvar</strong> no modal para gravar a regra. <strong>Cancelar</strong> fecha sem aplicar.</li>
+</ol>
+<h4>Imagens</h4>
+<ol start="11">
+<li>Em <strong>Fluxo de Produtos</strong>, em <strong>Ao importar produtos</strong>, escolha <strong>Importar imagens como anexos</strong> ou <strong>Apenas importar a URL externa das imagens</strong>. Em <strong>Enviar imagens dos produtos ao sincronizar</strong>, escolha <strong>Sim</strong> ou <strong>Apenas para novos produtos</strong>.
+<img src="screenshots/11.png" alt="Fluxo de produtos com opções de importar e enviar imagens" /></li>
+</ol>
+<h4>Pedidos</h4>
+<ol start="12">
+<li>Abra <strong>Pedidos &gt; Fluxo de Pedidos</strong>. Ajuste <strong>Sincronização automática de pedidos</strong>, <strong>Interpretador de endereços não estruturados</strong>, <strong>Considerar taxas adicionais nas despesas</strong> e <strong>Enviar rastreamento ao marcar enviado</strong>.</li>
+<li>Em <strong>Completar endereço a partir do CEP</strong>, escolha <strong>Não</strong>, <strong>Apenas se bairro não está informado</strong> ou <strong>Sempre</strong>.</li>
+<li>Em <strong>Intermediador</strong>, o valor exibido é <strong>Sem intermediador</strong>.</li>
+<li>Na divergência de pagamento, escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>.
+<img src="screenshots/12.png" alt="Fluxo de pedidos com sincronização, endereço, taxas e rastreamento" /></li>
+</ol>
+<h4>Dados fiscais</h4>
+<ol start="16">
+<li>Em <strong>Dados Fiscais</strong>, escolha <strong>Natureza de operação para venda</strong>. Ela é a natureza padrão dos pedidos importados. As opções são as naturezas da conta.
+<img src="screenshots/14.png" alt="Dados fiscais com natureza de venda e opção de contribuinte do ICMS" /></li>
+<li>Marque <strong>Definir natureza de operação diferente para destinatários contribuintes do ICMS</strong> se o pedido de contribuinte precisar de outra natureza. Escolha <strong>Natureza de operação de venda para destinatários contribuintes do ICMS</strong>. O ERP identifica o contribuinte e aplica a natureza escolhida.
+<img src="screenshots/15.png" alt="Segunda natureza de operação revelada para contribuintes do ICMS" /></li>
+<li>Clique em <strong>Salvar</strong>.</li>
+</ol>
+<h3>Mapear formas de recebimento e de frete</h3>
+<ol>
+<li>Na integração já conectada, acesse <strong>Início &gt; Integrações</strong>, clique em <strong>gerenciar</strong> e abra <strong>Mapeamentos &gt; Formas de Recebimento</strong>.
+<img src="screenshots/18.png" alt="Formas de recebimento com a importação desmarcada" /></li>
+<li>Marque <strong>Importar forma de recebimento nos pedidos</strong>. A tela também oferece um vídeo explicativo.</li>
+<li>Escolha <strong>Forma de recebimento padrão</strong> e <strong>Categoria financeira padrão dos pedidos</strong>. A forma padrão inclui <strong>Não definida</strong>, <strong>Dinheiro</strong>, <strong>Cartão de crédito</strong>, <strong>Cartão de débito</strong>, <strong>Boleto</strong>, <strong>Depósito</strong>, <strong>Crediário</strong>, <strong>Vale-troca</strong> e <strong>Pix</strong>, além das formas já cadastradas na conta. A categoria usa as categorias financeiras da conta.
+<img src="screenshots/19.png" alt="Importação de recebimento habilitada, com padrões e tabela" /></li>
+<li>Clique em <strong>Adicionar forma de recebimento</strong>. Na linha, escolha <strong>Forma de recebimento</strong>. O meio de recebimento não é digitado nessa tabela.</li>
+<li>No link da coluna <strong>Código na integração</strong>, abra <strong>Relacionar forma de recebimento</strong>.
+<img src="screenshots/20.png" alt="Modal relacionar forma de recebimento em buscar por pedido" /></li>
+<li>Use <strong>Buscar por pedido</strong>: informe <strong>Identificador do pedido na integração</strong> e clique em <strong>buscar</strong>. Ou clique em <strong>Informar código manualmente</strong>, digite o código e clique em <strong>Selecionar</strong>. <strong>Voltar</strong> retorna à busca. <strong>Cancelar</strong> fecha sem aplicar o código.
+<img src="screenshots/22.png" alt="Código manual no modal de forma de recebimento" /></li>
+<li>Abra <strong>Mapeamentos &gt; Formas de Frete</strong>. O mapeamento preenche o frete nos pedidos importados. A tela também oferece um vídeo explicativo.</li>
+<li>Na tabela <strong>Forma de envio</strong>, <strong>Forma de frete</strong> e <strong>Código na integração</strong>, escolha a forma de envio e a forma de frete da conta.</li>
+<li>Abra o código e use <strong>Relacionar forma de frete</strong>, do mesmo modo: <strong>Buscar por pedido</strong> ou <strong>Informar código manualmente</strong>. Clique em <strong>Selecionar</strong> para aplicar o código.</li>
+<li>Clique em <strong>Salvar</strong> em <strong>Formas de Recebimento</strong> e em <strong>Formas de Frete</strong>.</li>
+</ol>
+<h3>Mapear situações de pedidos e categorias</h3>
+<ol>
+<li>Na integração já conectada, acesse <strong>Início &gt; Integrações</strong>, clique em <strong>gerenciar</strong> e abra <strong>Mapeamentos &gt; Situações de Pedidos</strong>. O mapeamento liga os códigos de situação do canal às situações do ERP. A tela oferece <strong>Adicionar situações padrão</strong>.
+<img src="screenshots/16.png" alt="Situações de pedidos com tabela e adicionar mapeamento" /></li>
+<li>Marque <strong>Permite retroceder situação dos pedidos na sincronização de situações</strong> se a sincronização puder voltar a situação do pedido.</li>
+<li>Clique em <strong>Adicionar mapeamento de situação</strong>. Informe <strong>Código da situação no E-commerce</strong> e escolha <strong>Situação no Sistema ERP</strong>: <strong>Em aberto</strong>, <strong>Faturado</strong>, <strong>Cancelado</strong>, <strong>Aprovado</strong>, <strong>Preparando envio</strong>, <strong>Enviado</strong>, <strong>Entregue</strong>, <strong>Pronto para envio</strong>, <strong>Dados incompletos</strong>, <strong>Não entregue</strong> ou <strong>Em devolução</strong>.
+<img src="screenshots/17.png" alt="Linha de situação com código e situação Em aberto" /></li>
+<li>Clique em <strong>Salvar</strong> em <strong>Situações de Pedidos</strong>.</li>
+<li>Abra <strong>Mapeamentos &gt; Categorias</strong>. A tabela lista <strong>Categoria no Sistema ERP</strong> e <strong>Código da categoria no E-commerce</strong>.
+<img src="screenshots/30.png" alt="Tabela de categorias com link para o código no canal" /></li>
+<li>Clique no link da linha. No modal <strong>Categorias</strong>, use <strong>Pesquise a categoria ou selecione abaixo</strong> e selecione a categoria da loja Wix.
+<img src="screenshots/31.png" alt="Modal de categorias antes de atribuir" />
+<img src="screenshots/32.png" alt="Categoria da loja selecionada no modal" /></li>
+<li>Clique em <strong>Atribuir Categoria</strong>. <strong>Cancelar</strong> fecha sem atribuir. Em seguida, clique em <strong>Salvar</strong> em <strong>Categorias</strong>.</li>
+</ol>
+<h2>Resultado</h2>
+<p>A integração conectada aparece em <strong>Início &gt; Integrações</strong>, no card Wix, com a ação <strong>gerenciar</strong>. Ao abrir, a tela <strong>Integração com Wix</strong> inicia na aba <strong>Conexão</strong>, com status conectada.</p>
+<h2>Informações adicionais</h2>
+<ul>
+<li>O link <strong>Acesse a ajuda sobre a integração</strong> abre o artigo de configurações e utilização do Wix em uma nova aba.</li>
+<li><strong>Formas de Recebimento</strong> e <strong>Formas de Frete</strong> oferecem um vídeo explicativo na própria tela.</li>
+<li>Cada área de <strong>Mapeamentos</strong> tem o botão <strong>Salvar</strong>.</li>
+</ul>
+</article>
+</body>
+</html>
