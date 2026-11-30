@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Integração com a Shopify</title>
+</head>
+<body>
+<article>
+<h1>Integração com a Shopify</h1>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Tenha na conta os registros que serão escolhidos na integração: natureza de operação, forma de recebimento, categoria financeira, frete, depósito e lista de preços.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Nenhum campo destas abas é obrigatório.</li>
+<li>Para a loja trocar dados com o ERP, a aba <strong>Conexão</strong> precisa estar conectada à Shopify. Na instalação, a tela avisa quando ainda não há conexão.</li>
+<li>Em <strong>Custos</strong>, <strong>Valor fixo (R$)</strong> e <strong>Taxa (%)</strong> são alternativas, separadas por ou.</li>
+<li>A comissão é a cobrada pelos pedidos criados diretamente na plataforma. Ela entra no módulo de custos do ecommerce, junto dos custos da integração e dos custos de cada canal.</li>
+<li>A base de cálculo da comissão só oferece <strong>Total da venda</strong> e <strong>Total da venda sem frete</strong>.</li>
+<li>Se o ERP identificar divergência entre nota fiscal e pagamento integrado na opção recomendada, o pagamento será considerado como não integrado.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Instalar a integração</h3>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>Adicione uma integração, escolha <strong>Shopify</strong> e instale.</li>
+<li>Na aba <strong>Conexão</strong>, confira <strong>Nome da integração no ERP</strong>. O campo é opcional e pode vir preenchido como Shopify.</li>
+<li>Se a loja ainda não estiver vinculada, leia o aviso <strong>Você não está conectado na Shopify</strong> e acesse o link <strong>Acesse a ajuda sobre a integração</strong>. A integração fica instalada, com a aba <strong>Conexão</strong> pronta para vincular a loja.</li>
+</ol>
+<h3>Ajustar as regras no gerenciamento</h3>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>Localize o card <strong>Shopify</strong> e clique em <strong>gerenciar</strong>.</li>
+<li>Na aba <strong>Conexão</strong>, confira <strong>Nome da integração no ERP</strong>. Com a loja vinculada, a tela indica <strong>conectada</strong> e oferece <strong>gerenciar</strong>.</li>
+</ol>
+<h4>Produtos</h4>
+<ol start="4">
+<li>Abra <strong>Regras de Estoque</strong>, <strong>Preços</strong> e <strong>Fluxo de Produtos</strong> e ajuste os campos:
+<ul>
+<li><strong>Atualizar estoque</strong>: <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>.</li>
+<li><strong>Lançamento de estoque para saídas</strong>: <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong>, <strong>Automático ao autorizar a nota fiscal</strong>, <strong>Automático ao salvar a nota fiscal</strong>, <strong>Automático ao salvar o pedido</strong> ou <strong>Automático ao marcar pedido como enviado</strong>.</li>
+<li><strong>Utilizar estoque de segurança</strong>.</li>
+<li><strong>Forma para aplicar valores adicionais</strong>.</li>
+<li><strong>Ao importar produtos</strong>: imagens como anexos ou apenas como URL externa.</li>
+<li><strong>Enviar imagens ao sincronizar</strong>: <strong>Apenas para novos produtos</strong> ou <strong>Sim</strong>.</li>
+<li><strong>Na importação, ao atualizar produto, atualizar Código (SKU)</strong>.</li>
+<li><strong>Enviar descrição complementar na sincronização</strong>.</li>
+</ul>
+</li>
+</ol>
+<h4>Pedidos</h4>
+<ol start="5">
+<li>
+<p>Abra <strong>Fluxo de Pedidos</strong> e defina:</p>
+<ul>
+<li><strong>Sincronização automática de pedidos</strong>.</li>
+<li><strong>Importar valor do frete nos pedidos</strong>.</li>
+<li><strong>Formatar nome dos contatos no recebimento dos pedidos</strong>.</li>
+<li><strong>Utiliza Interpretador de endereços não estruturados para tratar os endereços</strong>.</li>
+<li><strong>Completar endereço do cliente a partir do CEP na importação de pedidos</strong>: <strong>Não</strong>, <strong>Apenas se bairro não está informado</strong> ou <strong>Sempre</strong>.</li>
+<li><strong>Configuração para obter endereço</strong>: o endereço é montado de quatro formas a partir de Address 1 e Address 2. Uma delas é Address 1 (Rua + Número + Bairro) e Address 2 (Complemento).</li>
+<li><strong>Separar pedido por location</strong>.</li>
+<li><strong>Enviar rastreamento ao alterar a situação no ERP para enviado</strong>.</li>
+<li><strong>Marcar pedido como entregue ao alterar a situação no ERP</strong>.</li>
+<li><strong>Defina como processar valores diferentes entre nota fiscal e pagamento integrado</strong>: <strong>Utilizar valor de pagamento integrado enviado pelo canal de venda (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>.</li>
+</ul>
+</li>
+<li>
+<p>Abra <strong>Dados Fiscais</strong> e escolha <strong>Natureza de operação para venda</strong> entre as naturezas já cadastradas. Ela define a natureza padrão dos pedidos importados.</p>
+</li>
+<li>
+<p>Marque <strong>Definir natureza de operação diferente para destinatários contribuintes do ICMS</strong> se esses destinatários devem usar outra natureza. Escolha <strong>Natureza de operação de venda para destinatários contribuintes do ICMS</strong>. O ERP identifica se o cliente é contribuinte e aplica a natureza selecionada.</p>
+<p><img src="screenshots/145.png" alt="Dados fiscais da integração Shopify, com natureza de venda e opção para contribuintes do ICMS" /></p>
+</li>
+<li>
+<p>Abra <strong>Custos</strong> e informe a comissão da loja virtual em <strong>Valor fixo (R$)</strong> ou em <strong>Taxa (%)</strong>. Use reais ou percentual com vírgula decimal. Selecione <strong>Base de cálculo da comissão</strong>: <strong>Total da venda</strong> ou <strong>Total da venda sem frete</strong>.</p>
+<p><img src="screenshots/146.png" alt="Custos da integração Shopify, com valor fixo, taxa e base de cálculo da comissão" /></p>
+</li>
+</ol>
+<h4>Mapeamentos</h4>
+<ol start="9">
+<li>Abra <strong>Situações de Pedidos</strong>, <strong>Formas de Recebimento</strong> e <strong>Formas de Frete</strong>.</li>
+<li>Relacione os códigos da Shopify aos cadastros do ERP. Adicione situações padrão, um novo mapeamento de situação ou linhas de <strong>Código na integração</strong>. O código é o da situação, do recebimento ou do frete na Shopify.</li>
+<li>Em situações, escolha entre <strong>Em aberto</strong>, <strong>Faturado</strong>, <strong>Cancelado</strong>, <strong>Aprovado</strong>, <strong>Preparando envio</strong>, <strong>Enviado</strong>, <strong>Entregue</strong>, <strong>Pronto para envio</strong>, <strong>Dados incompletos</strong>, <strong>Não entregue</strong> e <strong>Em devolução</strong>.</li>
+<li>Defina também <strong>Permite retroceder situação dos pedidos na sincronização de situações</strong>, <strong>Importar forma de recebimento nos pedidos</strong>, <strong>Forma de recebimento padrão</strong> e <strong>Categoria financeira padrão dos pedidos</strong>. A categoria é uma categoria já cadastrada.</li>
+</ol>
+<h4>Outros</h4>
+<ol start="13">
+<li>Abra <strong>Configurações Adicionais</strong>.</li>
+<li>Em <strong>Campo para obter CPF/CNPJ</strong>, informe o nome do campo na Shopify de onde o ERP lê o documento. Não informe o número do documento. Ajuste também as opções de atributos do pedido.</li>
+<li>Clique em <strong>Salvar</strong> no rodapé para gravar as regras da integração.</li>
+</ol>
+<h2>Resultado</h2>
+<p>Sem vínculo, a aba <strong>Conexão</strong> exibe <strong>Você não está conectado na Shopify</strong> e o link <strong>Acesse a ajuda sobre a integração</strong>. Com a loja vinculada, a aba indica <strong>conectada</strong> e oferece <strong>gerenciar</strong>. Cada aba troca as regras sem sair da integração Shopify.</p>
+<h2>Informações adicionais</h2>
+<ul>
+<li>Os códigos de situação do ecommerce são relacionados às situações do ERP.</li>
+<li>O mapeamento de <strong>Formas de Recebimento</strong> define o preenchimento da forma de recebimento nos pedidos importados. A ajuda dessa seção inclui um vídeo explicativo.</li>
+</ul>
+</article>
+</body>
+</html>
