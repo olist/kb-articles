@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Integração com a Tray</title>
+</head>
+<body>
+<article>
+<h1>Integração com a Tray</h1>
+<p>A integração com a Tray conecta a loja virtual ao ERP da Olist para sincronizar produtos, preços, estoque e pedidos.</p>
+<p>Você informa o nome da integração e o endereço da loja, segue para a autenticação do marketplace e, com a integração instalada, define regras, mapeamentos, status e canais de venda. O caminho fica em <strong>Início &gt; Integrações</strong>.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Tenha o endereço da loja na Tray para o campo <strong>Endereço do site</strong>.</li>
+<li>Para revisar a conexão, configurar regras, mapear dados e adicionar canais, a integração Tray já precisa estar instalada.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Os campos da conexão, de <strong>Configurações Adicionais</strong> e do painel de canal não são obrigatórios.</li>
+<li><strong>conectar com Tray</strong> direciona você para a autenticação padrão do marketplace.</li>
+<li>Solicite à Tray, por ticket de atendimento com o parceiro, o ID de status do pedido antes de escolher os status de rastreio, entrega e NFe.</li>
+<li>A reserva de estoque está habilitada. O lançamento automático ao salvar o pedido não é recomendado.</li>
+<li>Na regra de preço por valor fixo e por faixa de peso, o <strong>Adicional de frete</strong> tem limite máximo de R$ 149,99.</li>
+<li>Em <strong>Custos</strong>, os canais configurados não permitem personalizar a comissão por categoria.</li>
+<li>O código da categoria no ecommerce não é digitado. O vínculo é feito pelo botão <strong>Mapear categoria com o e-commerce</strong>.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Conectar a loja na instalação</h3>
+<ol>
+<li>
+<p>Acesse <strong>Início &gt; Integrações</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>Adicionar integração</strong>.</p>
+</li>
+<li>
+<p>Selecione <strong>plataformas de e-commerce</strong>.</p>
+</li>
+<li>
+<p>No card <strong>Tray</strong>, clique em <strong>instalar</strong>.</p>
+<p><img src="screenshots/42.png" alt="Catálogo de plataformas de ecommerce com o card Tray e a ação instalar" /></p>
+</li>
+<li>
+<p>Em <strong>Conectar Integração</strong>, confira <strong>Nome da integração no ERP</strong>. O nome pode já aparecer como Tray. Informe <strong>Endereço do site</strong>.</p>
+<p><img src="screenshots/43.png" alt="Conectar Integração com o nome Tray, endereço vazio e o aviso de autenticação" /></p>
+</li>
+<li>
+<p>Clique em <strong>conectar com Tray</strong> somente quando quiser autenticar a loja. Você será direcionado para a autenticação padrão do marketplace.</p>
+<p><img src="screenshots/44.png" alt="Conectar Integração com o endereço preenchido e o botão conectar com Tray" /></p>
+</li>
+</ol>
+<h3>Revisar a conexão</h3>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>No card da integração Tray, clique em <strong>gerenciar</strong>.</li>
+<li>Abra a aba <strong>Conexão</strong>.</li>
+<li>No card do canal, clique em <strong>gerenciar</strong>.</li>
+<li>Ajuste <strong>Nome da integração no ERP</strong> e <strong>Endereço do site</strong>.</li>
+<li>Clique em <strong>conectar com Tray</strong> se quiser seguir para a autenticação do marketplace. A revisão não exige uma nova instalação pelo catálogo.</li>
+</ol>
+<h3>Configurar regras da integração</h3>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>No card <strong>Tray</strong>, clique em <strong>gerenciar</strong>.</li>
+<li>Aguarde <strong>Verificando autenticação</strong>.</li>
+</ol>
+<h4>Regras de estoque</h4>
+<ol start="4">
+<li>Abra <strong>Produtos &gt; Regras de Estoque</strong>.</li>
+<li>Em <strong>Atualizar estoque na loja virtual a partir do ERP</strong>, escolha <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>.</li>
+<li>Em <strong>Lançamento de estoque para saídas</strong>, escolha uma opção:</li>
+</ol>
+<ul>
+<li><strong>Usar configuração padrão da conta</strong></li>
+<li><strong>Manual</strong></li>
+<li>automático ao autorizar a NF</li>
+<li>automático ao salvar a NF</li>
+<li>automático ao salvar o pedido</li>
+<li>automático ao marcar enviado</li>
+</ul>
+<ol start="7">
+<li>Marque, se quiser, <strong>Tornar o produto indisponível ao zerar o estoque</strong> e <strong>Utilizar estoque de segurança</strong>.</li>
+</ol>
+<h4>Preços</h4>
+<ol start="8">
+<li>Abra <strong>Produtos &gt; Preços</strong>.</li>
+<li>Em <strong>Regra de utilização de preços para o e-commerce</strong>, escolha uma opção:</li>
+</ol>
+<ul>
+<li><strong>Preço fixo</strong></li>
+<li><strong>Conforme lista de preços</strong>, e então escolha <strong>Lista de preços utilizada nos produtos</strong></li>
+<li><strong>Conforme regras de preço</strong>, e então informe <strong>Percentual</strong> com vírgula decimal, <strong>Adicional de frete</strong> e <strong>Forma para aplicar os valores adicionais</strong> (<strong>Base simples</strong> ou <strong>Base por dentro</strong>)</li>
+</ul>
+<ol start="10">
+<li>Em regras de preço, adicione a regra de preço e peso, se quiser usar essa forma.</li>
+</ol>
+<h4>Fluxo de produtos</h4>
+<ol start="11">
+<li>Abra <strong>Produtos &gt; Fluxo de Produtos</strong>.</li>
+<li>Em <strong>Ao importar produtos</strong>, escolha <strong>Importar imagens como anexos</strong> ou <strong>Apenas importar a URL externa das imagens</strong>.</li>
+<li>Em <strong>Enviar imagens ao sincronizar</strong>, escolha <strong>Sim</strong> ou <strong>Apenas para novos produtos</strong>.</li>
+<li>Defina também:</li>
+</ol>
+<ul>
+<li><strong>Enviar imagens do produto pai nas variações</strong></li>
+<li><strong>Na importação, ao atualizar produto, atualizar Código (SKU)</strong></li>
+<li><strong>Enviar dias para preparação ao sincronizar</strong></li>
+<li><strong>Enviar o preço de custo ao enviar preço de venda</strong></li>
+</ul>
+<h4>Fluxo de pedidos</h4>
+<ol start="15">
+<li>Abra <strong>Pedidos &gt; Fluxo de Pedidos</strong>.</li>
+<li>Defina a sincronização e as opções de frete, contatos, Mercado Livre, despesas, rastreio e entrega:</li>
+</ol>
+<ul>
+<li><strong>Sincronização automática de pedidos</strong></li>
+<li><strong>Importar valor do frete</strong></li>
+<li><strong>Formatar nome dos contatos</strong></li>
+<li><strong>Importar apelido do Mercado Livre como marcador</strong></li>
+<li><strong>Importar pedidos do Mercado Livre Fulfillment</strong></li>
+<li><strong>Somar o campo Interest nas despesas</strong></li>
+<li><strong>Enviar rastreamento ao alterar situação para enviado</strong></li>
+<li><strong>Marcar pedido como entregue ao alterar situação</strong></li>
+</ul>
+<ol start="17">
+<li>Em <strong>CEP</strong>, escolha <strong>Não</strong>, <strong>Apenas se bairro não está informado</strong> ou <strong>Sempre</strong>.</li>
+<li>Em <strong>Intermediador</strong>, escolha <strong>Sem intermediador</strong>, um intermediador já cadastrado ou <strong>Adicionar intermediador</strong>.</li>
+<li>Em <strong>Divergência de pagamento</strong>, escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>.</li>
+</ol>
+<h4>Dados fiscais</h4>
+<ol start="20">
+<li>Abra <strong>Pedidos &gt; Dados Fiscais</strong>.</li>
+<li>Em <strong>Envio de dados da NFe</strong>, escolha <strong>Automático ao autorizar nota fiscal</strong> ou <strong>Manual</strong>.</li>
+<li>Em <strong>Natureza de operação para venda</strong>, escolha uma natureza já cadastrada na conta.</li>
+<li>Marque <strong>Definir natureza de operação diferente para destinatários contribuintes do ICMS</strong> se a venda para contribuinte do ICMS usar outra natureza. Surge um segundo seletor de natureza.</li>
+</ol>
+<h4>Custos</h4>
+<ol start="24">
+<li>Abra <strong>Pedidos &gt; Custos</strong>.</li>
+<li>Informe o valor fixo, a taxa e a base de cálculo da loja virtual e do marketplace.</li>
+<li>Em <strong>Base de cálculo da comissão</strong>, escolha <strong>Total da venda</strong> ou <strong>Total da venda sem frete</strong>.</li>
+<li>Informe valores com vírgula decimal.</li>
+</ol>
+<h4>Notificações</h4>
+<ol start="28">
+<li>Abra <strong>Notificações</strong>.</li>
+<li>Marque <strong>Enviar e-mail de rastreamento ao alterar situação para enviado</strong> e <strong>Enviar e-mail de entrega ao alterar situação para entregue</strong>, se quiser esses emails.</li>
+</ol>
+<h4>Configurações adicionais</h4>
+<ol start="30">
+<li>Abra <strong>mais &gt; Outros</strong> e clique em <strong>Configurações Adicionais</strong>.</li>
+<li>Escolha os status da Tray:</li>
+</ol>
+<ul>
+<li><strong>ID do status para envio do código de rastreio</strong></li>
+<li><strong>ID do status para marcar pedido como entregue</strong></li>
+<li><strong>ID do status para envio dos dados da NFe</strong></li>
+</ul>
+<ol start="32">
+<li>Em <strong>Tipo da impressão de etiqueta</strong>, escolha <strong>PDF</strong> ou <strong>ZPL</strong>.</li>
+</ol>
+<p><img src="screenshots/37.png" alt="Configurações Adicionais com os status e o tipo de etiqueta" /></p>
+<ol start="33">
+<li>Clique em <strong>salvar</strong>.</li>
+</ol>
+<h3>Mapear situações, recebimentos, fretes e categorias</h3>
+<ol>
+<li>Na integração Tray, abra <strong>Mapeamentos</strong>.</li>
+<li>Em <strong>Situações de Pedidos</strong>, informe <strong>Código da situação no E-commerce</strong>.</li>
+<li>Em <strong>Situação no Sistema ERP</strong>, escolha a situação, como <strong>Em aberto</strong>, <strong>Faturado</strong>, <strong>Cancelado</strong>, <strong>Aprovado</strong>, <strong>Preparando envio</strong>, <strong>Enviado</strong>, <strong>Entregue</strong>, <strong>Pronto para envio</strong>, <strong>Dados incompletos</strong>, <strong>Não entregue</strong> ou uma situação de devolução já cadastrada.</li>
+<li>Marque <strong>Permite retroceder situação dos pedidos na sincronização</strong>, se quiser permitir o retrocesso na sincronização.</li>
+<li>Use <strong>Adicionar situações padrão</strong>, se quiser incluir as situações padrão.</li>
+<li>Em <strong>Formas de Recebimento</strong>, use a opção de importação ou a ação de relacionar a forma. No modal <strong>Relacionar forma de recebimento</strong>, busque por pedido.</li>
+<li>Em <strong>Formas de Frete</strong>, informe o código da forma de frete no ecommerce.</li>
+<li>Em <strong>Categorias</strong>, clique em <strong>Mapear categoria com o e-commerce</strong> na linha desejada. Use também <strong>importar categorias do e-commerce</strong>, se quiser trazer as categorias da loja.</li>
+</ol>
+<h3>Adicionar canal de venda</h3>
+<ol>
+<li>
+<p>Na integração Tray, abra <strong>Canais de Venda</strong>.</p>
+</li>
+<li>
+<p>Leia a orientação da tela: os canais distinguem os pedidos quando uma integração sincroniza mais de um canal.</p>
+<p><img src="screenshots/38.png" alt="Início da tela Adicionar canais de venda" /></p>
+</li>
+<li>
+<p>Clique em <strong>adicionar</strong> no card desejado. Os cards incluem <strong>Sem canal de venda</strong> e <strong>Outro</strong>.</p>
+<p><img src="screenshots/39.png" alt="Final de Canais de Venda, com Sem canal de venda e Outro" /></p>
+</li>
+<li>
+<p>No painel <strong>Adicionar canal de venda</strong>, informe os dados do canal.</p>
+<p><img src="screenshots/40.png" alt="Painel Adicionar canal de venda vazio" /></p>
+</li>
+<li>
+<p>Preencha:</p>
+</li>
+</ol>
+<ul>
+<li>
+<p><strong>Código do canal de venda no e-commerce</strong></p>
+</li>
+<li>
+<p><strong>Categoria financeira padrão dos pedidos</strong>, com uma categoria já cadastrada na conta</p>
+</li>
+<li>
+<p>intermediador</p>
+</li>
+<li>
+<p><strong>Taxa (%)</strong>, com vírgula decimal</p>
+</li>
+<li>
+<p><strong>Valor mínimo comissão (R$)</strong>, <strong>Valor unitário mínimo (R$)</strong> e <strong>Valor adicional mínimo (R$)</strong>, com vírgula decimal</p>
+</li>
+<li>
+<p><strong>Base de cálculo da comissão</strong></p>
+</li>
+<li>
+<p><strong>Integrador cobra taxa para este canal de venda</strong>, se o integrador cobrar taxa neste canal</p>
+<p><img src="screenshots/41.png" alt="Painel Adicionar canal de venda preenchido" /></p>
+</li>
+</ul>
+<ol start="6">
+<li>Clique em <strong>salvar</strong>.</li>
+</ol>
+<h2>Resultado</h2>
+<p>Em <strong>Conectar Integração</strong>, o nome e o endereço ficam na tela e <strong>conectar com Tray</strong> segue disponível para a autenticação do marketplace. Na integração já instalada, <strong>gerenciar</strong> abre as abas <strong>Conexão</strong>, <strong>Canais de Venda</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong>, <strong>Notificações</strong>, <strong>Mapeamentos</strong> e <strong>mais</strong>.</p>
+<h2>Informações adicionais</h2>
+<ul>
+<li><strong>Sem canal de venda</strong> e <strong>Outro</strong> servem para distinguir a origem dos pedidos quando não há um canal específico.</li>
+<li><strong>Conforme lista de preços</strong> exibe a lista de preços. <strong>Conforme regras de preço</strong> exibe percentual, adicional de frete e a inclusão de regras.</li>
+<li>Marcar natureza diferente para contribuintes do ICMS exibe um segundo seletor de natureza.</li>
+</ul>
+</article>
+</body>
+</html>
