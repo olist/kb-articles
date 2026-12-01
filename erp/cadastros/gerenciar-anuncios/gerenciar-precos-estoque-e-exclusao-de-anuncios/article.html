@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Gerenciar preços, estoque e exclusão de anúncios</title>
+</head>
+<body>
+<article>
+<h1>Gerenciar preços, estoque e exclusão de anúncios</h1>
+<p>No ERP da Olist, você reajusta o preço dos anúncios em massa ou por planilha, envia preços e estoque ao ecommerce e exclui anúncios. Antes de gravar ou enviar, a tela pede confirmação.</p>
+<p>O reajuste em massa fica em <strong>Gerenciar preços dos anúncios</strong>. O envio de estoque e a exclusão ficam na listagem do canal, em <strong>Anúncios</strong>. No gerenciador, você consulta os anúncios por forma de cálculo e vê as colunas <strong>Título</strong>, <strong>SKU (produto)</strong>, <strong>Preço</strong>, <strong>Canal</strong> e <strong>Preço anunciado</strong>.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Ecommerce já conectado. O filtro e a exportação do gerenciador listam os canais conectados, e a listagem de <strong>Anúncios</strong> abre a partir do cartão do canal.</li>
+<li>Anúncios já existentes para reajustar, enviar ou excluir. A planilha só atualiza preços de anúncios que já existem.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Para alterar a forma de cálculo em massa, filtre um único ecommerce. Sem esse filtro, a tela avisa que é preciso escolher um ecommerce.</li>
+<li>A importação por planilha atualiza só preços de anúncios já existentes e passa esses anúncios para preço fixo ou lista de preço. O <strong>Id</strong> identifica o registro.</li>
+<li><strong>Enviar estoque</strong> e <strong>Excluir anúncios</strong> não aparecem no gerenciador de preços nem em <strong>Mais ações</strong> de <strong>Cadastros &gt; Produtos</strong>.</li>
+<li><strong>Remover preço promocional</strong> aparece em <strong>Mais ações</strong> da seleção na aba <strong>Todos</strong>. Não aparece na seleção da aba <strong>Preço fixo</strong> com um ecommerce filtrado.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Reajustar preços em massa</h3>
+<ol>
+<li>
+<p>Acesse <strong>Cadastros &gt; Produtos &gt; Mais ações &gt; Gerenciar preços dos anúncios</strong>.</p>
+<p><img src="screenshots/35.png" alt="Mais ações de Produtos com Gerenciar preços dos anúncios" /></p>
+<p><img src="screenshots/2.png" alt="Gerenciador de preços dos anúncios com abas e colunas de preço" /></p>
+</li>
+<li>
+<p>Para alterar a forma de cálculo, filtre um ecommerce. Sem filtro, a tela avisa que é preciso escolher um ecommerce.</p>
+<p><img src="screenshots/7.png" alt="Aviso para escolher um ecommerce antes de alterar a forma de cálculo" /></p>
+<p><img src="screenshots/9.png" alt="Filtro de ecommerce aplicado no gerenciador" /></p>
+</li>
+<li>
+<p>Use as abas <strong>Todos</strong>, <strong>Igual ao produto</strong>, <strong>Preço fixo</strong>, <strong>Lista de preços</strong>, <strong>Regras do e-commerce</strong>, <strong>Calculadora</strong> ou <strong>Sugestão de preços</strong> para achar os anúncios.</p>
+</li>
+<li>
+<p>Marque os anúncios e abra <strong>Mais ações</strong> da seleção.</p>
+</li>
+<li>
+<p>Escolha <strong>Alterar preços</strong>, <strong>Alterar percentual adicional</strong>, <strong>Alterar forma de cálculo</strong>, <strong>Zerar acréscimo ou desconto</strong> ou <strong>Aplicar arredondamento</strong>.</p>
+<p><img src="screenshots/10.png" alt="Mais ações da seleção com reajuste e envio de preços" /></p>
+</li>
+<li>
+<p>Em <strong>Alterar preços</strong>, defina o <strong>Preço base</strong>: <strong>Calcular com base no preço do produto</strong> ou <strong>Apenas reajustar</strong>.</p>
+</li>
+<li>
+<p>Escolha o <strong>Tipo</strong>: <strong>Aplicar descontos</strong>, <strong>Aplicar acréscimos</strong> ou <strong>Não reajustar</strong>.</p>
+</li>
+<li>
+<p>Informe percentuais ou valores de desconto, acréscimo e preço promocional, se for o caso. Use vírgula decimal, como na tela. Com o preço promocional ligado, a tela cria preço de/por. Desligado, remove esse preço.</p>
+</li>
+<li>
+<p>Defina o <strong>Arredondamento</strong>: considerar centavos ou o último decimal, e substituir centavos por 99 ou por 00.</p>
+<p><img src="screenshots/28.png" alt="Painel Alterar preços com percentuais e valores" /></p>
+</li>
+<li>
+<p>Em <strong>Alterar percentual adicional</strong>, informe o percentual com vírgula decimal. A ajuda da tela informa que os anúncios passam a usar regra de preço personalizada. Dá para zerar o acréscimo ou desconto e ligar o arredondamento.</p>
+</li>
+</ol>
+<p><img src="screenshots/30.png" alt="Percentual adicional preenchido" /></p>
+<p><img src="screenshots/31.png" alt="Arredondamento ligado no painel de percentual adicional" /></p>
+<p><img src="screenshots/32.png" alt="Opção Zerar ligada no painel" /></p>
+<ol start="11">
+<li>Em <strong>Alterar forma de cálculo</strong>, escolha <strong>Igual ao produto</strong> ou <strong>Preço fixo</strong>. Com <strong>Preço fixo</strong>, o painel não traz campos extras.</li>
+<li>Clique em <strong>Alterar</strong> para gravar a forma de cálculo. Nos outros painéis, confirme no botão final para gravar o reajuste. Feche o painel sem confirmar se não quiser gravar.</li>
+</ol>
+<p><img src="screenshots/34.png" alt="Forma de cálculo com Preço fixo selecionado" /></p>
+<h3>Atualizar preços por planilha</h3>
+<ol>
+<li>
+<p>No gerenciador de preços, abra <strong>Mais ações &gt; Importar anúncios de uma planilha</strong>.</p>
+<p><img src="screenshots/3.png" alt="Mais ações do gerenciador com exportar e importar planilha" /></p>
+</li>
+<li>
+<p>Confira as colunas <strong>Id</strong>, <strong>Integração</strong>, <strong>Identificador</strong>, <strong>Título</strong>, <strong>Produto (SKU)</strong>, <strong>Preço de custo</strong>, <strong>Preço</strong> e <strong>Preço promocional</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>Download do arquivo de layout</strong> para baixar o modelo.</p>
+</li>
+<li>
+<p>Leia os avisos: só preços de anúncios já existentes são atualizados, o <strong>Id</strong> identifica o registro e os anúncios importados passam a preço fixo ou lista de preço.</p>
+</li>
+<li>
+<p>Selecione a planilha.</p>
+</li>
+<li>
+<p>Clique em <strong>Prosseguir com a importação</strong> para enviar o arquivo.</p>
+<p><img src="screenshots/14.png" alt="Importador de planilha com colunas, avisos e botões" /></p>
+</li>
+</ol>
+<h3>Exportar anúncios para planilha</h3>
+<ol>
+<li>
+<p>No gerenciador de preços, abra <strong>Mais ações &gt; Exportar anúncios para planilha</strong>.</p>
+</li>
+<li>
+<p>Escolha o ecommerce conectado.</p>
+</li>
+<li>
+<p>Escolha <strong>Excel (.xlsx)</strong> ou <strong>CSV (.csv)</strong>. A tela informa quantos anúncios foram encontrados.</p>
+</li>
+<li>
+<p>Gere ou baixe o arquivo da planilha dos anúncios do canal escolhido.</p>
+<p><img src="screenshots/15.png" alt="Exportação com canal, formato e quantidade encontrada" /></p>
+</li>
+</ol>
+<h3>Enviar preços para o ecommerce</h3>
+<ol>
+<li>
+<p>Acesse <strong>Cadastros &gt; Anúncios</strong> e entre no cartão do canal.</p>
+<p><img src="screenshots/37.png" alt="Listagem de anúncios do canal" /></p>
+</li>
+<li>
+<p>Pesquise por identificador, título ou nome do produto, se precisar.</p>
+</li>
+<li>
+<p>Marque um ou mais anúncios.</p>
+</li>
+<li>
+<p>Na barra da seleção, clique em <strong>Enviar preços para o e-commerce</strong>.</p>
+<p><img src="screenshots/40.png" alt="Barra da seleção com envio de preços e de estoque" /></p>
+</li>
+<li>
+<p>Leia o diálogo <strong>Enviar preços dos anúncios para o e-commerce</strong> e a pergunta <strong>Confirma o envio dos preços dos anúncios selecionados para o e-commerce?</strong>. Clique em <strong>Confirmar</strong> para enviar. Use <strong>Cancelar</strong> para não enviar. No gerenciador de preços, a mesma tarefa aparece como <strong>Enviar preço para o e-commerce</strong> no menu da linha e como <strong>Enviar preços</strong> em <strong>Mais ações</strong> da seleção.</p>
+<p><img src="screenshots/51.png" alt="Diálogo de confirmação do envio de preços" /></p>
+</li>
+</ol>
+<h3>Enviar estoque para o ecommerce</h3>
+<ol>
+<li>
+<p>Acesse <strong>Cadastros &gt; Anúncios</strong> e entre no cartão do canal.</p>
+</li>
+<li>
+<p>Marque um ou mais anúncios.</p>
+</li>
+<li>
+<p>Na barra da seleção, acione <strong>Enviar estoque</strong>.</p>
+</li>
+<li>
+<p>Leia o diálogo de confirmação e confirme o envio. Use <strong>Cancelar</strong> para não enviar.</p>
+<p><img src="screenshots/43.png" alt="Diálogo de confirmação do envio de estoque" /></p>
+</li>
+</ol>
+<h3>Excluir anúncios</h3>
+<ol>
+<li>
+<p>Acesse <strong>Cadastros &gt; Anúncios</strong> e entre no cartão do canal.</p>
+</li>
+<li>
+<p>Marque um ou mais anúncios.</p>
+</li>
+<li>
+<p>Abra <strong>Mais ações</strong> da seleção e escolha <strong>Excluir anúncios</strong>.</p>
+<p><img src="screenshots/41.png" alt="Mais ações da seleção na listagem de anúncios" /></p>
+</li>
+<li>
+<p>Leia o diálogo de confirmação e confirme a exclusão. Use <strong>Cancelar</strong> para não excluir.</p>
+<p><img src="screenshots/42.png" alt="Diálogo de confirmação da exclusão de anúncios" /></p>
+</li>
+</ol>
+<h3>Editar o preço de um anúncio</h3>
+<ol>
+<li>
+<p>Na listagem do canal, abra <strong>Editar preços do anúncio</strong>.</p>
+<p><img src="screenshots/44.png" alt="Editor de preços do anúncio" /></p>
+</li>
+<li>
+<p>Ajuste o acréscimo do anúncio e, se houver, o da variação. Use o valor com vírgula decimal.</p>
+<p><img src="screenshots/45.png" alt="Acréscimo no anúncio" /></p>
+<p><img src="screenshots/46.png" alt="Acréscimo na variação" /></p>
+</li>
+<li>
+<p>Grave o formulário para manter o preço revisado. Se abrir o resumo de envio de preços, envie ou clique em <strong>Fechar sem enviar</strong>. Cancele o formulário se não quiser gravar nem enviar ao ecommerce.</p>
+<p><img src="screenshots/47.png" alt="Resumo de envio de preços do editor" /></p>
+</li>
+</ol>
+<h2>Informações adicionais</h2>
+<ul>
+<li><strong>Cancelar</strong> ou <strong>Fechar</strong> devolve a listagem sem aplicar a ação.</li>
+<li>No menu da linha do gerenciador de preços, a ação vista é <strong>Enviar preço para o e-commerce</strong>.</li>
+<li>Em <strong>Mais ações</strong> da listagem do canal também aparecem <strong>Importar anúncios</strong>, <strong>Gerenciar preços</strong> e <strong>Remover anúncios finalizados</strong>.</li>
+</ul>
+<p><img src="screenshots/38.png" alt="Mais ações da listagem de anúncios" /></p>
+</article>
+</body>
+</html>
