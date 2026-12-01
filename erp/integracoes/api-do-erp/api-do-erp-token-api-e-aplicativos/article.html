@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>API do ERP: Token API e aplicativos</title>
+</head>
+<body>
+<article>
+<h1>API do ERP: Token API e aplicativos</h1>
+<p>O Token API é o identificador único da conta no ERP da Olist. Com ele, aplicações externas realizam operações nessa conta pelas APIs.</p>
+<p>Em <strong>Aplicativos</strong>, você conecta o ERP a aplicações externas, define o que cada aplicativo pode acessar e gera chaves de acesso. Em <strong>Configurações de API</strong>, você consulta as opções de balanço de estoque feito pela API. Os três links ficam em <strong>Configurações &gt; Configurações ERP</strong>, na aba <strong>Geral</strong> da página <strong>Configurações do Sistema ERP</strong>.</p>
+<h2>Importante</h2>
+<ul>
+<li>Compartilhar o Token com um serviço de terceiros dá a esse serviço acesso aos dados da conta no Sistema ERP por meio da API. Antes de compartilhar, consulte as políticas e os termos desse terceiro.</li>
+<li>O plano permite no máximo 05 aplicativos API. Com o limite atingido, a mensagem é: Você atingiu o limite de 05 aplicativos api do seu plano.</li>
+<li>Se a opção não aparecer para você, peça acesso ao administrador da conta.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Consultar o Token API</h3>
+<ol>
+<li>
+<p>Acesse <strong>Configurações &gt; Configurações ERP</strong>.</p>
+</li>
+<li>
+<p>Na página <strong>Configurações do Sistema ERP</strong>, permaneça na aba <strong>Geral</strong>.</p>
+<p><img src="screenshots/16.png" alt="Aba Geral com os links Aplicativos, Token API e Configurações de API" /></p>
+</li>
+<li>
+<p>Clique em <strong>Token API</strong>. A tela mostra o campo <strong>Token</strong>, o texto de ajuda, o aviso de atenção e os botões <strong>gerar token API</strong> e <strong>remover token API</strong>.</p>
+<p><img src="screenshots/17.png" alt="Tela Token API com o campo Token, o aviso e os botões gerar token API e remover token API" /></p>
+</li>
+</ol>
+<h3>Cadastrar um aplicativo</h3>
+<ol>
+<li>
+<p>Acesse <strong>Configurações &gt; Configurações ERP</strong>.</p>
+</li>
+<li>
+<p>Na aba <strong>Geral</strong>, clique em <strong>Aplicativos</strong>. A página explica que os aplicativos conectam o Sistema ERP a aplicações externas via API e que, ao cadastrar um aplicativo, você gerencia permissões e gera chaves de acesso.</p>
+<p><img src="screenshots/21.png" alt="Lista de aplicativos com o botão + novo aplicativo e a data Criado em" /></p>
+</li>
+<li>
+<p>Clique em <strong>+ novo aplicativo</strong>. Se o plano já tiver 05 aplicativos, o painel <strong>Novo Aplicativo API</strong> mostra <strong>05/05 Aplicativos criados</strong> e a mensagem de limite, sem formulário. Clique em <strong>fechar</strong> para sair do painel.</p>
+</li>
+</ol>
+<h3>Revisar um aplicativo existente</h3>
+<ol>
+<li>
+<p>Em <strong>Aplicativos</strong>, clique em <strong>detalhes</strong> no aplicativo desejado.</p>
+</li>
+<li>
+<p>Confira <strong>Nome do aplicativo</strong>, <strong>URL de Redirecionamento</strong> e <strong>Client ID</strong>. A chave fica em um campo de senha, com os botões <strong>exibir</strong> e <strong>gerar novas chaves</strong>.</p>
+<p><img src="screenshots/18.png" alt="Identificação do aplicativo, Client ID, chave e início da tabela de permissões" /></p>
+</li>
+<li>
+<p>Na tabela de permissões, clique em <strong>Marcar todos</strong> ou marque as caixas de cada módulo. As colunas são <strong>Acesso ao módulo</strong>, <strong>Leitura</strong>, <strong>Incluir e editar</strong> e <strong>Excluir</strong>. Alguns módulos não oferecem todas essas ações. No fim da tela estão <strong>salvar</strong> e <strong>cancelar</strong>.</p>
+<p><img src="screenshots/19.png" alt="Fim da tabela de permissões, com salvar e cancelar" /></p>
+</li>
+</ol>
+<h3>Consultar as configurações de estoque da API</h3>
+<ol>
+<li>Na aba <strong>Geral</strong> de <strong>Configurações do Sistema ERP</strong>, clique em <strong>Configurações de API</strong>.</li>
+<li>Leia as duas opções de <strong>Estoque API</strong> e os textos de ajuda:</li>
+</ol>
+<ul>
+<li>
+<p><strong>Forçar criação de novo registro de balanço de estoque quando preço e quantidade são iguais a da última atualização</strong>: opção somente para registros de balanço de estoque.</p>
+</li>
+<li>
+<p><strong>Sincronizar estoque de anúncios automaticamente ao gerar balanço via API</strong>: se estiver desabilitada, o estoque dos anúncios não é atualizado ao criar um balanço de estoque pela API.</p>
+<p><img src="screenshots/20.png" alt="Configurações de API com as duas opções de Estoque API" /></p>
+</li>
+</ul>
+<h2>Resultado</h2>
+<p>Na tela <strong>Token API</strong>, o campo <strong>Token</strong> aparece preenchido, com o texto de ajuda e o aviso de atenção. Em <strong>Aplicativos</strong>, a lista mostra cada aplicativo com <strong>Criado em</strong> e <strong>detalhes</strong>. Em <strong>Configurações de API</strong>, as duas opções de balanço de estoque aparecem com os textos de ajuda.</p>
+<h2>Informações adicionais</h2>
+<ul>
+<li>A lista de <strong>Aplicativos</strong> mostra a data de criação de cada aplicativo e o botão <strong>detalhes</strong>.</li>
+<li>No detalhe de um aplicativo já criado, você revisa nome, URL de redirecionamento, <strong>Client ID</strong>, chave e permissões por módulo, no estado anterior a salvar, gerar novas chaves ou excluir.</li>
+</ul>
+</article>
+</body>
+</html>
