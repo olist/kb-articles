@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como funciona a integração com o Mercado Livre para CNPJs diferentes, titularidades e venda de serviços</title>
+</head>
+<body>
+<article>
+<h1>Como funciona a integração com o Mercado Livre para CNPJs diferentes, titularidades e venda de serviços</h1>
+<p>A integração com o Mercado Livre, em <strong>Início &gt; Integrações</strong>, liga uma conta do marketplace ao ERP da Olist para sincronizar anúncios, pedidos e notas de mercadorias. Na conexão e nas abas da integração não há campo para o CNPJ do lojista, para a titularidade da conta nem para venda de serviços.</p>
+<p>Cada conexão aparece como um card separado em <strong>Minhas Integrações</strong>. Uma nova conexão pede só o nome no ERP e a autenticação padrão do marketplace. O único CNPJ orientado no guia é o da plataforma, no intermediador (Mercado Livre e Mercado Pago), e não o CNPJ do lojista.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Ter uma conta no Mercado Livre. A autenticação segue o padrão do marketplace.</li>
+<li>Para a NF-e da integração, ter Naturezas de Operação de Saída já cadastradas no ERP.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Conectar pela tela</h3>
+<ol>
+<li>
+<p>Acesse <strong>Início &gt; Integrações</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>Adicionar integração</strong>.</p>
+</li>
+<li>
+<p>No card <strong>Mercado Livre</strong>, identificado como Marketplace e via HUB, clique em <strong>instalar</strong>.</p>
+<p><img src="screenshots/8.png" alt="Catálogo Adicionar integração com o card Mercado Livre, tipo Marketplace, via HUB, e o botão instalar" /></p>
+</li>
+<li>
+<p>Na tela <strong>Conectar Integração</strong>, preencha <strong>Nome da integração no ERP</strong>. Esse é o único campo da tela.</p>
+</li>
+<li>
+<p>Clique em <strong>conectar com Mercado Livre</strong>. A autenticação é a padrão do marketplace, sem pedido de CNPJ do lojista, titularidade ou tipo de venda.</p>
+</li>
+</ol>
+<h3>Gerenciar uma integração já conectada</h3>
+<ol>
+<li>
+<p>Acesse <strong>Início &gt; Integrações</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Minhas Integrações</strong>, clique em <strong>gerenciar</strong> no card da integração Mercado Livre.</p>
+</li>
+<li>
+<p>Na aba <strong>Conexão</strong>, confira <strong>Nome da integração no ERP</strong> e a situação conectada. A aba não traz CNPJ, titularidade nem venda de serviços.</p>
+<p><img src="screenshots/9.png" alt="Aba Conexão com o campo Nome da integração no ERP, situação conectada e gerenciar" /></p>
+</li>
+<li>
+<p>Em <strong>Canais de Venda</strong>, adicione o canal <strong>Mercado Shops</strong> se quiser distinguir esses pedidos. O código do canal no formulário é mshops. Não há campo de CNPJ ou titularidade.</p>
+</li>
+<li>
+<p>Em <strong>Produtos &gt; Enviar Produtos</strong>, ajuste a sincronização de imagens, o <strong>Identificador da loja oficial</strong>, <strong>Garantia fornecida por</strong> e o envio de dias de preparação. O <strong>Identificador da loja oficial</strong> é texto livre e não é CNPJ nem titularidade. Em <strong>Garantia fornecida por</strong>, as opções são <strong>Garantia do vendedor</strong> e <strong>Garantia de fábrica</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Pedidos</strong>, defina frete, sincronização, Mercado Envios, etiqueta e intermediador. Em <strong>Dados Fiscais</strong>, escolha o envio da NF-e e as naturezas de mercadorias dos pedidos importados.</p>
+</li>
+<li>
+<p>Em <strong>Mapeamentos &gt; Situações de Pedidos</strong>, relacione o <strong>Código da situação no E-commerce</strong> à <strong>Situação no Sistema ERP</strong>. A configuração revisa anúncios, pedidos, NF-e de mercadorias e situações, sem definir CNPJ do lojista, titularidade ou venda de serviços.</p>
+</li>
+</ol>
+<h3>Consultar o guia de configuração</h3>
+<ol>
+<li>Na tela <strong>Conectar Integração</strong>, clique em <strong>Acesse o guia de configuração</strong>. O link abre o artigo Mercado Livre - Como integrar via Hub da Olist.</li>
+<li>Na seção Intermediador, preencha <strong>Nome</strong> com Mercado Livre, <strong>CNPJ do intermediador da transação</strong> com 03.361.252/0001-34 e <strong>CNPJ da Instituição de Pagamento</strong> com 10.573.521/0001-91. O preenchimento do intermediador é obrigatório. Esses CNPJs são da plataforma e do Mercado Pago, não do lojista.</li>
+<li>Em Dados Fiscais, use uma Natureza de Operação de Saída já cadastrada e uma natureza padrão de venda. O guia orienta a NF-e de mercadorias e não documenta CNPJs diferentes, titularidades nem venda de serviços.</li>
+</ol>
+<h2>Resultado</h2>
+<p>Com a integração conectada, a aba <strong>Conexão</strong> mostra o nome no ERP e <strong>gerenciar</strong>. <strong>Minhas Integrações</strong> lista cada card <strong>Mercado Livre</strong> como Marketplace, também com <strong>gerenciar</strong>.</p>
+<h2>Informações adicionais</h2>
+<ul>
+<li>As naturezas em <strong>Dados Fiscais</strong> são de mercadorias ou transferência. Não há natureza de venda de serviços.</li>
+<li>A opção <strong>Definir natureza de operação diferente para destinatários contribuintes do ICMS</strong> não é regra de CNPJ do lojista nem de titularidade.</li>
+<li>Se <strong>Categoria financeira padrão dos pedidos</strong> mostrar Serviços gerais, isso é uma categoria financeira já cadastrada, não venda de serviço no Mercado Livre.</li>
+<li>Não há importação por planilha nas abas da integração nem no guia.</li>
+</ul>
+</article>
+</body>
+</html>
