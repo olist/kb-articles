@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Corrigir erros na publicação de anúncios: guia geral</title>
+</head>
+<body>
+<article>
+<h1>Corrigir erros na publicação de anúncios: guia geral</h1>
+<p>No ERP da Olist, a aba <strong>Anúncios</strong> mostra o retorno que o canal devolveu quando a publicação do anúncio falhou. Você abre o histórico do mapeamento rejeitado e lê as mensagens do canal, como descrição complementar, imagem ou canal de envio, para saber o que ajustar no cadastro antes de enviar de novo.</p>
+<p>O envio começa em <strong>Enviar para o e-commerce</strong> e para antes da confirmação. O texto do erro fica no histórico, não nesse primeiro passo.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>O produto precisa já ter um mapeamento com o canal, ou uma loja conectada para iniciar o envio.</li>
+<li>Para ler o retorno da publicação, o histórico desse mapeamento precisa ter uma atualização do tipo <strong>Envio</strong> com situação de erro.</li>
+<li>Se a opção não aparecer para você, peça acesso ao administrador da conta.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>A confirmação do envio publica ou atualiza anúncios reais. Leia o retorno no histórico e não confirme o envio só para ver a mensagem.</li>
+<li>Ao continuar o envio, configurações adicionais feitas na administração da loja são sobrescritas pelas configurações atuais do produto no ERP.</li>
+<li>A mensagem de permissão do Mercado Livre pede a verificação da conta no próprio Mercado Livre. Não há correção dessa permissão na aba <strong>Anúncios</strong>.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Pela aba Anúncios</h3>
+<ol>
+<li>
+<p>Acesse <strong>Cadastros &gt; Produtos</strong> e abra o produto cujo anúncio falhou. O ícone de erro do mapeamento na lista também abre a ficha, na aba <strong>Dados Gerais</strong>.</p>
+</li>
+<li>
+<p>Abra a aba <strong>Anúncios</strong>. O texto da aba explica que o envio ao ecommerce cria um anúncio automaticamente e que anúncios também podem ser vinculados manualmente a produtos já publicados.</p>
+</li>
+<li>
+<p>No mapeamento rejeitado, a coluna <strong>Identificador</strong> mostra <strong>Rejeitado</strong>. Abra o histórico de atualizações desse mapeamento.</p>
+</li>
+<li>
+<p>No painel <strong>Histórico de atualizações</strong>, use <strong>Situação</strong> e <strong>Tipo</strong> se quiser ver só falhas. Os dois filtros não são obrigatórios. Em <strong>Situação</strong>, você pode escolher <strong>Todas</strong>, <strong>Com sucesso</strong> ou <strong>Com erro</strong>. Em <strong>Tipo</strong>, você pode escolher <strong>Envio</strong>, <strong>Estoque</strong>, <strong>Preço</strong> e outros. A linha do envio traz a data, o tipo <strong>Envio</strong> e a situação <strong>Erro</strong>.</p>
+</li>
+<li>
+<p>Clique na situação <strong>Erro</strong>. O painel <strong>Erro</strong> lista as mensagens devolvidas pelo canal. Em um envio à Shopee, as mensagens foram: A descrição complementar do produto é obrigatória e deve conter 10 caracteres ou mais. A imagem do produto é obrigatória. Não foi selecionado nenhum canal de envio no produto.</p>
+<p><img src="screenshots/83.png" alt="Painel Erro do envio à Shopee com as três mensagens do canal" /></p>
+</li>
+<li>
+<p>Leia também as outras linhas do mesmo histórico. Em mapeamentos do Mercado Livre, uma linha do tipo <strong>Estoque</strong> trouxe a mensagem: Sem permissão para realizar esta operação. Entre em contato com o Mercado Livre para verificar sua conta. Você vê o texto exato devolvido pelo canal e sabe o que o anúncio precisa para ser publicado, sem reenviar o produto.</p>
+<p><img src="screenshots/76.png" alt="Mensagem de estoque do Mercado Livre no histórico do mapeamento" /></p>
+<p><img src="screenshots/78.png" alt="Mesma mensagem de permissão do Mercado Livre em outro mapeamento do produto" /></p>
+</li>
+</ol>
+<h3>Pelo envio para o ecommerce</h3>
+<ol>
+<li>
+<p>No produto, clique em <strong>Enviar para o e-commerce</strong>. Na lista, abra o menu de ações <strong>(•••)</strong> da linha do produto e clique em <strong>Enviar para o e-commerce</strong>. O menu de ações da lista de produtos não contém essa ação.</p>
+</li>
+<li>
+<p>No painel, selecione a <strong>Plataforma</strong> entre as lojas já conectadas. O campo não é obrigatório.</p>
+<p><img src="screenshots/81.png" alt="Painel Enviar para o e-commerce com Plataforma em Selecione e Atualizar estoque no e-commerce marcada" /></p>
+</li>
+<li>
+<p>Deixe a caixa <strong>Atualizar estoque no e-commerce</strong> marcada, se quiser. Ela não é obrigatória.</p>
+</li>
+<li>
+<p>Ao escolher a plataforma, confira as cotas de anúncios dessa loja: novos anúncios, consumo e restantes.</p>
+<p><img src="screenshots/82.png" alt="Painel com a plataforma selecionada e as cotas de anúncios da loja" /></p>
+</li>
+<li>
+<p>Leia o aviso antes de continuar: As configurações adicionais dos produtos que estão sendo enviados e que foram realizadas através da interface de administração da sua loja, serão sobrescritas pelas configurações atuais destes produtos em sua conta no Sistema ERP da Olist. Não confirme o envio. As mensagens devolvidas pelo canal não aparecem neste passo e ficam no histórico do anúncio, como na consulta pela aba <strong>Anúncios</strong>.</p>
+</li>
+</ol>
+<h2>Resultado</h2>
+<p>O painel <strong>Histórico de atualizações</strong> lista a data, o tipo e a situação da atualização do canal. Na aba <strong>Anúncios</strong>, o mapeamento rejeitado mostra <strong>Rejeitado</strong> no lugar do identificador do anúncio.</p>
+<h2>Informações adicionais</h2>
+<ul>
+<li>Mapeamentos aceitos mostram o identificador do canal e, em alguns, o link <strong>ver anúncio</strong>. O rejeitado mostra <strong>Rejeitado</strong>.</li>
+<li>O mesmo histórico também devolve erro de outras operações, como <strong>Estoque</strong> e <strong>Preço</strong>.</li>
+</ul>
+</article>
+</body>
+</html>
