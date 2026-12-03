@@ -1,59 +1,34 @@
-# Cancelar a conta do ERP
+# Como cancelar a conta do ERP
 
-Para cancelar a conta, você encerra a assinatura do ERP da Olist em **Configurações**. Informe o motivo e confirme o encerramento, ou desista e continue usando o sistema.
+## Pré-requisitos
+- O link **encerrar minha conta?** só aparece em conta de demonstração (período de teste).
+- No plano Conta Digital, as abas de pagamento não são usadas.
+- Se **Minha conta** não aparecer, peça acesso ao administrador da conta.
 
 ## Importante
-- A tela descreve o encerramento da assinatura como definitivo.
-- Antes de confirmar, você pode desistir em **continuar usando o sistema** ou em **Voltar**.
+- Em conta com plano contratado e status ativo, a tela não exibe link nem botão para cancelar ou encerrar a conta.
+- O botão **Cancelar**, ao lado de **Salvar**, na aba **Dados de cobrança** e no formulário aberto por **Ações > alterar meus dados**, descarta a edição. Ele não encerra a conta.
+- O link **excluir**, no card de armazenamento, trata da exclusão de dados excedentes depois de um backup, não do encerramento da conta.
 
 ## Instruções
-1. Acesse **Configurações > Configurações ERP > Geral > Encerrar assinatura**.
-2. Confira **Plano**, **Vigência** e **Situação**.
+### Em conta contratada
 
-   ![Tela de encerramento com plano, vigência, situação e motivos](screenshots/62.png)
+1. Acesse **Início > Minha conta**.
+2. Na aba **Dados da conta**, confira o plano, o status e os cards de limites e consumo. Clique em **Ações**. As opções exibidas são **alterar meus dados** e **adicionar extensões**. Não há item para cancelar ou encerrar a conta.
 
-3. Escolha um motivo:
- - **01 Escolhi usar outro sistema ERP**
- - **02 Não preciso usar um sistema ERP**
- - **03 Minha empresa fechou**
+   ![Aba Dados da conta com plano ativo e sem controle de cancelamento](screenshots/2.png)
 
-### Motivo de usar outro sistema
+3. Abra **Dados de cobrança**, **Forma de pagamento** e **Detalhes de pagamento**. Nenhuma aba mostra ação de cancelamento da conta. Em **Forma de pagamento** aparecem a cobrança do plano e a opção **Cartão de Crédito**. O texto **encerrar minha conta?** não está na página.
 
-1. Escolha uma opção em **Qual sistema de gestão pretende usar?**. O campo não é obrigatório.
- - **Bling**
- - **Conta Azul**
- - **Vhsys**
- - **Anymarket**
- - **UpSeller**
- - **Plugg.to**
- - **Omie**
- - **Outro Sistema**
+   ![Aba Forma de pagamento sem o link encerrar minha conta?](screenshots/1.png)
 
-   ![Motivo 01 com a lista de sistemas de gestão](screenshots/63.png)
+4. A conta permanece ativa. Nesta tela não há como concluir o cancelamento do ERP quando o plano já está contratado e a conta não é de demonstração.
 
-2. Preencha **Poderia nos contar qual é o outro Erp?** ao selecionar **Outro Sistema** e confira os detalhes do motivo. O campo não é obrigatório.
+### Em conta de demonstração
 
-   ![Motivo 01 com Outro Sistema e os detalhes do motivo](screenshots/64.png)
+1. Acesse **Início > Minha conta**.
+2. Abra a aba **Forma de pagamento**.
+3. Clique em **encerrar minha conta?** para iniciar o encerramento da conta.
 
-3. Escolha o detalhe **Custo benefício ou preço**. A tela oferece conversa com especialista e uma lista de benefícios.
-
-   ![Tela com conversa com especialista e Encerrar minha assinatura](screenshots/65.png)
-
-4. Clique em **Encerrar minha assinatura** para concluir o encerramento.
-
-### Motivo de não precisar do sistema ou de empresa fechada
-
-1. Escolha **02 Não preciso usar um sistema ERP** ou **03 Minha empresa fechou**. A tela informa que o encerramento é definitivo e mostra uma mensagem de parceria.
-2. Ajuste **Eu voltaria a fazer negócios com a Olist novamente**, se quiser. Não é obrigatório.
-3. Preencha **Feedback**, se quiser. Não é obrigatório.
-
-   ![Motivo 02 com o interruptor e o campo Feedback](screenshots/66.png)
-
-   ![Motivo 03 com a mensagem de parceria e Encerrar minha assinatura](screenshots/67.png)
-
-4. Clique em **Encerrar minha assinatura** para concluir o encerramento.
-
-## Informações adicionais
-### Voltar retorna à lista de configurações
-
-**Voltar**, depois que você escolhe o motivo, leva à lista de **Configurações**, e não à lista de motivos. Abra **Encerrar assinatura** de novo para ver os motivos.
+## Resultado
+Em conta contratada, a conta permanece ativa e o cancelamento não é concluído por **Minha conta**. Em conta de demonstração, o link **encerrar minha conta?** é o início do encerramento.
