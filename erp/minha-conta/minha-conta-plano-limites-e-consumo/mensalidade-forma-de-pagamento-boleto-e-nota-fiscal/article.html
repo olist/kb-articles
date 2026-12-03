@@ -2,24 +2,40 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>Como acessar a nota fiscal da mensalidade</title>
+<title>Como acessar a fatura e gerar a segunda via do boleto da mensalidade</title>
 </head>
 <body>
 <article>
-<h1>Como acessar a nota fiscal da mensalidade</h1>
-<p>No ERP da Olist, a nota fiscal de serviço da mensalidade fica prevista na coluna <strong>NFS-e</strong>, na aba <strong>Detalhes de pagamento</strong> de <strong>Minha conta</strong>. Você localiza a cobrança e confere nessa coluna se a nota está disponível.</p>
-<h2>Pré-requisitos</h2>
-<ul>
-<li>Contas no plano Conta Digital da Olist não acessam as abas <strong>Forma de pagamento</strong> e <strong>Detalhes de pagamento</strong>.</li>
-<li>Se a aba <strong>Detalhes de pagamento</strong> não aparecer, peça acesso ao administrador da conta.</li>
-</ul>
+<h1>Como acessar a fatura e gerar a segunda via do boleto da mensalidade</h1>
+<p>Em <strong>Minha conta</strong> do ERP da Olist, você consulta as cobranças da assinatura e gera a segunda via do boleto da mensalidade em aberto.</p>
+<p>A lista de faturas, com valor, vencimento, situação e composição, fica na aba <strong>Detalhes de pagamento</strong>. A segunda via da mensalidade em aberto é gerada na aba <strong>Forma de pagamento</strong>, pelo ícone de impressora. O boleto pode ser impresso ou aberto em outra página mesmo com vencimento passado.</p>
 <h2>Importante</h2>
 <ul>
-<li>O link <strong>baixar boleto</strong> e a impressão em <strong>Forma de pagamento</strong> abrem o boleto, não a nota fiscal de serviço.</li>
-<li>Expandir a linha da cobrança mostra apenas <strong>Sem itens</strong> e não abre a nota.</li>
-<li>O menu <strong>Ações</strong> lista apenas <strong>alterar meus dados</strong> e <strong>adicionar extensões</strong>, sem ação de nota fiscal.</li>
+<li>Antes de pagar, confira se o nome do beneficiário exibido no boleto é <strong>OLIST TINY TECNOLOGIA LTDA</strong>. Se divergir, não conclua a transação e contate o suporte.</li>
+<li>Em <strong>Detalhes de pagamento</strong>, <strong>baixar boleto</strong> não imprime a cobrança quando o vencimento é anterior a hoje. Para a mensalidade em aberto, use o ícone de impressora em <strong>Forma de pagamento</strong>.</li>
 </ul>
 <h2>Instruções</h2>
+<h3>Pela aba Forma de pagamento</h3>
+<ol>
+<li>
+<p>Acesse <strong>Início &gt; Minha conta</strong>.</p>
+</li>
+<li>
+<p>Abra a aba <strong>Forma de pagamento</strong>.</p>
+</li>
+<li>
+<p>No cartão <strong>Mensalidades em aberto</strong>, confira a situação, o texto <strong>Este boleto está em aberto</strong> e o campo <strong>Vencimento</strong>.</p>
+<p><img src="screenshots/3.png" alt="Cartão Mensalidades em aberto com situação, vencimento e ícone de impressora" /></p>
+</li>
+<li>
+<p>Clique no ícone de impressora do boleto em aberto. O ícone não tem rótulo de texto.</p>
+<p><img src="screenshots/4.png" alt="Visualizador do boleto com Imprimir, Mais ações, linha digitável e código de barras" /></p>
+</li>
+<li>
+<p>Clique em <strong>Imprimir (ctrl+enter)</strong> para imprimir, ou em <strong>Mais ações</strong> e depois em <strong>Abrir em outra página</strong> para ver o mesmo boleto em uma página separada. O boleto é exibido com linha digitável, código de barras, beneficiário e instruções de pagamento, mesmo quando o vencimento já passou.</p>
+</li>
+</ol>
+<h3>Pela aba Detalhes de pagamento</h3>
 <ol>
 <li>
 <p>Acesse <strong>Início &gt; Minha conta</strong>.</p>
@@ -28,19 +44,26 @@
 <p>Abra a aba <strong>Detalhes de pagamento</strong>.</p>
 </li>
 <li>
-<p>Localize a cobrança pelas colunas <strong>Descrição</strong>, <strong>Data de vencimento</strong>, <strong>Valor</strong>, <strong>Situação</strong>, <strong>Forma de pagamento</strong> e <strong>NFS-e</strong>.</p>
+<p>Leia o aviso da aba e confirme se o nome exibido é <strong>OLIST TINY TECNOLOGIA LTDA</strong>.</p>
 </li>
 <li>
-<p>Filtre a situação entre <strong>pendentes</strong> e <strong>pagas</strong>, se precisar restringir a lista. Sem cobranças pagas, o filtro <strong>pagas</strong> deixa a lista vazia.</p>
+<p>Para restringir a lista, clique em <strong>filtrar por situação</strong> e escolha <strong>pendentes</strong> ou <strong>pagas</strong>. Clique em <strong>limpar filtros</strong> para voltar à lista sem filtro.</p>
 </li>
 <li>
-<p>Consulte a coluna <strong>NFS-e</strong>. Nas cobranças em atraso, a célula contém apenas um traço, sem link, botão ou pedido para abrir, baixar ou solicitar a nota. A nota fiscal de serviço não fica disponível para abertura.</p>
-<p><img src="screenshots/1.png" alt="Tabela de cobranças com a coluna NFS-e sem link de nota" /></p>
+<p>Na tabela, confira <strong>Descrição</strong>, <strong>Data de vencimento</strong>, <strong>Valor</strong>, <strong>Situação</strong>, <strong>Forma de pagamento</strong> e <strong>NFS-e</strong>. Clique no chevron da linha para expandir a composição da fatura.</p>
+<p><img src="screenshots/1.png" alt="Aba Detalhes de pagamento com aviso do beneficiário, cobrança atrasada e composição expandida" /></p>
+</li>
+<li>
+<p>Clique em <strong>baixar boleto</strong> na cobrança desejada. A fatura fica visível na tabela e, ao expandir a linha, a composição é listada abaixo. Em cobrança com vencimento anterior a hoje, a página informa que não é possível imprimir o boleto porque a data de vencimento deve ser maior ou igual à data atual.</p>
+<p><img src="screenshots/2.png" alt="Página informando que não é possível imprimir o boleto com vencimento anterior a hoje" /></p>
 </li>
 </ol>
+<h2>Resultado</h2>
+<p>O boleto gerado pela mensalidade em aberto traz a data de processamento do dia e instruções de pagamento após o vencimento, com multa, juros e prazo de devolução impressos no título. Em <strong>Detalhes de pagamento</strong>, a cobrança aparece com situação, vencimento e valor, e o chevron revela as linhas da composição da fatura.</p>
 <h2>Informações adicionais</h2>
-<h3>Os dados de cobrança não exibem a nota emitida</h3>
-<p>Na aba <strong>Dados de cobrança</strong>, o aviso <strong>Dados de cobrança utilizados pela Olist</strong> informa que os dados cadastrais são usados pela Olist para gerar boletos e notas de serviço. Essa aba não exibe a nota já emitida.</p>
+<ul>
+<li>A composição da fatura pode incluir itens de assinatura, extensões e descontos.</li>
+</ul>
 </article>
 </body>
 </html>
