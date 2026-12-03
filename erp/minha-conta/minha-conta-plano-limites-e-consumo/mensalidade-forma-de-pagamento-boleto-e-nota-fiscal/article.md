@@ -1,38 +1,26 @@
-# Mensalidade: forma de pagamento, boleto e nota fiscal
+# Como acessar a nota fiscal da mensalidade
 
-Na aba **Forma de pagamento**, em **Início > Minha conta**, você consulta como a mensalidade do ERP da Olist é cobrada. A tela mostra o plano, o valor, a data de inscrição, o dia de vencimento, a periodicidade e a forma de pagamento atual.
-
-Você também vê a opção de outra forma de pagamento, filtra as cobranças, baixa o boleto quando o botão existe e confere a nota fiscal de serviço na coluna **NFS-e**.
+No ERP da Olist, a nota fiscal de serviço da mensalidade fica prevista na coluna **NFS-e**, na aba **Detalhes de pagamento** de **Minha conta**. Você localiza a cobrança e confere nessa coluna se a nota está disponível.
 
 ## Pré-requisitos
-- No plano Conta Digital da Olist, as abas de pagamento não ficam disponíveis.
-- Se a aba **Forma de pagamento** não aparecer, peça acesso ao administrador da conta.
+- Contas no plano Conta Digital da Olist não acessam as abas **Forma de pagamento** e **Detalhes de pagamento**.
+- Se a aba **Detalhes de pagamento** não aparecer, peça acesso ao administrador da conta.
 
 ## Importante
-- Para trocar para **Cartão de Crédito**, a opção só aparece quando a forma de pagamento atual não é cartão de crédito.
-- Para trocar para **Boleto**, a opção só aparece quando a forma atual não é boleto.
-- No plano Mastercard, a opção **Boleto** não aparece para troca da forma de pagamento.
-- A opção **PayPal** só aparece quando a forma de pagamento atual já é PayPal.
+- O link **baixar boleto** e a impressão em **Forma de pagamento** abrem o boleto, não a nota fiscal de serviço.
+- Expandir a linha da cobrança mostra apenas **Sem itens** e não abre a nota.
+- O menu **Ações** lista apenas **alterar meus dados** e **adicionar extensões**, sem ação de nota fiscal.
 
 ## Instruções
 1. Acesse **Início > Minha conta**.
-2. Abra a aba **Forma de pagamento**.
-3. Confira o plano, o valor, a data de inscrição, o dia de vencimento, a periodicidade e a forma de pagamento atual.
+2. Abra a aba **Detalhes de pagamento**.
+3. Localize a cobrança pelas colunas **Descrição**, **Data de vencimento**, **Valor**, **Situação**, **Forma de pagamento** e **NFS-e**.
+4. Filtre a situação entre **pendentes** e **pagas**, se precisar restringir a lista. Sem cobranças pagas, o filtro **pagas** deixa a lista vazia.
+5. Consulte a coluna **NFS-e**. Nas cobranças em atraso, a célula contém apenas um traço, sem link, botão ou pedido para abrir, baixar ou solicitar a nota. A nota fiscal de serviço não fica disponível para abertura.
 
-   ![Forma de pagamento com boleto e opção Cartão de Crédito](screenshots/44.png)
-
-4. Use a outra opção exibida na tela para trocar a forma de pagamento.
-5. Abra **Detalhes de pagamento**.
-6. Filtre por **situação**, como **pagas** ou **pendentes**. Para remover o filtro, clique em **Limpar filtros**.
-
-   ![Detalhes de pagamento com filtro de situação, boleto e coluna NFS-e](screenshots/45.png)
-
-7. Clique em **baixar boleto** ou **imprimir** na cobrança, quando o botão existir, e confira a coluna **NFS-e**.
-
-## Resultado
-Você entende como a mensalidade é cobrada, localiza o boleto quando o botão está disponível e vê se há NFS-e na cobrança.
+   ![Tabela de cobranças com a coluna NFS-e sem link de nota](screenshots/1.png)
 
 ## Informações adicionais
-### A tela de upgrade também mostra a forma de pagamento
+### Os dados de cobrança não exibem a nota emitida
 
-Em **Início > Upgrade de plano**, você confere o plano atual, o valor, a periodicidade, a forma de pagamento e a opção **Alterar pagamento**.
+Na aba **Dados de cobrança**, o aviso **Dados de cobrança utilizados pela Olist** informa que os dados cadastrais são usados pela Olist para gerar boletos e notas de serviço. Essa aba não exibe a nota já emitida.
