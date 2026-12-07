@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como configurar a natureza de operação</title>
+</head>
+<body>
+<article>
+<h1>Como configurar a natureza de operação</h1>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>A empresa precisa ter NF-e, notas fiscais, nota de entrada ou NFC-e para abrir a tela.</li>
+<li>Para natureza de saída, a empresa precisa ter NF-e, notas fiscais ou nota de entrada.</li>
+<li>Tenha em mãos os dados fiscais da operação: finalidade, regime tributário, CFOP, CSOSN ou CST e alíquotas.</li>
+<li>Se a opção não aparecer para você, peça acesso ao administrador da conta.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Nenhum campo do formulário indica obrigatoriedade.</li>
+<li>Para gravar uma exceção, informe uma regra válida. Sem isso, a tela informa <strong>Não foi possível salvar o cadastro</strong> e <strong>Uma regra de exceção válida deve ser informada</strong>.</li>
+<li>A aba <strong>DIFAL (ICMS-ST)</strong> só aparece em natureza de saída e quando o DIFAL de ICMS-ST está habilitado para a empresa.</li>
+<li>A seção de retenções só aparece quando a exibição dos campos de retenção da nota fiscal está habilitada.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Incluir a natureza de operação</h3>
+<ol>
+<li>Acesse <strong>Configurações &gt; Configurações ERP &gt; Configurações do Sistema ERP &gt; Notas Fiscais &gt; Naturezas de operação de saída (tributação)</strong>.
+Na lista, pesquise pela descrição e use o filtro <strong>Sem filtro</strong>, <strong>Ativas</strong> ou <strong>Inativas</strong>. Para voltar à lista completa, use <strong>limpar filtros</strong>.</li>
+</ol>
+<p><img src="screenshots/1.png" alt="Lista de naturezas de operação" /></p>
+<ol start="2">
+<li>
+<p>Clique em <strong>incluir natureza de operação</strong>.</p>
+</li>
+<li>
+<p>Preencha os dados da natureza.</p>
+</li>
+</ol>
+<h4>Dados da natureza</h4>
+<ul>
+<li><strong>Descrição</strong></li>
+<li><strong>Finalidade</strong>: <strong>Normal</strong>, <strong>Devolução</strong>, <strong>Bonificação</strong> ou <strong>Remessa</strong></li>
+<li><strong>Código de regime tributário</strong>: <strong>Simples nacional</strong>, <strong>Simples nacional - excesso de sublimite</strong>, <strong>Regime normal</strong> ou <strong>Microempreendedor Individual (MEI)</strong></li>
+<li><strong>Série</strong></li>
+<li><strong>Consumidor final</strong>: <strong>Sim</strong> ou <strong>Não</strong></li>
+<li><strong>Observações padrões para notas desta operação</strong>: para exibir valores, use as variáveis disponíveis</li>
+</ul>
+<p><img src="screenshots/11.png" alt="Cabeçalho do formulário da natureza de operação" /></p>
+<ol start="4">
+<li>Abra a aba <strong>Simples</strong> e informe a tributação do Simples.</li>
+</ol>
+<h4>Aba Simples</h4>
+<ul>
+<li><strong>Código de situação da operação no Simples nacional (CSOSN)</strong>: <strong>101</strong>, <strong>102</strong>, <strong>103</strong>, <strong>201</strong>, <strong>202</strong>, <strong>203</strong>, <strong>300</strong>, <strong>400</strong>, <strong>500</strong> ou <strong>900</strong>. O código <strong>400</strong> aparece como <strong>Não tributada</strong>.</li>
+<li><strong>CFOP</strong>: código fiscal da operação. Use <strong>Pesquisar</strong> para localizar o código.</li>
+<li><strong>ICMS DIFAL para não contribuinte</strong>: <strong>Sim</strong> ou <strong>Não</strong>. O texto ao lado é <strong>ICMS para a UF de Destino</strong>.</li>
+<li><strong>Código de benefício fiscal</strong></li>
+<li><strong>Observações do Simples</strong> e <strong>Informações ao Fisco</strong>: para exibir valores, use as variáveis disponíveis</li>
+</ul>
+<p><img src="screenshots/2.png" alt="Aba Simples da natureza de operação" /></p>
+<ol start="5">
+<li>Abra as abas <strong>IPI</strong>, <strong>ISSQN</strong>, <strong>PIS</strong> e <strong>COFINS</strong> e informe a situação tributária, a alíquota, a base quando existir, as observações e as informações ao Fisco de cada imposto.</li>
+</ol>
+<h4>IPI</h4>
+<ul>
+<li><strong>CST do IPI</strong>: <strong>50 - Saída tributada</strong>, <strong>51</strong> alíquota zero, <strong>52</strong> isenta, <strong>53</strong> não tributada, <strong>54</strong> imune, <strong>55</strong> suspensão, <strong>99 Outras saídas</strong> ou <strong>Não destacar IPI</strong></li>
+<li><strong>Alíquota</strong></li>
+<li><strong>Código de enquadramento</strong></li>
+</ul>
+<p><img src="screenshots/3.png" alt="Aba IPI" /></p>
+<h4>ISSQN</h4>
+<ul>
+<li><strong>CST do ISSQN</strong>: situação tributária, como tributado ou isento</li>
+<li><strong>Alíquota</strong></li>
+<li><strong>Base</strong></li>
+<li><strong>Descontar ISS</strong>: <strong>Sim</strong> ou <strong>Não</strong></li>
+<li><strong>Observações do ISSQN</strong></li>
+<li><strong>Informações ao Fisco</strong></li>
+</ul>
+<p><img src="screenshots/4.png" alt="Aba ISSQN" /></p>
+<h4>PIS e COFINS</h4>
+<p>O <strong>CST do PIS e do COFINS</strong> usa a mesma lista nas duas abas:</p>
+<ul>
+<li><strong>01</strong> a <strong>09</strong>: tributável normal, diferenciada, por unidade, monofásica alíquota zero, ST, alíquota zero, isenta, sem incidência ou suspensão</li>
+<li><strong>49 Outras Operações de Saída</strong></li>
+<li><strong>50</strong> a <strong>56</strong>: direito a crédito</li>
+<li><strong>60</strong> a <strong>67</strong>: crédito presumido</li>
+<li><strong>70 Aquisição sem Direito a Crédito</strong></li>
+<li><strong>71 Isenção</strong></li>
+<li><strong>72 Suspensão</strong></li>
+<li><strong>73 Alíquota Zero</strong></li>
+</ul>
+<p>Informe também <strong>Alíquota</strong>, <strong>Base</strong>, as observações do imposto e <strong>Informações ao Fisco</strong>.</p>
+<p><img src="screenshots/5.png" alt="Aba PIS" /></p>
+<p><img src="screenshots/6.png" alt="Aba COFINS" /></p>
+<ol start="6">
+<li>Se a regra geral não bastar, clique em <strong>Adicionar exceção</strong>.
+Escolha os estados em <strong>Quando o destinatário for um destes estados</strong> ou clique em <strong>Qualquer estado</strong>.
+Escolha as origens em <strong>Para as seguintes origens</strong> ou clique em <strong>Qualquer origem</strong>. As origens são:</li>
+</ol>
+<ul>
+<li><strong>0</strong> Nacional, exceto 3 a 5</li>
+<li><strong>1</strong> Estrangeira, importação direta, exceto 6</li>
+<li><strong>2</strong> Estrangeira, mercado interno, exceto 7</li>
+<li><strong>3</strong> Nacional, com conteúdo de importação acima de 40% e até 70%</li>
+<li><strong>4</strong> Nacional, com processos produtivos básicos</li>
+<li><strong>5</strong> Nacional, com conteúdo de importação até 40%</li>
+<li><strong>6</strong> Estrangeira, importação direta, sem similar</li>
+<li><strong>7</strong> Estrangeira, mercado interno, sem similar</li>
+<li><strong>8</strong> Nacional, com conteúdo de importação acima de 70%</li>
+</ul>
+<p>Inclua <strong>Produto</strong> com <strong>Código (SKU)</strong> ou <strong>NCM</strong> e salve a linha. Avance com <strong>próximo</strong> somente depois de informar uma regra válida.</p>
+<p><img src="screenshots/7.png" alt="Painel Adicionar exceção" /></p>
+<p><img src="screenshots/8.png" alt="Linha de produto na exceção" /></p>
+<p><img src="screenshots/9.png" alt="Linha de NCM na exceção" /></p>
+<ol start="7">
+<li>Clique em <strong>exibir</strong> em <strong>Configurações avançadas</strong>. Com a seção aberta, o link passa a ser <strong>ocultar</strong>.
+Defina os campos abaixo.</li>
+</ol>
+<h4>Configurações avançadas</h4>
+<ul>
+<li><strong>Preço considerado</strong>: <strong>Preço de custo</strong> ou <strong>Preço de venda ou promocional</strong>. O preço de custo não é acatado em pedidos de venda.</li>
+<li><strong>Enviar para expedição</strong>: <strong>Sim</strong> ou <strong>Não</strong></li>
+<li><strong>Considerar como receita no DRE</strong>: <strong>Sim</strong> ou <strong>Não</strong></li>
+<li><strong>Considerar CMV no DRE</strong>: <strong>Sim</strong> ou <strong>Não</strong></li>
+<li><strong>Considerar impostos no DRE</strong>: <strong>Sim</strong> ou <strong>Não</strong>. Com <strong>Sim</strong>, os impostos das notas e dos pedidos desta natureza entram nas deduções do DRE, mesmo sem considerar a operação como receita. Use <strong>Sim</strong> quando a empresa paga os impostos da operação, como em bonificação, doação ou brinde. Os meses já salvos do DRE só mudam depois de recalcular os valores.</li>
+<li><strong>Compra de produtor rural</strong>: <strong>Sim</strong> ou <strong>Não</strong></li>
+<li><strong>Permite lançamento e reserva de estoque</strong>: <strong>Sim</strong> ou <strong>Não</strong></li>
+<li><strong>Alíquota funrural</strong>: percentual</li>
+<li><strong>Descontar funrural do total faturado</strong>: <strong>Sim</strong> ou <strong>Não</strong></li>
+<li><strong>Venda para Zona Franca de Manaus</strong>: <strong>Não</strong>, <strong>Sim, com desoneração para todos os produtos</strong> ou <strong>Sim, com desoneração apenas origem nacional</strong></li>
+<li><strong>Redução da Base de Cálculo do ICMS-ST</strong>: <strong>Padrão</strong> ou <strong>Antes de somar o IPI</strong></li>
+<li><strong>Descontar desoneração do total da nota fiscal</strong>: <strong>Sim</strong> ou <strong>Não</strong></li>
+<li><strong>Itens compõem valor total da NF-e</strong>: <strong>Compõem total da nota fiscal</strong>; <strong>Compõem total da nota fiscal, mas sem gerar faturas no XML da NFe</strong> (o valor dos itens também não é considerado nas parcelas da nota fiscal); ou <strong>Não</strong> (todos os totalizadores e valores da nota são zerados)</li>
+</ul>
+<p><img src="screenshots/10.png" alt="Configurações avançadas da natureza" /></p>
+<p><img src="screenshots/12.png" alt="Ajuda de Considerar impostos no DRE" /></p>
+<p><img src="screenshots/17.png" alt="Ajuda de Preço considerado" /></p>
+<ol start="8">
+<li>Clique em <strong>salvar</strong>. O formulário grava a tributação e o tratamento da natureza de saída, inclusive o efeito no DRE.</li>
+</ol>
+<h3>Inativar a natureza de operação</h3>
+<ol>
+<li>
+<p>Na lista, deixe o filtro em <strong>Ativas</strong>.</p>
+</li>
+<li>
+<p>Abra o menu de ações da natureza.</p>
+</li>
+<li>
+<p>Clique em <strong>Inativar operação</strong>. A natureza ativa é inativada pelo menu da linha. As naturezas inativas ficam no filtro <strong>Inativas</strong>.</p>
+<p><img src="screenshots/13.png" alt="Menu da natureza ativa" /></p>
+</li>
+</ol>
+<h3>Reativar a natureza de operação</h3>
+<ol>
+<li>
+<p>Na lista, abra o filtro de situação e escolha <strong>Inativas</strong>.
+A lista mostra as colunas <strong>Descrição</strong>, <strong>CFOP</strong>, <strong>Padrão</strong>, <strong>Série</strong> e <strong>Consumidor final</strong>.</p>
+</li>
+<li>
+<p>Abra o menu de ações da linha.</p>
+</li>
+<li>
+<p>Clique em <strong>Ativar operação</strong>. No menu da natureza inativa, <strong>Ativar operação</strong> aparece no lugar de <strong>Inativar operação</strong>.</p>
+<p><img src="screenshots/14.png" alt="Menu da natureza inativa" /></p>
+</li>
+</ol>
+<h3>Ajustar as configurações adicionais de tributação</h3>
+<ol>
+<li>
+<p>Na lista, clique em <strong>Configurações</strong>, ao lado de <strong>incluir natureza de operação</strong>.</p>
+</li>
+<li>
+<p>Ajuste as regras gerais de impostos, frete e bases de cálculo. Essas opções valem para a empresa e ficam separadas do cadastro de cada natureza.</p>
+<ul>
+<li><strong>Impostos e frete na primeira parcela</strong>: cobra impostos e frete na primeira parcela das notas fiscais de saída, pedidos de venda e propostas comerciais</li>
+<li><strong>Considerar valor do frete na base de cálculo do IPI</strong></li>
+<li><strong>Remover ICMS na base de cálculo do PIS/COFINS</strong></li>
+<li><strong>Remover também o FCP</strong></li>
+<li><strong>Remover ICMS DIFAL na base de cálculo do PIS/COFINS</strong></li>
+<li><strong>Remover também o FCP do DIFAL</strong></li>
+<li><strong>Considerar desconto do item na base de cálculo do ICMS ST</strong></li>
+<li><strong>Considerar desconto do item na base de cálculo do IPI</strong></li>
+<li><strong>Calcular automaticamente o valor aproximado dos impostos</strong>: <strong>Sim - Em todas as notas fiscais</strong>, <strong>Sim - Apenas em notas fiscais para consumidor final</strong> ou <strong>Não</strong></li>
+<li><strong>Subtrair e recalcular valor do IPI em vendas originadas do e-commerce</strong>: <strong>Não</strong>, <strong>Apenas para pedidos importados do e-commerce</strong> ou <strong>Para pedidos importados do e-commerce e recebidos por API</strong></li>
+<li><strong>Natureza de operação Tributação</strong></li>
+</ul>
+<p><img src="screenshots/15.png" alt="Configurações adicionais de tributação" /></p>
+</li>
+<li>
+<p>Clique em <strong>salvar</strong>.</p>
+</li>
+</ol>
+<h3>Usar ações da linha e em lote</h3>
+<ol>
+<li>
+<p>Abra o menu da linha para <strong>Clonar operação</strong>, <strong>Tornar padrão para venda</strong>, <strong>Tornar padrão para NFC-e</strong>, <strong>Tornar operação de entrada</strong> ou <strong>Enviar natureza para empresas</strong>.
+<strong>Tornar padrão para venda</strong> aparece no menu da natureza inativa. Para tornar a natureza uma operação de entrada, a empresa precisa ter nota de entrada.</p>
+</li>
+<li>
+<p>Marque a caixa da linha para exibir <strong>Enviar naturezas para empresas</strong> e <strong>Excluir naturezas de operação</strong>.</p>
+<p><img src="screenshots/16.png" alt="Ações em lote da lista" /></p>
+</li>
+</ol>
+</article>
+</body>
+</html>
