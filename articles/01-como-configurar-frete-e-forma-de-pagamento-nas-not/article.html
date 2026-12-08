@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como configurar frete e forma de pagamento nas notas fiscais do Mercado Livre</title>
+</head>
+<body>
+<article>
+<h1>Como configurar frete e forma de pagamento nas notas fiscais do Mercado Livre</h1>
+<p>Na integração do Mercado Livre conectada, você define como o ERP da Olist trata o frete e a forma de recebimento dos pedidos importados. Você importa e destaca o valor do frete no pedido de venda, associa a forma de frete e a forma de recebimento e escolhe como processar a diferença entre o valor da nota fiscal e o pagamento integrado.</p>
+<p>As opções ficam na própria integração, nas abas <strong>Pedidos</strong> e <strong>Mapeamentos</strong>.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>A integração com o Mercado Livre precisa estar conectada.</li>
+<li>A forma de envio, a forma de frete e a forma de recebimento que você vai escolher nos seletores já precisam existir no ERP.</li>
+<li>A categoria financeira padrão é escolhida entre as categorias já cadastradas no ERP.</li>
+<li>Para obter o código a partir de um pedido, tenha o <strong>Order ID</strong> e o <strong>Shipment ID</strong>.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li><strong>Pedidos</strong> e <strong>Mapeamentos</strong> desta integração não importam o mapeamento por planilha.</li>
+<li>Não há campo de desconto de frete na nota em <strong>Fluxo de Pedidos</strong>, <strong>Dados Fiscais</strong>, <strong>Formas de Frete</strong> ou <strong>Formas de Recebimento</strong>.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Destacar o valor do frete no pedido</h3>
+<ol>
+<li>
+<p>Acesse <strong>Início &gt; Integrações</strong>.</p>
+</li>
+<li>
+<p>Na integração Mercado Livre conectada, clique em <strong>gerenciar</strong>.</p>
+<p><img src="screenshots/1.png" alt="Lista de integrações para gerenciar a integração Mercado Livre conectada" /></p>
+</li>
+<li>
+<p>Abra <strong>Pedidos &gt; Fluxo de Pedidos</strong>.</p>
+</li>
+<li>
+<p>Marque <strong>Importar valor do frete nos pedidos</strong>. Com essa opção, o ERP identifica e destaca no pedido de venda o valor correspondente ao frete.</p>
+<p><img src="screenshots/17.png" alt="Importar valor do frete nos pedidos em Fluxo de Pedidos" /></p>
+</li>
+<li>
+<p>Clique em <strong>Salvar</strong>. A opção fica marcada para o ERP identificar e destacar no pedido de venda o valor do frete.</p>
+</li>
+</ol>
+<h3>Mapear a forma de frete</h3>
+<ol>
+<li>
+<p>Na integração Mercado Livre conectada, abra <strong>Mapeamentos &gt; Formas de Frete</strong>. O mapeamento faz o ERP identificar e preencher automaticamente a forma de frete dos pedidos de venda importados.</p>
+<p><img src="screenshots/4.png" alt="Submenu de Mapeamentos com Formas de Frete e Formas de Recebimento" /></p>
+</li>
+<li>
+<p>Clique em <strong>Adicionar</strong>.</p>
+<p><img src="screenshots/5.png" alt="Formas de Frete antes de adicionar uma linha" /></p>
+<p><img src="screenshots/6.png" alt="Nova linha de frete com Forma de envio, Forma de frete e Código na integração" /></p>
+</li>
+<li>
+<p>Em <strong>Forma de envio</strong>, abra a busca, selecione a forma de envio e confirme.</p>
+<p><img src="screenshots/7.png" alt="Busca de Forma de envio" /></p>
+</li>
+<li>
+<p>Em <strong>Forma de frete</strong>, selecione a forma de frete do ERP.</p>
+</li>
+<li>
+<p>Abra o relacionamento de <strong>Código na integração</strong>. Escolha <strong>Informar código manualmente</strong>, digite o código e clique em <strong>Selecionar</strong>. No mesmo modal, você também pode obter o código a partir de um pedido.</p>
+<p><img src="screenshots/8.png" alt="Modal Relacionar forma de frete" /></p>
+<p><img src="screenshots/9.png" alt="Código informado manualmente antes de Selecionar" /></p>
+<p><img src="screenshots/20.png" alt="Linha de frete com forma de envio, forma de frete e código na integração" /></p>
+</li>
+<li>
+<p>Clique em <strong>Salvar</strong>. A linha mostra a forma de envio, a forma de frete e o código na integração.</p>
+</li>
+</ol>
+<h3>Mapear a forma de recebimento</h3>
+<ol>
+<li>
+<p>Na integração Mercado Livre conectada, abra <strong>Mapeamentos &gt; Formas de Recebimento</strong>.</p>
+</li>
+<li>
+<p>Se a importação estiver desligada, clique em <strong>habilitar importação</strong> para marcar <strong>Importar forma de recebimento nos pedidos</strong>.</p>
+<p><img src="screenshots/11.png" alt="Formas de Recebimento com a importação desligada" /></p>
+<p><img src="screenshots/12.png" alt="Importação habilitada, com os padrões ainda sem escolha" /></p>
+</li>
+<li>
+<p>Selecione <strong>Forma de recebimento padrão</strong> e <strong>Categoria financeira padrão dos pedidos</strong>. A forma padrão vale para esta integração quando nenhuma outra forma já mapeada for identificada.</p>
+<p><img src="screenshots/13.png" alt="Forma de recebimento padrão e categoria financeira padrão selecionadas" /></p>
+<p><img src="screenshots/19.png" alt="Ajuda da forma de recebimento padrão" /></p>
+</li>
+<li>
+<p>Clique em <strong>Adicionar forma de recebimento</strong> e selecione a forma de recebimento e o meio de recebimento.</p>
+</li>
+<li>
+<p>Abra <strong>Relacionar forma de recebimento</strong>. Informe o código em <strong>Informar código manualmente</strong>, ou preencha <strong>Order ID</strong> e <strong>Shipment ID</strong>, e clique em <strong>Selecionar</strong>.</p>
+<p><img src="screenshots/14.png" alt="Modal Relacionar forma de recebimento" /></p>
+<p><img src="screenshots/15.png" alt="Linha com forma de recebimento, meio e código na integração" /></p>
+</li>
+<li>
+<p>Clique em <strong>Salvar</strong>. A importação fica habilitada, os padrões ficam selecionados e a linha exibe a forma de recebimento, o meio e o código na integração.</p>
+</li>
+</ol>
+<h3>Definir a divergência entre nota fiscal e pagamento integrado</h3>
+<ol>
+<li>
+<p>Na integração Mercado Livre conectada, abra <strong>Pedidos &gt; Fluxo de Pedidos</strong>.</p>
+</li>
+<li>
+<p>Localize <strong>Defina como processar valores diferentes entre nota fiscal e pagamento integrado</strong>.</p>
+<p><img src="screenshots/16.png" alt="Regra de valores diferentes entre nota fiscal e pagamento integrado" /></p>
+</li>
+<li>
+<p>Escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal de venda (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>. Na opção recomendada, se o ERP identificar divergência nos valores, o pagamento será considerado como não integrado.</p>
+</li>
+<li>
+<p>Em <strong>Intermediador</strong>, mantenha <strong>Sem intermediador</strong> ou selecione um intermediador adicionado. Se couber ao caso, marque também <strong>Importar parcelas dos pedidos</strong>.</p>
+<p><img src="screenshots/18.png" alt="Lista do Intermediador" /></p>
+</li>
+<li>
+<p>Clique em <strong>Salvar</strong>. A regra escolhida permanece selecionada na tela, ao lado do intermediador.</p>
+</li>
+</ol>
+<h2>Resultado</h2>
+<p>Em <strong>Fluxo de Pedidos</strong>, <strong>Importar valor do frete nos pedidos</strong> permanece marcado e a regra de divergência entre nota fiscal e pagamento integrado permanece selecionada. Em <strong>Formas de Frete</strong> e <strong>Formas de Recebimento</strong>, as linhas exibem os dados mapeados.</p>
+<h2>Informações adicionais</h2>
+<ul>
+<li>A <strong>Forma de recebimento padrão</strong> é usada nesta integração quando não for identificada outra forma já mapeada.</li>
+<li>Ao habilitar a importação em <strong>Formas de Recebimento</strong>, a tela mostra <strong>Forma de recebimento padrão</strong>, <strong>Categoria financeira padrão dos pedidos</strong> e <strong>Adicionar forma de recebimento</strong>.</li>
+</ul>
+</article>
+</body>
+</html>
