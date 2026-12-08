@@ -1,30 +1,27 @@
 # Filtrar o Balancete por mais de uma conta financeira
 
-No Balancete, em **Finanças > Relatórios**, você vê as entradas e saídas de um mês ou de um intervalo. Você prepara o relatório para todas as contas financeiras ou para uma única conta.
+## Pré-requisitos
+- Tenha contas financeiras cadastradas. O filtro **Conta** lista as contas existentes da empresa.
+- Se a opção não aparecer para você, peça acesso ao administrador da conta.
 
 ## Importante
-- Não é possível filtrar por mais de uma conta ao mesmo tempo. Em **Conta**, a lista aceita só **Todas** ou uma conta financeira.
-- **Considerar transferências** só aparece quando **Conta** está em **Todas**.
+- Ao gerar com **Período** em **Intervalo** e **Visualização** em **Por dia**, o período precisa ter no máximo 2 meses.
+- Ao gerar com **Período** em **Intervalo** e **Visualização** em **Por semana**, o período precisa ter no máximo 6 meses.
 
 ## Instruções
 1. Acesse **Finanças > Relatórios**.
+2. Clique em **Balancete**, no grupo **Geral**.
 
-   ![Lista de relatórios com Balancete](screenshots/2.png)
+   ![Balancete no grupo Geral da lista de relatórios](screenshots/4.png)
 
-2. Abra **Balancete**.
+3. Abra a lista em **Conta**. O filtro não é obrigatório: fechado e sem marcação, mostra **Todas**. Cada conta tem uma caixa de seleção, e a lista inclui **Selecionar todas**.
 
-   ![Balancete com período do mês e Conta em Todas](screenshots/3.png)
+   ![Filtro Conta aberto, com caixa de seleção por conta](screenshots/1.png)
 
-3. Em **Período**, mantenha **do mês** e confira **Mês**. O campo não é obrigatório. Use o formato MM/AAAA.
-
-4. Para um intervalo, clique em **intervalo** e informe **De** e **Até**. Os campos não são obrigatórios. Use o formato DD/MM/AAAA.
-
-   ![Balancete com período em intervalo](screenshots/5.png)
-
-5. Em **Conta**, escolha **Todas** ou uma conta financeira. Com uma conta específica, **Conta** mostra só essa conta.
-
-   ![Balancete com uma conta financeira selecionada](screenshots/4.png)
-
-6. Se **Conta** estiver em **Todas**, marque ou desmarque **Considerar transferências** para incluir ou não as transferências.
-
-7. Clique em **gerar** para montar o balancete com todas as contas ou com a conta escolhida.
+4. Marque mais de uma conta e feche a lista. O controle mostra os nomes separados por vírgula.
+5. Ajuste os outros filtros, se quiser. Nenhum deles é obrigatório.
+ - Escolha **Do mês** ou **Intervalo** em **Período**. Com **Do mês**, preencha **Mês** no formato MM/AAAA.
+ - Marque as categorias na lista de **Categoria**.
+ - Escolha **Automática**, **Por dia**, **Por semana** ou **Por mês** em **Visualização**.
+ - Escolha **Não exibir**, **Linhas** ou **Barras** em **Tipo do gráfico**.
+6. Clique em **Gerar**. A consulta usa as contas marcadas, e o filtro continua mostrando os nomes escolhidos. Se não houver registros, a tela exibe **A consulta não retornou nenhum registro. Tente refazer a consulta com outros parâmetros.**
