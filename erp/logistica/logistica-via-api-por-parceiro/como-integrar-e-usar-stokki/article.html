@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar Stokki</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar Stokki</h1>
+<p>A Stokki WMS, no ERP da Olist, permite que a equipe da integração opere nesta conta pelas APIs. Você copia as credenciais da conta, envia esses dados à equipe e define como o estoque do ERP entra na integração.</p>
+<p>Em <strong>Início &gt; Integrações</strong>, você instala a Stokki WMS, confere o nome da integração e escolhe a atualização de estoque da loja virtual, os depósitos considerados e o lançamento de estoque para saídas.</p>
+<h2>Importante</h2>
+<ul>
+<li>O <strong>Identificador do integrador</strong> e o <strong>Token</strong> identificam a conta. Copie e envie esses dados só à equipe da integração. Não publique esses valores.</li>
+<li>Depósitos com situação <strong>não habilitado</strong> ficam de fora da integração. O saldo de depósitos de uma empresa conectada que não recebe dados desta empresa também fica de fora, até o envio de dados dessa empresa ser habilitado.</li>
+<li>Com a reserva de estoque habilitada na conta, a tela não recomenda <strong>Automático ao salvar o pedido</strong>, porque essa opção invalida a utilização da reserva.</li>
+</ul>
+<h2>Instruções</h2>
+<ol>
+<li>
+<p>Acesse <strong>Início &gt; Integrações</strong>.</p>
+</li>
+<li>
+<p>No cartão <strong>Stokki WMS</strong> de <strong>Minhas Integrações</strong>, com situação <strong>NÃO INSTALADA</strong>, clique em <strong>gerenciar</strong>. O mesmo assistente abre em <strong>Adicionar integração</strong>, no cartão <strong>Stokki WMS</strong> da categoria <strong>Outra Integração</strong>, pelo link <strong>instalar</strong>.</p>
+<p><img src="screenshots/1.png" alt="Cartão Stokki WMS em Minhas Integrações, situação NÃO INSTALADA, com gerenciar" /></p>
+</li>
+<li>
+<p>Na aba <strong>Conexão</strong>, confira <strong>Nome da integração no ERP</strong>. O campo não é obrigatório e já vem preenchido com <strong>Stokki WMS</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Credenciais de acesso</strong>, copie <strong>Identificador do integrador</strong> e <strong>Token</strong> pelos botões de copiar. Envie esses dados à equipe da Stokki. Não digite o token. O token é o identificador único da conta no ERP e permite operações nesta conta pelas APIs. A palavra <strong>APIs</strong> é um link.</p>
+<p><img src="screenshots/2.png" alt="Aba Conexão com nome da integração, identificador do integrador e token" /></p>
+</li>
+<li>
+<p>Se precisar de orientação, clique em <strong>Ficou com alguma dúvida?</strong> e em <strong>Acesse a ajuda sobre a integração</strong>.</p>
+</li>
+<li>
+<p>Abra a aba <strong>Produtos</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Atualizar estoque na loja virtual a partir do ERP</strong>, escolha <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>. O campo não é obrigatório. <strong>Enviar saldo disponível</strong> equivale ao saldo físico menos as reservas de estoque.</p>
+<p><img src="screenshots/3.png" alt="Aba Produtos com as opções de atualização de estoque e o início da tabela de depósitos" /></p>
+</li>
+<li>
+<p>Em <strong>Depósitos considerados nesta integração</strong>, confira os depósitos da conta. A opção <strong>Todos Próprios</strong> corresponde a depósitos de todas as empresas do grupo. Depósitos <strong>não habilitado</strong> não entram na integração.</p>
+</li>
+<li>
+<p>Se a tela avisar que uma empresa conectada não recebe dados desta empresa, habilite o envio de dados dessa empresa para o saldo dos depósitos dela ser considerado.</p>
+</li>
+<li>
+<p>Em <strong>Lançamento de estoque para saídas</strong>, escolha <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong>, <strong>Automático ao autorizar a nota fiscal</strong>, <strong>Automático ao salvar a nota fiscal</strong>, <strong>Automático ao salvar o pedido</strong> ou <strong>Automático ao marcar pedido como enviado</strong>. O campo não é obrigatório.</p>
+</li>
+<li>
+<p>Marque <strong>Utilizar estoque de segurança</strong> somente se quiser usar essa regra. A opção não é obrigatória.</p>
+</li>
+<li>
+<p>Clique em <strong>Salvar e avançar</strong>. Esse botão grava a configuração e avança.</p>
+</li>
+</ol>
+<h2>Informações adicionais</h2>
+<h3>O cartão permanece não instalado até salvar</h3>
+<p>Enquanto a configuração não é salva, o cartão <strong>Stokki WMS</strong> em <strong>Minhas Integrações</strong> continua <strong>NÃO INSTALADA</strong>.</p>
+</article>
+</body>
+</html>
