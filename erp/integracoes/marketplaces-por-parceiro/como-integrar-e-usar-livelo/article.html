@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar Livelo</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar Livelo</h1>
+<p>Em <strong>Integrações</strong>, você instala a Livelo e define como estoque, preços, produtos e pedidos circulam entre o canal e o ERP da Olist. Depois da instalação, o uso fica no card da Livelo, em <strong>gerenciar</strong>, nas abas que o conector oferecer.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Naturezas de operação, formas de recebimento e categorias financeiras usadas na configuração precisam já existir no ERP. Os campos apenas listam o que está cadastrado.</li>
+</ul>
+<h2>Instruções</h2>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>Clique em <strong>Adicionar integração</strong> e localize <strong>Livelo</strong>.</li>
+<li>Clique em <strong>instalar</strong>.</li>
+<li>Na tela <strong>Conectar Integração</strong>, confira <strong>Nome da integração no ERP</strong> e preencha os dados que a tela pedir para conectar a Livelo.</li>
+<li>Clique no botão de conectar da tela para confirmar a conexão. A Livelo passa a aparecer em <strong>Minhas Integrações</strong>.</li>
+<li>Em <strong>Minhas Integrações</strong>, localize o card da Livelo. Se precisar, use <strong>Pesquise pelo nome da integração</strong>. Clique em <strong>gerenciar</strong>.</li>
+<li>Abra só as abas que a Livelo mostrar e ajuste o que for usar.</li>
+</ol>
+<h4>Estoque, preços e produtos</h4>
+<ol start="8">
+<li>Se houver a aba <strong>Produtos</strong>, abra <strong>Regras de Estoque</strong>.</li>
+<li>Em <strong>Atualizar estoque</strong>, escolha <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>. Se houver tabela de depósitos, defina a regra em cada linha.</li>
+<li>Em <strong>Lançamento de estoque para saídas</strong>, escolha <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong>, <strong>Automático ao autorizar NF</strong>, ao salvar NF, ao salvar pedido ou ao marcar enviado. O texto de ajuda informa que a reserva está habilitada e que o lançamento automático ao salvar não é recomendado.</li>
+<li>Marque ou deixe desmarcado <strong>Utilizar estoque de segurança</strong>.</li>
+<li>Em <strong>Preços</strong>, escolha <strong>Preço fixo</strong>, <strong>Conforme lista de preços</strong> ou <strong>Conforme regras de preço</strong>. Informe <strong>Percentual</strong> com vírgula decimal e <strong>Adicional de frete</strong> em reais. Escolha <strong>Base simples</strong> ou <strong>Base por dentro</strong>.</li>
+<li>Se for usar regras, clique em <strong>adicionar regra de preço e pesos</strong>. Informe valor fixo (limite, adicional e valor máximo) ou faixa de peso (de, até e frete).</li>
+<li>Em <strong>Fluxo de Produtos</strong>, marque ou deixe desmarcado <strong>Enviar dias para preparação ao sincronizar</strong>.</li>
+</ol>
+<h4>Pedidos</h4>
+<ol start="15">
+<li>Se houver a aba <strong>Pedidos</strong>, abra <strong>Fluxo de Pedidos</strong>.</li>
+<li>Defina o <strong>Intermediador</strong>.</li>
+<li>Escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>. Na opção recomendada, divergência fica como pagamento não integrado.</li>
+<li>Se houver <strong>Dados Fiscais</strong>, escolha <strong>Natureza de operação para venda</strong>.</li>
+<li>Para usar outra natureza em contribuinte, marque <strong>Definir natureza de operação diferente para destinatários contribuintes do ICMS</strong> e escolha <strong>Natureza de operação de venda para destinatários contribuintes do ICMS</strong>. O ERP identifica o contribuinte e aplica a natureza selecionada.</li>
+</ol>
+<h4>Mapeamentos</h4>
+<ol start="20">
+<li>Se houver a aba <strong>Mapeamentos</strong>, em <strong>Situações de Pedidos</strong> use <strong>adicionar situações padrão</strong> ou <strong>adicionar mapeamento de situação</strong>.</li>
+<li>Informe <strong>Código da situação no E-commerce</strong> e escolha <strong>Situação no Sistema ERP</strong>.</li>
+<li>Use <strong>Permite retroceder situação dos pedidos na sincronização de situações</strong> se a situação puder voltar na sincronização.</li>
+<li>Em <strong>Formas de Recebimento</strong>, clique em <strong>habilitar importação</strong> se a importação ainda não estiver ativa.</li>
+<li>Com <strong>Importar forma de recebimento nos pedidos</strong> ligado, escolha <strong>Forma de recebimento padrão</strong> e <strong>Categoria financeira padrão dos pedidos</strong>.</li>
+</ol>
+<h4>Notificações</h4>
+<ol start="25">
+<li>Se houver a aba <strong>Notificações</strong>, em <strong>Urls de notificações</strong> preencha só as URLs completas que o canal deve receber: <strong>URL para envio de produtos</strong>, <strong>URL de notificações do estoque</strong>, <strong>URL para envio dos preços</strong>, <strong>URL para envio de alteração na situação de pedidos</strong>, <strong>URL para envio do rastreio</strong> e <strong>URL para envio da nota fiscal</strong>.</li>
+<li>Em <strong>Notificações de Email</strong>, marque ou deixe desmarcado <strong>Enviar e-mail de rastreamento ao alterar a situação no ERP para enviado</strong> e <strong>Enviar e-mail de entrega ao alterar a situação no ERP para entregue</strong>.</li>
+<li>Clique em <strong>salvar</strong> para gravar a configuração.</li>
+</ol>
+<h2>Resultado</h2>
+<p>A Livelo instalada fica em <strong>Minhas Integrações</strong>, com o link <strong>gerenciar</strong>. Com a integração em uso, <strong>gerenciar</strong> abre as abas do conector.</p>
+<h2>Informações adicionais</h2>
+<ul>
+<li>No botão de ações do card, você inicia <strong>Inativar integração</strong>, <strong>Excluir todos os anúncios no ERP</strong> ou <strong>Excluir integração</strong>.</li>
+<li><strong>Excluir todos os anúncios no ERP</strong> só aparece quando essa função foi liberada para a empresa. Se a opção não aparecer para você, peça acesso ao administrador da conta.</li>
+</ul>
+</article>
+</body>
+</html>
