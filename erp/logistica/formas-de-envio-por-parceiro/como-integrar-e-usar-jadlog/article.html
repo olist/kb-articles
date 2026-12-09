@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar Jadlog</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar Jadlog</h1>
+<p>Em <strong>Formas de envio</strong>, no ERP da Olist, você cadastra a Jadlog com o token e os dados de contrato e coleta. Com a forma salva, você pode cotar, imprimir etiqueta e rastrear, além de definir o remetente das etiquetas e os dados de rastreamento.</p>
+<p>O cadastro fica em <strong>Configurações &gt; Configurações ERP &gt; Vendas &gt; Expedição e Logística &gt; Formas de envio</strong>.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Tenha a chave de acesso à API da Jadlog (token). Quando a operação usar, tenha também o número do contrato, o número da conta corrente e o código da unidade de origem.</li>
+<li>Se a opção não aparecer para você, peça acesso ao administrador da conta.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Nenhum campo do cadastro da Jadlog, do endereço do remetente ou do rastreamento é obrigatório.</li>
+<li>Preencha <strong>Código da unidade de origem</strong> só quando as postagens saem sempre da mesma unidade.</li>
+<li>Preencha o endereço do remetente só quando ele for diferente do endereço da empresa.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Cadastrar a Jadlog</h3>
+<ol>
+<li>Acesse <strong>Configurações &gt; Configurações ERP &gt; Vendas &gt; Expedição e Logística &gt; Formas de envio</strong>.</li>
+<li>Clique em <strong>Incluir forma de envio</strong>.</li>
+<li>Em <strong>Tipo logística</strong>, selecione <strong>Jadlog</strong>.</li>
+<li>Preencha <strong>Descrição</strong>.</li>
+<li>Preencha <strong>Token</strong> com a chave de acesso à API da Jadlog.</li>
+<li>Informe o <strong>Transportador</strong>.</li>
+<li>Em <strong>Tipo do seguro</strong>, escolha <strong>Normal</strong> ou <strong>Apólice</strong>.</li>
+<li>Em <strong>Tipo da solicitação</strong>, escolha <strong>Solicitação eletrônica (aguardando remessa física)</strong> ou <strong>Solicitação de coleta no remetente</strong>.</li>
+<li>Se a coleta tiver valor fixo, preencha <strong>Valor fixo de coleta</strong>.</li>
+<li>Preencha <strong>Número do contrato</strong> e <strong>Número da conta corrente</strong> quando esses dados fizerem parte do contrato.</li>
+<li>Preencha <strong>Código da unidade de origem</strong> só se as postagens saem sempre da mesma unidade.</li>
+<li>Ajuste <strong>Modelo Etiqueta</strong> e <strong>Agrupar</strong>.</li>
+<li>No rastreio automático, escolha <strong>Não</strong> ou <strong>Sim</strong>. A opção de habilitar a atualização automática de rastreios só fica disponível se a empresa tiver a atualização de status de envio da venda.</li>
+<li>Clique em <strong>testar credenciais</strong> para conferir os dados, ou em <strong>buscar formas de frete</strong> para buscar as formas de frete, se precisar dessas ações antes de gravar.</li>
+<li>Clique em <strong>salvar</strong>. A forma fica pronta para cotar, imprimir etiqueta e rastrear.</li>
+</ol>
+<h3>Definir o endereço do remetente</h3>
+<ol>
+<li>Acesse <strong>Configurações &gt; Configurações ERP &gt; Vendas &gt; Expedição e Logística &gt; Formas de envio</strong>.</li>
+<li>Clique em <strong>Editar endereço do remetente</strong>.</li>
+<li>Preencha <strong>CEP</strong>, <strong>Município</strong>, <strong>UF</strong>, <strong>Endereço</strong>, <strong>Bairro</strong>, <strong>Número</strong> e <strong>Complemento</strong> somente se o endereço for diferente do endereço da empresa.</li>
+<li>Em <strong>UF</strong>, selecione a sigla.</li>
+<li>Clique em <strong>salvar</strong>.</li>
+</ol>
+<h3>Informar os dados de rastreamento</h3>
+<ol>
+<li>Acesse <strong>Configurações &gt; Configurações ERP &gt; Vendas &gt; Expedição e Logística &gt; Formas de envio</strong>.</li>
+<li>Clique em <strong>Editar usuário de rastreamento</strong>.</li>
+<li>Preencha <strong>Usuário</strong> e <strong>Senha</strong>.</li>
+<li>Clique em <strong>salvar</strong>. O endereço para informar no painel do parceiro logístico e habilitar as atualizações automáticas de rastreio fica disponível depois de salvar.</li>
+</ol>
+<h3>Definir a Jadlog como forma padrão</h3>
+<ol>
+<li>Acesse <strong>Configurações &gt; Configurações ERP &gt; Vendas &gt; Expedição e Logística &gt; Formas de envio</strong>.</li>
+<li>Clique em <strong>Preferências</strong>.</li>
+<li>Em <strong>Forma de envio padrão</strong>, selecione <strong>Jadlog</strong>.</li>
+<li>Ajuste, se precisar, <strong>Transportadora padrão</strong>, <strong>Forma de envio padrão (Devoluções)</strong> e <strong>Forma de Frete padrão (Devoluções)</strong>. <strong>Forma de Frete padrão (Devoluções)</strong> pode ficar em <strong>Não definida</strong>.</li>
+</ol>
+<h2>Informações adicionais</h2>
+<h3>A Jadlog pode já estar ligada a um gateway ou à Frenet</h3>
+<ul>
+<li>Formas do tipo <strong>Gateway logístico</strong>, como Jadlog associado a Melhor Envio e Jadlog by SmartEnvios, não pedem token neste formulário.</li>
+<li>A Jadlog também pode aparecer com tipo <strong>Customizado</strong> e indicação Frenet, sem os campos de credencial direta da transportadora.</li>
+</ul>
+</article>
+</body>
+</html>
