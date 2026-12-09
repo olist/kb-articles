@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar Mandaê</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar Mandaê</h1>
+<p>No ERP da Olist, a forma de envio da Mandaê guarda as credenciais do parceiro e as regras de impressão, cotação e rastreio.</p>
+<p>Você informa o token e o identificador, define a impressão da etiqueta e pode ligar a atualização automática dos rastreios para copiar o webhook e cadastrá-lo no painel da Mandaê.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Tenha o <strong>Token</strong> e o <strong>Identificador (Customer ID)</strong> fornecidos pela Mandaê.</li>
+<li>Para a atualização automática de rastreios, tenha acesso ao painel da Mandaê, onde o webhook exibido pelo ERP deve ser informado.</li>
+<li>Se a opção não aparecer para você, peça acesso ao administrador da conta.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Em <strong>Tipo logística</strong>, a opção aparece como <strong>Mandaê (beta)</strong>.</li>
+<li>Os campos do formulário não são obrigatórios.</li>
+<li>A <strong>Configuração do Webhook</strong> só aparece com <strong>Habilitar atualização automática de rastreios</strong> em <strong>Sim</strong>.</li>
+<li>Com <strong>Utiliza declaração de conteúdo</strong> em <strong>Sim</strong>, é possível concluir expedições sem notas fiscais.</li>
+</ul>
+<h2>Instruções</h2>
+<ol>
+<li>
+<p>Acesse <strong>Configurações &gt; Configurações ERP &gt; Vendas &gt; Formas de envio</strong>, no grupo <strong>Expedição e Logística</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>Incluir forma de envio</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Tipo logística</strong>, selecione <strong>Mandaê (beta)</strong>.</p>
+</li>
+<li>
+<p>Preencha <strong>Descrição da forma de envio</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Imprimir automaticamente ao finalizar embalagem</strong>, selecione <strong>Não imprimir</strong>, <strong>DANFE</strong> ou <strong>Etiqueta de envio</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Imprimir automaticamente ao finalizar expedição</strong>, selecione <strong>Não imprimir</strong>, <strong>DANFE</strong> ou <strong>Etiqueta de envio</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Configurações de autenticação</strong>, preencha <strong>Token</strong>, <strong>Identificador (Customer ID)</strong> e <strong>Prefixo Rastreamento</strong>. O <strong>Token</strong> é a chave de acesso à API da Mandaê. Se quiser, clique em <strong>Testar credenciais</strong>.</p>
+<p><img src="screenshots/4.png" alt="Formulário da Mandaê com token, identificador e prefixo" /></p>
+</li>
+<li>
+<p>Em <strong>Habilitar atualização automática de rastreios</strong>, selecione <strong>Sim</strong>.</p>
+<p><img src="screenshots/8.png" alt="Configuração do webhook da Mandaê com URL, chave, valor e Copiar" /></p>
+</li>
+<li>
+<p>Copie a <strong>URL do Webhook</strong> e o <strong>Valor de autenticação</strong> com <strong>Copiar</strong>. A <strong>Chave de autenticação</strong> vem preenchida com customerId. O valor é o <strong>Identificador (Customer ID)</strong> informado acima.</p>
+</li>
+<li>
+<p>Informe a URL, a chave e o valor no painel da Mandaê.</p>
+</li>
+<li>
+<p>Em <strong>Utiliza declaração de conteúdo</strong>, selecione <strong>Sim</strong> ou <strong>Não</strong>.</p>
+</li>
+<li>
+<p>Informe <strong>Transportador</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Modelo da etiqueta para impressão</strong>, selecione <strong>Etiqueta padrão</strong> ou <strong>Minha transportadora</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Código de barras da etiqueta</strong>, selecione <strong>Não imprimir</strong>, <strong>CEP de destino</strong>, <strong>Código de rastreio</strong> ou <strong>Número do pedido ou nota fiscal</strong>.</p>
+</li>
+<li>
+<p>Se quiser, defina <strong>Agrupar produtos por embalagem</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Gateway logístico</strong>, selecione um gateway já configurado na conta ou deixe <strong>Não possui</strong>.</p>
+</li>
+<li>
+<p>Se quiser, clique em <strong>Buscar formas de frete</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>Salvar</strong>. A forma de envio da Mandaê fica configurada com o token, o identificador e o prefixo de rastreamento.</p>
+</li>
+</ol>
+<h2>Resultado</h2>
+<p>A forma cadastrada aparece na lista <strong>Formas de envio</strong>, com a descrição, o tipo de logística e o gateway.</p>
+</article>
+</body>
+</html>
