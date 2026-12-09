@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar Brinquedo Livre</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar Brinquedo Livre</h1>
+<p>No ERP da Olist, a integração com o Brinquedo Livre liga o canal ao ERP para você definir como estoque, preços, produtos e pedidos circulam entre os dois.</p>
+<p>A instalação começa em <strong>Início &gt; Integrações</strong>. Depois de conectado, o uso fica no card do canal, em <strong>gerenciar</strong>, nas abas <strong>Conexão</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Notificações</strong>.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Tenha o <strong>Seller Id</strong>, o <strong>CNPJ</strong> e o <strong>E-mail</strong> da loja no Brinquedo Livre.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>No <strong>Lançamento de estoque para saídas</strong>, a reserva fica habilitada. O lançamento automático ao salvar não é recomendado.</li>
+<li>Em <strong>Utilizar valor de pagamento integrado enviado pelo canal (Recomendado)</strong>, a divergência fica como pagamento não integrado.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Instalar o Brinquedo Livre</h3>
+<ol>
+<li>
+<p>Acesse <strong>Início &gt; Integrações</strong>.</p>
+<p><img src="screenshots/1.png" alt="Lista Minhas Integrações, com Adicionar integração e cards" /></p>
+</li>
+<li>
+<p>Clique em <strong>Adicionar integração</strong> e localize <strong>Brinquedo Livre</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>instalar</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Conectar Integração</strong>, confira <strong>Nome da integração no ERP</strong>. O <strong>Integrator Id</strong> é exibido e não é editável.</p>
+</li>
+<li>
+<p>Preencha <strong>Seller Id</strong>, <strong>CNPJ</strong> no formato 00.000.000/0001-91 e <strong>E-mail</strong>.</p>
+</li>
+<li>
+<p>Para orientação do canal, acesse o link <strong>Acesse a ajuda sobre a integração</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>conectar</strong>.</p>
+</li>
+</ol>
+<h3>Configurar produtos</h3>
+<ol>
+<li>
+<p>Em <strong>Minhas Integrações</strong>, busque o canal em <strong>Pesquise pelo nome da integração</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>gerenciar</strong>.</p>
+</li>
+<li>
+<p>Abra <strong>Produtos</strong> e entre em <strong>Regras de Estoque</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Atualizar estoque</strong>, escolha <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>.</p>
+<p><img src="screenshots/4.png" alt="Regras de estoque, com atualização, depósitos e lançamento de saídas" /></p>
+</li>
+<li>
+<p>Se houver tabela de depósitos, defina a regra em cada linha.</p>
+</li>
+<li>
+<p>Em <strong>Lançamento de estoque para saídas</strong>, escolha <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong>, <strong>Automático ao autorizar NF</strong>, <strong>ao salvar NF</strong>, <strong>ao salvar pedido</strong> ou <strong>ao marcar enviado</strong>.</p>
+</li>
+<li>
+<p>Marque <strong>Utilizar estoque de segurança</strong> se quiser usar esse estoque.</p>
+</li>
+<li>
+<p>Em <strong>Preços</strong>, escolha <strong>Preço fixo</strong>, <strong>Conforme lista de preços</strong> ou <strong>Conforme regras de preço</strong>.</p>
+</li>
+<li>
+<p>Informe <strong>Percentual</strong> com vírgula decimal e <strong>Adicional de frete</strong> em reais.</p>
+</li>
+<li>
+<p>Em <strong>Base de cálculo do adicional</strong>, escolha <strong>Base simples</strong> ou <strong>Base por dentro</strong>.</p>
+</li>
+</ol>
+<p><img src="screenshots/5.png" alt="Preços, com percentual, adicional de frete e base de cálculo" /></p>
+<ol start="11">
+<li>Para usar regras, clique em <strong>adicionar regra de preço e pesos</strong>.</li>
+<li>Informe valor fixo, com limite, adicional e valor máximo, ou faixa de peso, com de, até e frete.</li>
+</ol>
+<p><img src="screenshots/6.png" alt="Formulário de regra de preço e pesos" /></p>
+<ol start="13">
+<li>Em <strong>Fluxo de Produtos</strong>, marque <strong>Enviar dias para preparação ao sincronizar</strong> se quiser enviar esses dias na sincronização.</li>
+</ol>
+<p><img src="screenshots/16.png" alt="Fluxo de produtos, com dias para preparação" /></p>
+<ol start="14">
+<li>Clique em <strong>salvar</strong>.</li>
+</ol>
+<h3>Configurar pedidos</h3>
+<ol>
+<li>
+<p>Em <strong>gerenciar</strong>, abra <strong>Pedidos</strong> e entre em <strong>Fluxo de Pedidos</strong>.</p>
+</li>
+<li>
+<p>Defina o <strong>Intermediador</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Pagamento do pedido</strong>, escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>.</p>
+<p><img src="screenshots/7.png" alt="Fluxo de pedidos, com intermediador e pagamento" /></p>
+</li>
+<li>
+<p>Clique em <strong>salvar</strong>.</p>
+</li>
+</ol>
+<h3>Configurar notificações</h3>
+<ol>
+<li>
+<p>Em <strong>gerenciar</strong>, abra <strong>Notificações</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Urls de notificações</strong>, preencha só as URLs completas que o canal deve receber. Nenhuma é obrigatória: <strong>URL para envio de produtos</strong>, <strong>URL de notificações do estoque</strong>, <strong>URL para envio dos preços</strong>, <strong>URL para envio de alteração na situação de pedidos</strong>, <strong>URL para envio do rastreio</strong> e <strong>URL para envio da nota fiscal</strong>.</p>
+<p><img src="screenshots/10.png" alt="Urls de notificações de produtos e estoque" /></p>
+</li>
+<li>
+<p>Em <strong>Notificações de Email</strong>, marque <strong>Enviar e-mail de rastreamento ao alterar a situação no ERP para enviado</strong> e <strong>Enviar e-mail de entrega ao alterar a situação no ERP para entregue</strong> se quiser esses envios.</p>
+<p><img src="screenshots/11.png" alt="Opções de email de rastreamento e de entrega" /></p>
+</li>
+<li>
+<p>Clique em <strong>salvar</strong>.</p>
+</li>
+</ol>
+<h2>Resultado</h2>
+<p>O Brinquedo Livre instalado aparece em <strong>Minhas Integrações</strong>, com o link <strong>gerenciar</strong>. Por esse link você revisa a conexão e mantém estoque, preços, pedidos e notificações do canal.</p>
+<h2>Informações adicionais</h2>
+<ul>
+<li>Em <strong>Pedidos</strong>, o Brinquedo Livre mostra <strong>Fluxo de Pedidos</strong>.</li>
+<li>A configuração é feita pela tela. Não há importação por planilha nesta integração.</li>
+</ul>
+</article>
+</body>
+</html>
