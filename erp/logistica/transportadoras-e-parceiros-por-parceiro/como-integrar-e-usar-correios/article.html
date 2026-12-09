@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar Correios</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar Correios</h1>
+<p>No ERP da Olist, você cadastra os Correios como forma de envio para informar as credenciais do portal Meu Correios, as regras de impressão, cotação e rastreio e, quando houver contrato, os dados de postagem. Com a forma configurada, você define se a DANFE ou a etiqueta de envio é impressa ao finalizar a embalagem ou a expedição e se os rastreios são atualizados de forma automática.</p>
+<p>O cadastro fica em <strong>Configurações &gt; Configurações ERP &gt; Vendas &gt; Formas de envio</strong>, no grupo <strong>Expedição e Logística</strong>.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Tenha o usuário e a senha do portal Meu Correios.</li>
+<li>Se a forma usa contrato, tenha o cartão de postagem, a unidade de postagem, a diretoria regional, o código administrativo, o número e o ano do contrato.</li>
+<li>Se a opção não aparecer para você, peça acesso ao administrador da conta.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>A tela não marca campos como obrigatórios.</li>
+<li>O <strong>Prazo de postagem (Envio convencional)</strong> segue o máximo definido pelos Correios: até 90 dias.</li>
+<li>Com <strong>Utiliza Declaração de Conteúdo Eletrônica (DC-e)</strong> em <strong>Sim</strong>, expedições sem nota fiscal exigem emissão de DC-e via Correios.</li>
+<li><strong>Utilizar as dimensões mínimas</strong> vale apenas para cotações feitas pelas APIs de frete.</li>
+<li><strong>Buscar formas de frete</strong> consulta a API dos Correios. Sem autenticação, a tela mostra Problema ao obter formas de frete. Não autenticado para acessar API dos Correios.</li>
+</ul>
+<h2>Instruções</h2>
+<ol>
+<li>
+<p>Acesse <strong>Configurações &gt; Configurações ERP &gt; Vendas &gt; Formas de envio</strong>, no grupo <strong>Expedição e Logística</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>Incluir forma de envio</strong>.</p>
+<p><img src="screenshots/1.png" alt="Lista Formas de envio com Incluir forma de envio" /></p>
+</li>
+<li>
+<p>Em <strong>Tipo logística</strong>, selecione <strong>Correios</strong>.</p>
+</li>
+<li>
+<p>Preencha <strong>Descrição da forma de envio</strong>. Se quiser, informe também <strong>URL rastreamento</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Imprimir automaticamente ao finalizar embalagem</strong> e em <strong>Imprimir automaticamente ao finalizar expedição</strong>, escolha <strong>Não imprimir</strong>, <strong>DANFE</strong> ou <strong>Etiqueta de envio</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Configurações de autenticação</strong>, informe <strong>Usuário do portal Meu Correios</strong> e <strong>Senha de acesso a API</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>Testar credenciais</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Possui contrato</strong>, selecione <strong>Sim</strong> ou <strong>Não</strong>. Com <strong>Sim</strong>, preencha <strong>Número do cartão de postagem</strong>, <strong>Unidade de postagem</strong>, <strong>Diretoria regional (DR)</strong>, <strong>Código administrativo</strong>, <strong>Número do contrato</strong>, <strong>Ano do contrato</strong> e <strong>Nome do cliente</strong>. <strong>Nome do cliente</strong> é usado apenas na impressão da chancela.</p>
+<p><img src="screenshots/2.png" alt="Formulário dos Correios com autenticação, postagem e contrato" /></p>
+</li>
+<li>
+<p>Ajuste <strong>Habilitar atualização automática de rastreios</strong> para <strong>Não</strong> ou <strong>Sim</strong>.</p>
+</li>
+<li>
+<p>Defina <strong>Utiliza Declaração de Conteúdo Eletrônica (DC-e)</strong>, <strong>Transportador</strong> e <strong>Utilizar outro CNPJ</strong>. Com <strong>Utilizar outro CNPJ</strong> habilitado, outro CNPJ é usado na autenticação.</p>
+</li>
+<li>
+<p>Em <strong>Utilizar as dimensões mínimas</strong>, escolha <strong>Não</strong> ou <strong>Sim</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Para pedidos com valor declarado inferior ao mínimo dos Correios (R$ 25,63)</strong>, escolha <strong>Não utilizar valor declarado</strong> ou marque o valor declarado como o mínimo de R$ 25,63.</p>
+</li>
+<li>
+<p>Em <strong>Para pedidos Mini Envios com valor declarado inferior a R$ 12,82</strong>, escolha <strong>Não utilizar valor declarado para forma de frete Mini Envios</strong> ou marque o mínimo dessa forma de frete.</p>
+</li>
+<li>
+<p>Informe <strong>Prazo de postagem (Envio convencional)</strong>, de até 90 dias.</p>
+</li>
+<li>
+<p>Em <strong>Gateway logístico</strong>, selecione um gateway já configurado na conta ou deixe <strong>Não possui</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>Buscar formas de frete</strong> para consultar as formas de frete na API dos Correios.</p>
+</li>
+<li>
+<p>Clique em <strong>Salvar</strong>. A forma de envio Correios fica gravada com as credenciais, os dados de contrato e as regras de postagem, cotação e rastreio.</p>
+</li>
+</ol>
+<h2>Resultado</h2>
+<p>A lista <strong>Formas de envio</strong> passa a mostrar a forma cadastrada, com a descrição, o tipo de logística e o gateway.</p>
+<h2>Informações adicionais</h2>
+<h3>A lista permite pesquisar e filtrar</h3>
+<p>Você pode pesquisar as formas de envio e filtrar as habilitadas.</p>
+<h3>O menu da forma cadastrada oferece outras ações</h3>
+<p>Na linha da forma já cadastrada, o menu oferece <strong>Desabilitar</strong>, <strong>Habilitar</strong> e <strong>Mapear formas de frete com plataformas de e-commerce</strong>.</p>
+<h3>Preferências não substituem as credenciais</h3>
+<p>Em <strong>Preferências</strong>, você define a forma de envio padrão, a transportadora padrão e os padrões de devolução. Isso não substitui as credenciais dos Correios.</p>
+</article>
+</body>
+</html>
