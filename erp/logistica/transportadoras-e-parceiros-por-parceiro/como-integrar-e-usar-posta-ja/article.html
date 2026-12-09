@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar Posta Já</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar Posta Já</h1>
+<p>No ERP da Olist, a forma de envio da Posta Já reúne o token de acesso, a impressão automática e as regras de rastreio e de declaração de conteúdo. Com ela, você cota o frete do parceiro, imprime a etiqueta ao finalizar a embalagem ou a expedição e, com o rastreio automático, obtém o endereço de webhook para informar no painel da Posta Já.</p>
+<p>O cadastro fica em <strong>Configurações &gt; Configurações ERP &gt; Vendas &gt; Formas de envio</strong>, no grupo <strong>Expedição e Logística</strong>.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Tenha o token da Posta Já, que é a chave de acesso à API.</li>
+<li>Para a atualização automática de rastreios, tenha acesso ao painel da Posta Já, onde o endereço de webhook deve ser informado.</li>
+<li>Se a opção não aparecer para você, peça acesso ao administrador da conta.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Nenhum campo do cadastro é obrigatório.</li>
+<li>O <strong>Endereço do webhook</strong> só aparece com <strong>Habilitar atualização automática de rastreios</strong> em <strong>Sim</strong> e só fica disponível depois de salvar.</li>
+<li><strong>Utiliza declaração de conteúdo</strong> em <strong>Sim</strong> possibilita concluir expedições sem notas fiscais.</li>
+</ul>
+<h2>Instruções</h2>
+<ol>
+<li>
+<p>Acesse <strong>Configurações &gt; Configurações ERP &gt; Vendas &gt; Formas de envio</strong>, no grupo <strong>Expedição e Logística</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>Incluir forma de envio</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Tipo logística</strong>, selecione <strong>Posta Ja</strong>.</p>
+</li>
+<li>
+<p>Preencha <strong>Descrição da forma de envio</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Imprimir automaticamente ao finalizar embalagem</strong>, escolha <strong>Não imprimir</strong>, <strong>DANFE</strong> ou <strong>Etiqueta de envio</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Imprimir automaticamente ao finalizar expedição</strong>, escolha <strong>Não imprimir</strong>, <strong>DANFE</strong> ou <strong>Etiqueta de envio</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Configurações de autenticação</strong>, preencha <strong>Token</strong> com a chave de acesso à API e clique em <strong>Testar credenciais</strong>.</p>
+<p><img src="screenshots/5.png" alt="Formulário da Posta Já com o token preenchido" /></p>
+</li>
+<li>
+<p>Em <strong>Configurações da Posta Já</strong>, defina <strong>Habilitar atualização automática de rastreios</strong>. Com <strong>Sim</strong>, o campo <strong>Endereço do webhook</strong> aparece, ainda vazio, com o botão <strong>Copiar</strong>.</p>
+<p><img src="screenshots/9.png" alt="Rastreio automático da Posta Já e endereço do webhook" /></p>
+</li>
+<li>
+<p>Defina <strong>Utiliza declaração de conteúdo</strong> como <strong>Sim</strong> ou <strong>Não</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Gateway logístico</strong>, selecione um gateway já configurado na conta ou deixe <strong>Não possui</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>Buscar formas de frete</strong> para consultar as formas de frete do parceiro.</p>
+</li>
+<li>
+<p>Clique em <strong>Salvar</strong>. A forma de envio é gravada e, com o rastreio automático em <strong>Sim</strong>, o <strong>Endereço do webhook</strong> fica disponível. Copie o endereço e informe-o no painel da Posta Já.</p>
+</li>
+</ol>
+<h2>Resultado</h2>
+<p>A forma de envio da Posta Já fica na lista <strong>Formas de envio</strong>, com a descrição, o tipo de logística e o gateway. Com o rastreio automático habilitado, o endereço de webhook para o painel do parceiro passa a estar disponível depois de salvar.</p>
+<h2>Informações adicionais</h2>
+<ul>
+<li>Na linha da forma cadastrada, o menu oferece <strong>Desabilitar</strong>, <strong>Habilitar</strong> e <strong>Mapear formas de frete</strong> com plataformas de ecommerce.</li>
+</ul>
+</article>
+</body>
+</html>
