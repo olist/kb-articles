@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Integração com o Mercado Livre</title>
+</head>
+<body>
+<article>
+<h1>Integração com o Mercado Livre</h1>
+<p>A integração com o Mercado Livre liga a loja do marketplace ao ERP da Olist. Com ela, você importa pedidos e preenche pagamento, frete, situação e dados fiscais, e define o que é enviado e recebido em produtos, estoque, preços e tipo de anúncio.</p>
+<p>A configuração fica no card da integração, nas abas <strong>Conexão</strong>, <strong>Canais de Venda</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Mapeamentos</strong>. O caminho no menu é <strong>Início &gt; Integrações</strong>.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Tenha uma conta de vendedor no Mercado Livre. O botão <strong>conectar com Mercado Livre</strong> direciona você para a autenticação do marketplace.</li>
+<li>Cadastre antes no ERP as categorias financeiras, as formas de recebimento e as contas de banco ou gateway que pretende usar nos mapeamentos. As listas mostram os cadastros da conta.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Nenhum campo destas telas tem marcador de obrigatório.</li>
+<li>Não há aba <strong>Outros</strong>. As abas são <strong>Conexão</strong>, <strong>Canais de Venda</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Mapeamentos</strong>.</li>
+<li><strong>Formas de Frete</strong>, <strong>Categorias</strong>, <strong>Variações</strong> e <strong>Meus horários de envio</strong> exibem <strong>Erro ao carregar a configuração</strong> (versão antiga) e não mostram campos.</li>
+<li>Estas telas não têm botão para importar planilha.</li>
+<li>A ajuda da reserva de estoque não recomenda lançamento automático ao salvar o pedido.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Como conectar a integração</h3>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>Em <strong>Adicionar integração</strong>, escolha <strong>Mercado Livre (Marketplace, via HUB)</strong> e clique em <strong>instalar</strong>.</li>
+<li>Em <strong>Conectar Integração</strong>, preencha <strong>Nome da integração no ERP</strong> se quiser identificar a loja.</li>
+<li>Leia o aviso <strong>Você será direcionado para autenticação padrão do marketplace</strong>.</li>
+<li>Clique em <strong>conectar com Mercado Livre</strong>. Depois da autenticação no marketplace, a aba <strong>Conexão</strong> mostra o status <strong>conectada</strong>.</li>
+</ol>
+<p>Em uma integração já conectada, <strong>gerenciar</strong> no card reabre <strong>Conectar Integração</strong>.</p>
+<h3>Como adicionar o canal Mercado Shops</h3>
+<ol>
+<li>No card da integração, clique em <strong>gerenciar</strong>.</li>
+<li>Abra a aba <strong>Canais de Venda</strong>.</li>
+<li>No card <strong>Mercado Shops (mshops)</strong>, clique em <strong>adicionar</strong>.</li>
+<li>Confira <strong>Código do canal de venda no e-commerce</strong>. No Mercado Shops o código já vem preenchido com <strong>mshops</strong>.</li>
+<li>Se quiser, escolha <strong>Categoria financeira padrão dos pedidos</strong>. A lista traz as categorias já cadastradas. A opção inicial é <strong>Selecione</strong>.</li>
+<li>Em <strong>Intermediador</strong>, mantenha <strong>Sem intermediador</strong>, escolha um intermediador já cadastrado ou abra <strong>Adicionar intermediador</strong>.</li>
+<li>Marque <strong>Importar valor do frete nos pedidos destes canal</strong> somente se o frete desse canal deve entrar nos pedidos.</li>
+<li>Clique em <strong>salvar</strong>. O canal Mercado Shops fica disponível com a categoria, o intermediador e a regra de frete definidos.</li>
+</ol>
+<h3>Como configurar produtos, preços e tipo de anúncio</h3>
+<ol>
+<li>No card da integração, clique em <strong>gerenciar</strong>.</li>
+<li>Abra a aba <strong>Produtos</strong>.</li>
+<li>Em <strong>Enviar</strong>, defina:</li>
+</ol>
+<ul>
+<li><strong>Imagens no envio</strong>: <strong>Sim</strong> ou <strong>Apenas para novos</strong></li>
+<li>se envia a <strong>Descrição complementar</strong></li>
+<li><strong>Garantia</strong>: <strong>Garantia do vendedor</strong> ou <strong>fábrica</strong></li>
+<li>se marca <strong>Enviar dias para preparação ao sincronizar</strong></li>
+<li><strong>Identificador da loja oficial</strong>, que pode ficar vazio</li>
+</ul>
+<ol start="4">
+<li>Em <strong>Receber</strong>, defina:</li>
+</ol>
+<ul>
+<li><strong>Imagens no recebimento</strong>: imagens como anexos ou URL externa</li>
+<li>se marca <strong>Atualizar SKU</strong></li>
+<li>se trata <strong>Variação única como simples</strong></li>
+<li>se traz <strong>Apenas ativos no Mercado Livre</strong></li>
+</ul>
+<ol start="5">
+<li>Em <strong>Regras de Estoque</strong>, escolha a <strong>Atualização de estoque</strong>: <strong>Não atualizar</strong>, saldo físico ou saldo disponível.</li>
+<li>Escolha o <strong>Lançamento de estoque</strong>: <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong>, ao autorizar NF, ao salvar NF, ao salvar pedido ou ao marcar enviado. A ajuda da reserva não recomenda lançamento automático ao salvar o pedido.</li>
+<li>Marque <strong>Estoque de segurança</strong> somente se quiser usar essa opção.</li>
+<li>Em <strong>Preços</strong>, escolha a <strong>Regra de preço</strong>: <strong>Calculadora de preços</strong>, <strong>Preço fixo</strong>, <strong>Conforme lista</strong> ou <strong>Conforme regras</strong>. Na calculadora, a opção é <strong>Calculadora Completa</strong>. Marque <strong>Sugestão de preços (beta)</strong> se quiser usá-la.</li>
+<li>Em <strong>Tipo do Anúncio</strong>, escolha <strong>Grátis</strong>, <strong>Clássico</strong> ou <strong>Premium</strong>. Mudanças individuais ficam no módulo de anúncios.</li>
+<li>Clique em <strong>salvar</strong>. A integração passa a usar as regras de envio, recebimento, estoque, preço e tipo de anúncio da aba <strong>Produtos</strong>.</li>
+</ol>
+<h3>Como configurar pedidos e dados fiscais</h3>
+<ol>
+<li>No card da integração, clique em <strong>gerenciar</strong>.</li>
+<li>Abra a aba <strong>Pedidos</strong> e a seção <strong>Fluxo de Pedidos</strong>.</li>
+<li>Ajuste a importação:</li>
+</ol>
+<ul>
+<li><strong>Importar valor do frete nos pedidos</strong></li>
+<li><strong>Formatar nome dos contatos no recebimento dos pedidos</strong></li>
+<li><strong>Sincronização automática de pedidos</strong></li>
+<li><strong>Importar pedidos sem dados de entrega disponíveis no e-commerce</strong></li>
+<li><strong>Completar endereço do cliente a partir do CEP na importação de pedidos</strong>: <strong>Não</strong>, <strong>Apenas se bairro não está informado</strong> ou <strong>Sempre</strong></li>
+<li><strong>Adicionar o endereço do cliente nas observações da venda</strong></li>
+<li><strong>Importar parcelas dos pedidos</strong></li>
+</ul>
+<ol start="4">
+<li>Marque <strong>Utiliza Mercado Envios</strong> e, se for o caso, <strong>Utiliza Mercado Envios Coletas</strong>.</li>
+<li>Em <strong>Método de impressão de etiquetas</strong>, escolha <strong>Etiqueta fornecida pelo Mercado Livre</strong> ou <strong>Etiqueta com DANFE unificada (beta)</strong>.</li>
+<li>Defina se marca <strong>Enviar rastreamento ao alterar a situação no ERP para enviado</strong>.</li>
+<li>Defina se marca <strong>Marcar pedido como entregue ao alterar a situação no ERP</strong>.</li>
+<li>Em <strong>Defina como processar valores diferentes entre nota fiscal e pagamento integrado</strong>, escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal de venda (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>. Na opção recomendada, se houver divergência, o pagamento é considerado não integrado.</li>
+<li>Em <strong>Dados Fiscais</strong>, escolha o <strong>Envio da NFe</strong>: <strong>Manual</strong> ou <strong>Automático ao autorizar</strong>.</li>
+<li>Escolha os <strong>Dados da NFe</strong>: <strong>Dados da NFe por mensagem e XML</strong>, <strong>Apenas XML</strong> ou <strong>Apenas mensagem</strong>.</li>
+<li>Escolha a <strong>Natureza de transferência</strong>, usada no envio das regras tributárias, e a <strong>Natureza de venda</strong>, padrão dos pedidos importados.</li>
+<li>Ajuste também o controle <strong>Sem intermediador</strong> desta aba, se for o caso.</li>
+<li>Clique em <strong>salvar</strong>. Os pedidos importados seguem o fluxo, a etiqueta, o Mercado Envios e as regras fiscais configuradas.</li>
+</ol>
+<h3>Como mapear situações e formas de recebimento</h3>
+<ol>
+<li>No card da integração, clique em <strong>gerenciar</strong>.</li>
+<li>Abra a aba <strong>Mapeamentos</strong>.</li>
+<li>Em <strong>Situações de Pedidos</strong>, relacione o <strong>Código da situação no E-commerce</strong> à <strong>Situação no Sistema ERP</strong>.</li>
+<li>Use <strong>adicionar situações padrão</strong> ou <strong>adicionar mapeamento de situação</strong> para incluir linhas.</li>
+<li>Deixe desmarcada <strong>Permite retroceder situação dos pedidos na sincronização de situações</strong> se não quiser retroceder a situação na sincronização.</li>
+<li>Em <strong>Formas de Recebimento</strong>, mantenha ou desmarque <strong>Importar forma de recebimento nos pedidos</strong>.</li>
+<li>Defina a <strong>Forma de recebimento padrão</strong> e a categoria financeira padrão. A forma padrão vale quando nenhuma forma já mapeada é identificada.</li>
+<li>Em cada linha, escolha a <strong>Forma de recebimento</strong>, o <strong>Meio de recebimento</strong> (<strong>Banco</strong> ou <strong>Gateway</strong>), a conta em <strong>Banco Gateway</strong> quando o meio for <strong>Banco</strong>, e o <strong>Código na integração</strong>.</li>
+<li>Clique em <strong>Adicionar forma de recebimento</strong> para incluir outra linha.</li>
+<li>Clique em <strong>salvar</strong>. Os pedidos importados recebem a situação e a forma de recebimento mapeadas.</li>
+</ol>
+<h2>Resultado</h2>
+<p>Na aba <strong>Conexão</strong>, o status da integração autenticada é <strong>conectada</strong>. Com as abas salvas, os pedidos importados seguem o fluxo, a etiqueta, o Mercado Envios, as regras fiscais e os mapeamentos de situação e forma de recebimento.</p>
+<h2>Informações adicionais</h2>
+<h3>O que a comparação de tipo de anúncio mostra</h3>
+<ul>
+<li>A duração é de 60 dias no <strong>Grátis</strong> e ilimitada no <strong>Clássico</strong> e no <strong>Premium</strong>.</li>
+<li>A exibição na tela aparece como Baixa, Alta ou Máxima.</li>
+<li>Frete grátis aparece só no <strong>Clássico</strong> e no <strong>Premium</strong>.</li>
+<li>Parcelamento sem acréscimo aparece só no <strong>Premium</strong>.</li>
+</ul>
+<h3>Situações já relacionadas na tela</h3>
+<ul>
+<li><strong>pending</strong> em <strong>Em aberto</strong></li>
+<li><strong>handling</strong> em <strong>Preparando envio</strong></li>
+<li><strong>paid</strong> em <strong>Aprovado</strong></li>
+<li><strong>ready_to_ship</strong> em <strong>Pronto para envio</strong></li>
+<li><strong>shipped</strong> em <strong>Enviado</strong></li>
+<li><strong>delivered</strong> em <strong>Entregue</strong></li>
+<li><strong>not_delivered</strong> em <strong>Enviado</strong></li>
+<li><strong>cancelled</strong> em <strong>Cancelado</strong></li>
+</ul>
+<p>As situações do ERP na lista são <strong>Selecione</strong>, <strong>Em aberto</strong>, <strong>Faturado</strong>, <strong>Cancelado</strong>, <strong>Aprovado</strong>, <strong>Preparando envio</strong>, <strong>Enviado</strong>, <strong>Entregue</strong>, <strong>Pronto para envio</strong>, <strong>Dados incompletos</strong>, <strong>Não entregue</strong> e <strong>Em devolução</strong>.</p>
+<h3>Formas de recebimento da lista</h3>
+<p>A <strong>Forma de recebimento padrão</strong> e a <strong>Forma de recebimento</strong> de cada linha incluem <strong>Não definida</strong>, <strong>Dinheiro</strong>, <strong>Cartão de crédito</strong>, <strong>Cartão de débito</strong>, <strong>Boleto</strong>, <strong>Depósito</strong>, <strong>Crediário</strong>, <strong>Vale-troca</strong>, <strong>Pix</strong>, <strong>Meli</strong>, <strong>Crypto - Bitcoin</strong>, <strong>Mercado pago</strong>, <strong>Cashback</strong> e <strong>Vale-presente</strong>, além das formas já cadastradas na conta.</p>
+<p>O ícone de informação ao lado de <strong>Forma de recebimento padrão</strong> informa: forma de recebimento padrão para esta integração, quando não identificada outra forma já mapeada. O vídeo explicativo de formas de recebimento abre em uma nova aba. O link <strong>Acesse a ajuda sobre a integração</strong> abre a central de ajuda em uma nova aba.</p>
+</article>
+</body>
+</html>
