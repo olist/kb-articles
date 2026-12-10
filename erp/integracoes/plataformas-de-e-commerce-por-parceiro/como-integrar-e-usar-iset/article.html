@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar iSET</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar iSET</h1>
+<p>A integração com a iSET liga a loja ao ERP da Olist para sincronizar estoque, preços e produtos, importar pedidos e mapear situações, recebimento, frete e categorias.</p>
+<p>Em <strong>Início &gt; Integrações</strong>, você instala o canal e ajusta o conector nas abas <strong>Conexão</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Mapeamentos</strong>.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>A iSET precisa aparecer em <strong>adicionar integração</strong>, no grupo de plataformas de e-commerce, ou já estar instalada como card com <strong>gerenciar</strong>.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Situações, formas de recebimento, formas de frete e categorias usam cadastros já existentes no ERP e os códigos da loja.</li>
+<li>Com a reserva de estoque habilitada, não use o lançamento automático ao salvar a nota fiscal.</li>
+<li>Empresa conectada sem envio de dados fica de fora dos saldos dos depósitos enviados à loja.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Instalar a iSET</h3>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>Clique em <strong>adicionar integração</strong>.</li>
+<li>Selecione a iSET no grupo de plataformas de e-commerce.</li>
+<li>Clique em <strong>instalar</strong>.</li>
+<li>Na etapa <strong>Conexão</strong>, preencha o acesso da loja.</li>
+<li>Na etapa de preços, escolha a regra de utilização, como percentual em regras de preço, e conclua a confirmação final do assistente. A conexão e a regra de preço ficam prontas nessa confirmação.</li>
+</ol>
+<h3>Gerenciar a integração</h3>
+<ol>
+<li>Em <strong>Início &gt; Integrações</strong>, no card da iSET, clique em <strong>gerenciar</strong>.</li>
+<li>Na aba <strong>Conexão</strong>, confira <strong>Nome da integração no ERP</strong> e a situação da conexão. O nome não é obrigatório. Pode aparecer o aviso <strong>Verificando autenticação</strong>.</li>
+</ol>
+<h4>Produtos</h4>
+<ol start="3">
+<li>Na aba <strong>Produtos</strong>, ajuste <strong>Regras de Estoque</strong>, <strong>Preços</strong> e <strong>Fluxo de Produtos</strong>. Nenhum campo abaixo é obrigatório.</li>
+</ol>
+<ul>
+<li>Em <strong>Atualizar estoque na loja virtual a partir do ERP</strong>, escolha <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>.</li>
+<li>Em <strong>Lançamento de estoque para saídas</strong>, escolha <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong>, <strong>Automático ao autorizar a nota fiscal</strong>, <strong>Automático ao salvar a nota fiscal</strong>, <strong>Automático ao salvar o pedido</strong> ou <strong>Automático ao marcar pedido como enviado</strong>.</li>
+<li>Marque <strong>Utilizar estoque de segurança</strong> se quiser usar esse saldo.</li>
+<li>Em <strong>Regra de utilização de preços</strong>, escolha <strong>Preço fixo</strong>, <strong>Conforme lista de preços</strong> ou <strong>Conforme regras de preço</strong>.</li>
+<li>Com <strong>Conforme lista de preços</strong>, selecione <strong>Lista de preços utilizada nos produtos</strong>.</li>
+<li>Com <strong>Conforme regras de preço</strong>, informe <strong>Percentual</strong> com vírgula e duas casas, como 10,00, e <strong>Forma para aplicar os valores adicionais</strong>: <strong>Base simples</strong> ou <strong>Base por dentro</strong>.</li>
+</ul>
+<ol start="4">
+<li>Clique em <strong>Adicionar regra de preço e pesos</strong> para definir <strong>Valor fixo</strong> ou <strong>Por faixa de peso</strong>. Você pode informar limite de preço máximo, valor até, peso <strong>De</strong> e <strong>Até</strong> e o valor do frete, com valores em R$ e vírgula decimal.</li>
+<li>Em <strong>Fluxo de Produtos</strong>, defina o envio e a importação de imagens, os dias de preparação e o SKU:</li>
+</ol>
+<ul>
+<li><strong>Enviar imagens dos produtos ao sincronizar</strong>: <strong>Sim</strong> ou <strong>Apenas para novos produtos</strong>.</li>
+<li><strong>Ao importar produtos</strong>: <strong>Importar imagens como anexos</strong> ou <strong>Apenas importar a URL externa das imagens</strong>.</li>
+<li>Marque <strong>Enviar dias para preparação ao sincronizar</strong> se quiser enviar esse prazo.</li>
+<li>Marque <strong>Na importação, atualizar Código (SKU)</strong> se quiser atualizar o código na importação.</li>
+</ul>
+<h4>Pedidos</h4>
+<ol start="6">
+<li>Na aba <strong>Pedidos</strong>, ajuste <strong>Fluxo de Pedidos</strong>, <strong>Dados Fiscais</strong> e <strong>Custos</strong>. Nenhum campo abaixo é obrigatório.</li>
+</ol>
+<ul>
+<li>Ligue ou desligue <strong>Formatar nome dos contatos</strong>, <strong>Importar valor do frete</strong>, <strong>Sincronização automática de pedidos</strong>, <strong>Enviar e-mail ao alterar situação</strong>, <strong>Importar cashback como desconto</strong>, <strong>Enviar rastreamento ao marcar enviado</strong> e <strong>Marcar pedido como entregue</strong>.</li>
+<li>Em <strong>Valores diferentes entre nota e pagamento</strong>, escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal de venda (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>.</li>
+<li>Em <strong>Envio de dados da NFe</strong>, escolha <strong>Automático ao autorizar nota fiscal</strong> ou <strong>Manual</strong>.</li>
+<li>Em <strong>Natureza de operação para venda</strong>, selecione uma natureza já cadastrada.</li>
+<li>Ligue <strong>Natureza diferente para contribuintes do ICMS</strong> para revelar o segundo seletor de natureza e escolha a natureza.</li>
+<li>Em <strong>Custos</strong>, informe <strong>Valor fixo (R$)</strong> e <strong>Taxa (%)</strong> com vírgula decimal. Em <strong>Base de cálculo da comissão</strong>, escolha <strong>Total da venda</strong> ou <strong>Total da venda sem frete</strong>.</li>
+</ul>
+<h4>Mapeamentos</h4>
+<ol start="7">
+<li>Na aba <strong>Mapeamentos</strong>, relacione <strong>Situações de Pedidos</strong>, <strong>Formas de Recebimento</strong>, <strong>Formas de Frete</strong> e <strong>Categorias</strong>. Nenhum campo abaixo é obrigatório.</li>
+</ol>
+<ul>
+<li>Em situações, informe <strong>Código da situação no E-commerce</strong> com o código da loja, sem reutilizar códigos já gravados. Em <strong>Situação no Sistema ERP</strong>, escolha <strong>Selecione</strong>, <strong>Em aberto</strong>, <strong>Faturado</strong>, <strong>Cancelado</strong>, <strong>Aprovado</strong>, <strong>Preparando envio</strong>, <strong>Enviado</strong>, <strong>Entregue</strong>, <strong>Pronto para envio</strong>, <strong>Dados incompletos</strong>, <strong>Não entregue</strong> ou <strong>Em devolução</strong>. Use <strong>Permite retroceder situação</strong> se a situação puder voltar.</li>
+<li>Ligue <strong>Importar forma de recebimento nos pedidos</strong> para trazer a forma da loja. Informe <strong>Forma padrão</strong>, <strong>Meio</strong> (<strong>Banco</strong> ou <strong>Gateway</strong>), <strong>Meio de recebimento</strong> e <strong>Categoria financeira padrão</strong>.</li>
+<li>No frete, informe <strong>Forma de envio</strong>, <strong>Forma de frete</strong> já cadastrada no ERP e <strong>Código na integração</strong>.</li>
+</ul>
+<ol start="8">
+<li>Em <strong>Mapeamentos &gt; Categorias</strong>, clique no ícone de corrente ao lado do código da categoria no ecommerce.</li>
+<li>No painel <strong>Categorias</strong>, pesquise em <strong>Pesquise a categoria ou selecione abaixo</strong> ou selecione a categoria da loja. O código pode ir em <strong>Código da categoria no E-commerce</strong>.</li>
+<li>Clique em <strong>Atribuir categoria</strong>.</li>
+<li>Clique em <strong>Salvar</strong>. A configuração do conector fica gravada.</li>
+</ol>
+<h2>Resultado</h2>
+<p>O card da iSET em <strong>Integrações</strong> oferece <strong>gerenciar</strong>, e a aba <strong>Conexão</strong> mostra a integração conectada.</p>
+<h2>Informações adicionais</h2>
+<ul>
+<li>O estoque enviado à loja pode ser o saldo físico, o saldo disponível ou não ser atualizado.</li>
+<li>O preço pode ser fixo, vir de uma lista ou seguir regras com percentual, base de cálculo e faixas de peso.</li>
+<li>A sincronização de pedidos pode trazer frete e rastreio, enviar email de situação e tratar cashback como desconto.</li>
+<li>O envio da NFe pode ser automático ao autorizar a nota ou manual, com natureza de operação própria e outra natureza para contribuinte do ICMS.</li>
+</ul>
+</article>
+</body>
+</html>
