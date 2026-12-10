@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar BW Commerce</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar BW Commerce</h1>
+<p>A integração do BW Commerce com o ERP da Olist liga a loja ao ERP para sincronizar estoque, preços e produtos, importar pedidos e mapear situações, recebimento, frete e categorias.</p>
+<p>Você instala o canal em <strong>Início &gt; Integrações</strong> e ajusta o conector nas abas <strong>Conexão</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Mapeamentos</strong>. Os campos dessa configuração não são obrigatórios.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Tenha no ERP as situações, formas de recebimento, formas de frete e categorias que serão mapeadas, além dos códigos correspondentes da loja.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Uma empresa conectada sem envio de dados fica de fora dos saldos dos depósitos enviados à loja.</li>
+<li>Com a reserva de estoque habilitada, não use o lançamento automático de estoque ao salvar a nota fiscal.</li>
+</ul>
+<h2>Instruções</h2>
+<ol>
+<li>
+<p>Acesse <strong>Início &gt; Integrações</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>adicionar integração</strong> e selecione <strong>BW Commerce</strong> entre as plataformas de e-commerce.</p>
+</li>
+<li>
+<p>Clique em <strong>instalar</strong>.</p>
+</li>
+<li>
+<p>Na etapa <strong>Conexão</strong>, preencha o acesso da loja.</p>
+<p><img src="screenshots/13.png" alt="Etapa Conexão da instalação" /></p>
+</li>
+<li>
+<p>Na etapa de preços, em <strong>Regra de utilização de preços</strong>, escolha <strong>Preço fixo</strong>, <strong>Conforme lista de preços</strong> ou <strong>Conforme regras de preço</strong>.</p>
+</li>
+<li>
+<p>Se escolher <strong>Conforme regras de preço</strong>, informe o <strong>Percentual</strong> com vírgula e duas casas decimais e a <strong>Forma para aplicar os valores adicionais</strong>: <strong>Base simples</strong> ou <strong>Base por dentro</strong>.</p>
+<p><img src="screenshots/14.png" alt="Etapa de preços da instalação" /></p>
+</li>
+<li>
+<p>Acesse <strong>Início &gt; Integrações</strong> e, no card do BW Commerce, clique em <strong>gerenciar</strong>.</p>
+</li>
+<li>
+<p>Na aba <strong>Conexão</strong>, confira o <strong>Nome da integração no ERP</strong> e a situação da conexão.</p>
+<p><img src="screenshots/1.png" alt="Aba Conexão com nome e situação" /></p>
+</li>
+<li>
+<p>Abra <strong>Produtos &gt; Regras de Estoque</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Atualizar estoque na loja virtual a partir do ERP</strong>, escolha <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>.</p>
+</li>
+</ol>
+<p><img src="screenshots/2.png" alt="Regras de estoque do conector" /></p>
+<ol start="11">
+<li>Em <strong>Lançamento de estoque para saídas</strong>, escolha <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong>, <strong>Automático ao autorizar a nota fiscal</strong>, <strong>Automático ao salvar a nota fiscal</strong>, <strong>Automático ao salvar o pedido</strong> ou <strong>Automático ao marcar pedido como enviado</strong>.</li>
+<li>Marque <strong>Utilizar estoque de segurança</strong> se quiser usar esse saldo.</li>
+<li>Abra <strong>Produtos &gt; Preços</strong> e escolha a <strong>Regra de utilização de preços</strong>: <strong>Preço fixo</strong>, <strong>Conforme lista de preços</strong> ou <strong>Conforme regras de preço</strong>.</li>
+</ol>
+<p><img src="screenshots/3.png" alt="Regras de utilização de preços" /></p>
+<ol start="14">
+<li>Se escolher <strong>Conforme lista de preços</strong>, selecione a <strong>Lista de preços utilizada nos produtos</strong>.</li>
+<li>Se escolher <strong>Conforme regras de preço</strong>, informe o <strong>Percentual</strong> com vírgula e duas casas decimais e a <strong>Forma para aplicar os valores adicionais</strong>.</li>
+<li>Clique em <strong>Adicionar regra de preço e pesos</strong> e preencha <strong>Valor fixo</strong> ou <strong>Por faixa de peso</strong>, com limite de preço máximo, valor até, peso de/até e valor do frete, se precisar.</li>
+</ol>
+<p><img src="screenshots/4.png" alt="Regra de preço e peso por faixa" /></p>
+<ol start="17">
+<li>Abra <strong>Produtos &gt; Fluxo de Produtos</strong>.</li>
+<li>Em <strong>Enviar imagens dos produtos ao sincronizar</strong>, escolha <strong>Sim</strong> ou <strong>Apenas para novos produtos</strong>.</li>
+<li>Em <strong>Ao importar produtos</strong>, escolha <strong>Importar imagens como anexos</strong> ou <strong>Apenas importar a URL externa das imagens</strong>.</li>
+<li>Marque <strong>Enviar dias para preparação ao sincronizar</strong> se quiser enviar esse prazo.</li>
+<li>Marque <strong>Na importação, atualizar Código (SKU)</strong> se quiser atualizar o SKU na importação.</li>
+</ol>
+<p><img src="screenshots/5.png" alt="Fluxo de produtos" /></p>
+<ol start="22">
+<li>Abra <strong>Pedidos &gt; Fluxo de Pedidos</strong>.</li>
+<li>Ajuste <strong>Formatar nome dos contatos</strong>, <strong>Importar valor do frete</strong>, <strong>Sincronização automática de pedidos</strong>, <strong>Enviar e-mail ao alterar situação</strong>, <strong>Importar cashback como desconto</strong>, <strong>Enviar rastreamento ao marcar enviado</strong> e <strong>Marcar pedido como entregue</strong>.</li>
+<li>Em <strong>Valores diferentes entre nota e pagamento</strong>, escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal de venda (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>.</li>
+</ol>
+<p><img src="screenshots/6.png" alt="Fluxo de pedidos" /></p>
+<ol start="25">
+<li>Abra <strong>Pedidos &gt; Dados Fiscais</strong>.</li>
+<li>Em <strong>Envio de dados da NFe</strong>, escolha <strong>Automático ao autorizar nota fiscal</strong> ou <strong>Manual</strong>.</li>
+<li>Selecione a <strong>Natureza de operação para venda</strong> já cadastrada.</li>
+<li>Ligue <strong>Natureza diferente para contribuintes do ICMS</strong> se a venda para contribuinte precisar de outra natureza e selecione essa natureza.</li>
+</ol>
+<p><img src="screenshots/7.png" alt="Dados fiscais do pedido" /></p>
+<ol start="29">
+<li>Abra <strong>Pedidos &gt; Custos</strong>.</li>
+<li>Informe <strong>Valor fixo (R$)</strong> e <strong>Taxa (%)</strong> com vírgula decimal.</li>
+<li>Em <strong>Base de cálculo da comissão</strong>, escolha <strong>Total da venda</strong> ou <strong>Total da venda sem frete</strong>.</li>
+</ol>
+<p><img src="screenshots/8.png" alt="Custos e comissão" /></p>
+<ol start="32">
+<li>Abra <strong>Mapeamentos &gt; Situações de Pedidos</strong> e clique em <strong>adicionar mapeamento</strong>.</li>
+<li>Informe o <strong>Código da situação no E-commerce</strong> enviado pela loja, sem reutilizar um código já gravado, e selecione a <strong>Situação no Sistema ERP</strong>.</li>
+<li>Ajuste <strong>Permite retroceder situação</strong> se essa situação puder voltar.</li>
+</ol>
+<p><img src="screenshots/9.png" alt="Mapeamento de situações de pedidos" /></p>
+<ol start="35">
+<li>Abra <strong>Mapeamentos &gt; Formas de Recebimento</strong>.</li>
+<li>Ligue <strong>Importar forma de recebimento nos pedidos</strong> se quiser trazer a forma no pedido.</li>
+<li>Informe a <strong>Forma padrão</strong>, o <strong>Meio</strong> (<strong>Banco</strong> ou <strong>Gateway</strong>), o <strong>Meio de recebimento</strong> já cadastrado e a <strong>Categoria financeira padrão</strong>.</li>
+</ol>
+<p><img src="screenshots/10.png" alt="Mapeamento de formas de recebimento" /></p>
+<ol start="38">
+<li>Abra <strong>Mapeamentos &gt; Formas de Frete</strong>.</li>
+<li>Informe a <strong>Forma de envio</strong> da loja, a <strong>Forma de frete</strong> já cadastrada no ERP e o <strong>Código na integração</strong>.</li>
+</ol>
+<p><img src="screenshots/11.png" alt="Mapeamento de formas de frete" /></p>
+<ol start="40">
+<li>Em <strong>Mapeamentos &gt; Categorias</strong>, clique no ícone de corrente ao lado do código da categoria.</li>
+<li>No painel <strong>Categorias</strong>, use <strong>Pesquise a categoria ou selecione abaixo</strong> e selecione a categoria da loja.</li>
+</ol>
+<p><img src="screenshots/15.png" alt="Painel de categorias da loja" /></p>
+<ol start="42">
+<li>Clique em <strong>atribuir categoria</strong>.</li>
+<li>Clique em <strong>Salvar</strong>. A configuração do conector fica gravada.</li>
+</ol>
+<h2>Resultado</h2>
+<p>O card do BW Commerce em <strong>Integrações</strong> passa a oferecer <strong>gerenciar</strong>. Na aba <strong>Conexão</strong>, você confere a situação da conexão.</p>
+</article>
+</body>
+</html>
