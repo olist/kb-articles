@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar XTech</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar XTech</h1>
+<p>A integração com a XTech liga a loja ao ERP da Olist para sincronizar estoque, preços e produtos, importar pedidos e relacionar situações, recebimento, frete e categorias.</p>
+<p>Você instala o canal em <strong>Início &gt; Integrações</strong> e ajusta o conector nas abas <strong>Conexão</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Mapeamentos</strong>.</p>
+<h2>Importante</h2>
+<ul>
+<li>Uma empresa conectada sem envio de dados fica de fora dos saldos dos depósitos enviados à loja.</li>
+<li>Com a reserva de estoque habilitada, não use o lançamento automático de estoque ao salvar a nota.</li>
+<li>Situações, formas de recebimento, formas de frete e categorias mapeadas usam cadastros já existentes no ERP e os códigos da loja.</li>
+<li>Não reuse um código de situação que já esteja gravado.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Instalar o canal</h3>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>Escolha <strong>adicionar integração</strong>.</li>
+<li>Selecione <strong>XTech</strong> no grupo de plataformas de ecommerce.</li>
+<li>Siga <strong>instalar</strong> até a etapa <strong>Conexão</strong>.</li>
+<li>Preencha o acesso da loja.</li>
+<li>Na etapa de preços, escolha a <strong>Regra de utilização de preços</strong>: <strong>Preço fixo</strong>, <strong>Conforme lista de preços</strong> ou <strong>Conforme regras de preço</strong>.</li>
+<li>Se escolher <strong>Conforme lista de preços</strong>, selecione a <strong>Lista de preços utilizada nos produtos</strong>.</li>
+<li>Se escolher <strong>Conforme regras de preço</strong>, informe o <strong>Percentual</strong> com vírgula e duas casas decimais e a <strong>Forma para aplicar os valores adicionais</strong>: <strong>Base simples</strong> ou <strong>Base por dentro</strong>.</li>
+</ol>
+<h3>Configurar o canal</h3>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>No card da XTech, escolha <strong>gerenciar</strong>.</li>
+<li>Na aba <strong>Conexão</strong>, confira o <strong>Nome da integração no ERP</strong> e a situação da conexão. Você pode informar um nome, como Loja Exemplo. O campo não é obrigatório.</li>
+</ol>
+<h4>Produtos</h4>
+<ol start="4">
+<li>Abra <strong>Produtos &gt; Regras de Estoque</strong>.</li>
+<li>Em <strong>Atualizar estoque na loja virtual a partir do ERP</strong>, escolha <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>.</li>
+<li>Em <strong>Lançamento de estoque para saídas</strong>, escolha <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong>, <strong>Automático ao autorizar a nota fiscal</strong>, <strong>Automático ao salvar a nota fiscal</strong>, <strong>Automático ao salvar o pedido</strong> ou <strong>Automático ao marcar pedido como enviado</strong>.</li>
+<li>Marque <strong>Utilizar estoque de segurança</strong> se quiser usar esse saldo. Esses campos não são obrigatórios.</li>
+<li>Abra <strong>Produtos &gt; Preços</strong>.</li>
+<li>Escolha a <strong>Regra de utilização de preços</strong>.</li>
+<li>Para incluir peso ou valor fixo, clique em <strong>Adicionar regra de preço e pesos</strong>.</li>
+<li>Escolha <strong>Valor fixo</strong> ou <strong>Por faixa de peso</strong>. Na faixa, você pode informar limite de preço máximo, valor até, peso de/até e valor do frete, como até R$ 150,00, de 0,500 kg até 2,000 kg e frete de R$ 15,00.</li>
+<li>Abra <strong>Produtos &gt; Fluxo de Produtos</strong>.</li>
+<li>Em <strong>Enviar imagens dos produtos ao sincronizar</strong>, escolha <strong>Sim</strong> ou <strong>Apenas para novos produtos</strong>.</li>
+<li>Em <strong>Ao importar produtos</strong>, escolha <strong>Importar imagens como anexos</strong> ou <strong>Apenas importar a URL externa das imagens</strong>.</li>
+<li>Marque <strong>Enviar dias para preparação ao sincronizar</strong> e <strong>Na importação, atualizar Código (SKU)</strong> se quiser esses envios. Esses campos não são obrigatórios.</li>
+</ol>
+<h4>Pedidos</h4>
+<ol start="16">
+<li>Abra <strong>Pedidos &gt; Fluxo de Pedidos</strong>.</li>
+<li>Ligue ou desligue <strong>Formatar nome dos contatos</strong>, <strong>Importar valor do frete</strong>, <strong>Sincronização automática de pedidos</strong>, <strong>Enviar e-mail ao alterar situação</strong>, <strong>Importar cashback como desconto</strong>, <strong>Enviar rastreamento ao marcar enviado</strong> e <strong>Marcar pedido como entregue</strong>.</li>
+<li>Em <strong>Valores diferentes entre nota e pagamento</strong>, escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal de venda (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>.</li>
+<li>Abra <strong>Pedidos &gt; Dados Fiscais</strong>.</li>
+<li>Em <strong>Envio de dados da NFe</strong>, escolha <strong>Automático ao autorizar nota fiscal</strong> ou <strong>Manual</strong>.</li>
+<li>Selecione a <strong>Natureza de operação para venda</strong> entre as naturezas já cadastradas.</li>
+<li>Se ligar <strong>Natureza diferente para contribuintes do ICMS</strong>, selecione a natureza no segundo campo.</li>
+<li>Abra <strong>Pedidos &gt; Custos</strong>.</li>
+<li>Informe o <strong>Valor fixo (R$)</strong> e a <strong>Taxa (%)</strong> com vírgula decimal.</li>
+<li>Em <strong>Base de cálculo da comissão</strong>, escolha <strong>Total da venda</strong> ou <strong>Total da venda sem frete</strong>. Esses campos não são obrigatórios.</li>
+</ol>
+<h4>Mapeamentos</h4>
+<ol start="26">
+<li>Abra <strong>Mapeamentos &gt; Situações de Pedidos</strong>.</li>
+<li>Informe o <strong>Código da situação no E-commerce</strong> e a <strong>Situação no Sistema ERP</strong>: <strong>Em aberto</strong>, <strong>Faturado</strong>, <strong>Cancelado</strong>, <strong>Aprovado</strong>, <strong>Preparando envio</strong>, <strong>Enviado</strong>, <strong>Entregue</strong>, <strong>Pronto para envio</strong>, <strong>Dados incompletos</strong>, <strong>Não entregue</strong> ou <strong>Em devolução</strong>.</li>
+<li>Use <strong>Permite retroceder situação</strong> só se a situação puder voltar.</li>
+<li>Abra <strong>Mapeamentos &gt; Formas de Recebimento</strong>.</li>
+<li>Ligue <strong>Importar forma de recebimento nos pedidos</strong> se quiser trazer a forma no pedido.</li>
+<li>Informe a <strong>Forma padrão</strong>, o <strong>Meio</strong> (<strong>Banco</strong> ou <strong>Gateway</strong>), o <strong>Meio de recebimento</strong> e a <strong>Categoria financeira padrão</strong>.</li>
+<li>Abra <strong>Mapeamentos &gt; Formas de Frete</strong>.</li>
+<li>Informe a <strong>Forma de envio</strong>, a <strong>Forma de frete</strong> já cadastrada no ERP e o <strong>Código na integração</strong>.</li>
+<li>Abra <strong>Mapeamentos &gt; Categorias</strong>.</li>
+<li>Clique no ícone de corrente ao lado do código da categoria no ecommerce.</li>
+<li>Em <strong>Pesquise a categoria ou selecione abaixo</strong>, pesquise ou selecione a categoria da loja.</li>
+<li>Clique em <strong>Atribuir categoria</strong>. O <strong>Código da categoria no E-commerce</strong> não é obrigatório e pode ser texto livre ou vir do seletor.</li>
+<li>Clique em <strong>Salvar</strong>. A configuração do conector fica gravada.</li>
+</ol>
+<h2>Resultado</h2>
+<p>O canal instalado aparece em <strong>Integrações</strong> com a opção <strong>gerenciar</strong>. Na aba <strong>Conexão</strong>, você consulta o nome da integração e a situação da conexão.</p>
+</article>
+</body>
+</html>
