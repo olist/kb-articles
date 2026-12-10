@@ -1,0 +1,1 @@
+Não dá para publicar o artigo **Como integrar e usar Pedido Eletrônico**: o material disponível não descreve essa funcionalidade, então não há passos, campos nem resultado confiáveis para orientar o lojista.
