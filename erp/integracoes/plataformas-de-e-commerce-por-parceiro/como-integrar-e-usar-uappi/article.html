@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar Uappi</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar Uappi</h1>
+<p>A integração liga a loja Uappi ao ERP da Olist para sincronizar estoque, preços e produtos, importar pedidos e mapear situações, recebimento, frete e categorias.</p>
+<p>Você instala o canal em <strong>Início &gt; Integrações</strong> e ajusta o conector nas abas <strong>Conexão</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Mapeamentos</strong>.</p>
+<h2>Importante</h2>
+<ul>
+<li>Situações, formas de recebimento, formas de frete e categorias usam cadastros já existentes no ERP e os códigos da loja.</li>
+<li>Empresa conectada sem envio de dados fica de fora dos saldos dos depósitos enviados à loja.</li>
+<li>Com a reserva de estoque habilitada, evite o lançamento automático de estoque ao salvar a nota.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Instalar a Uappi</h3>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>Clique em <strong>adicionar integração</strong> e selecione <strong>Uappi</strong> no grupo de plataformas de e-commerce.</li>
+<li>Clique em <strong>instalar</strong> e, na etapa <strong>Conexão</strong>, preencha o acesso da loja.</li>
+<li>Na etapa de preços, escolha a regra de utilização, como percentual em <strong>Conforme regras de preço</strong>.</li>
+</ol>
+<h3>Configurar o conector</h3>
+<ol>
+<li>Em <strong>Início &gt; Integrações</strong>, no card da Uappi, clique em <strong>gerenciar</strong>.</li>
+<li>Na aba <strong>Conexão</strong>, confira o nome da integração e a situação.</li>
+<li>Na aba <strong>Produtos</strong>, abra <strong>Regras de Estoque</strong> e defina:</li>
+</ol>
+<ul>
+<li><strong>Atualizar estoque na loja virtual a partir do ERP</strong>: <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>.</li>
+<li><strong>Lançamento de estoque para saídas</strong>: <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong>, <strong>Automático ao autorizar a nota fiscal</strong>, <strong>Automático ao salvar a nota fiscal</strong>, <strong>Automático ao salvar o pedido</strong> ou <strong>Automático ao marcar pedido como enviado</strong>.</li>
+<li><strong>Utilizar estoque de segurança</strong>: marque se quiser usar o estoque de segurança.</li>
+</ul>
+<ol start="4">
+<li>Em <strong>Preços</strong>, escolha a <strong>Regra de utilização de preços</strong>:</li>
+</ol>
+<ul>
+<li><strong>Preço fixo</strong>.</li>
+<li><strong>Conforme lista de preços</strong>: selecione a <strong>Lista de preços utilizada nos produtos</strong>.</li>
+<li><strong>Conforme regras de preço</strong>: informe o <strong>Percentual</strong> com vírgula e duas casas, a <strong>Forma para aplicar os valores adicionais</strong> (<strong>Base simples</strong> ou <strong>Base por dentro</strong>) e clique em <strong>Adicionar regra de preço e pesos</strong>.</li>
+</ul>
+<ol start="5">
+<li>Na regra de preço e peso, escolha <strong>Valor fixo</strong> ou <strong>Por faixa de peso</strong>. Você pode definir limite de preço máximo, valor até, peso de/até e valor do frete.</li>
+<li>Em <strong>Fluxo de Produtos</strong>, ajuste:</li>
+</ol>
+<ul>
+<li><strong>Enviar imagens dos produtos ao sincronizar</strong>: <strong>Sim</strong> ou <strong>Apenas para novos produtos</strong>.</li>
+<li><strong>Ao importar produtos</strong>: <strong>Importar imagens como anexos</strong> ou <strong>Apenas importar a URL externa das imagens</strong>.</li>
+<li><strong>Enviar dias para preparação ao sincronizar</strong>.</li>
+<li><strong>Na importação, atualizar Código (SKU)</strong>.</li>
+</ul>
+<ol start="7">
+<li>Na aba <strong>Pedidos</strong>, abra <strong>Fluxo de Pedidos</strong> e ligue o que a loja deve fazer: <strong>Formatar nome dos contatos</strong>, <strong>Importar valor do frete</strong>, <strong>Sincronização automática de pedidos</strong>, <strong>Enviar e-mail ao alterar situação</strong>, <strong>Importar cashback como desconto</strong>, <strong>Enviar rastreamento ao marcar enviado</strong> e <strong>Marcar pedido como entregue</strong>.</li>
+<li>Em <strong>Valores diferentes entre nota e pagamento</strong>, escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal de venda (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>.</li>
+<li>Em <strong>Dados Fiscais</strong>, defina o <strong>Envio de dados da NFe</strong> como <strong>Automático ao autorizar nota fiscal</strong> ou <strong>Manual</strong>, selecione a <strong>Natureza de operação para venda</strong> e, se precisar, ligue <strong>Natureza diferente para contribuintes do ICMS</strong> e selecione a outra natureza.</li>
+<li>Em <strong>Custos</strong>, informe o <strong>Valor fixo (R$)</strong> e a <strong>Taxa (%)</strong> com vírgula decimal e escolha a <strong>Base de cálculo da comissão</strong>: <strong>Total da venda</strong> ou <strong>Total da venda sem frete</strong>.</li>
+<li>Na aba <strong>Mapeamentos</strong>, relacione os cadastros da loja aos do ERP. Nenhum desses campos é obrigatório.</li>
+</ol>
+<ul>
+<li>Em <strong>Situações de Pedidos</strong>, informe o <strong>Código da situação no E-commerce</strong>, escolha a <strong>Situação no Sistema ERP</strong> e defina se <strong>Permite retroceder situação</strong>.</li>
+<li>Em <strong>Formas de Recebimento</strong>, ligue <strong>Importar forma de recebimento nos pedidos</strong>, escolha a <strong>Forma padrão</strong>, o <strong>Meio</strong> (<strong>Banco</strong> ou <strong>Gateway</strong>), o <strong>Meio de recebimento</strong> e a <strong>Categoria financeira padrão</strong>.</li>
+<li>Em <strong>Formas de Frete</strong>, informe a <strong>Forma de envio</strong>, a <strong>Forma de frete</strong> e o <strong>Código na integração</strong>.</li>
+</ul>
+<ol start="12">
+<li>Em <strong>Categorias</strong>, clique no ícone de corrente ao lado do código da categoria no ecommerce, pesquise ou selecione a categoria e clique em <strong>Atribuir categoria</strong>.</li>
+<li>Clique em <strong>Salvar</strong>. A configuração do conector fica gravada.</li>
+</ol>
+<h2>Resultado</h2>
+<p>O card da Uappi em <strong>Integrações</strong> oferece <strong>gerenciar</strong>. Na aba <strong>Conexão</strong>, a situação mostra a integração conectada.</p>
+</article>
+</body>
+</html>
