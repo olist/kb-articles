@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar JetNEO</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar JetNEO</h1>
+<p>A integração do JetNEO liga a loja ao ERP da Olist para sincronizar estoque, preços e produtos, importar pedidos e mapear situações, recebimento, frete e categorias.</p>
+<p>Você instala o canal em <strong>Início &gt; Integrações</strong> e ajusta o conector nas abas <strong>Conexão</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Mapeamentos</strong>.</p>
+<h2>Importante</h2>
+<ul>
+<li>Com a reserva de estoque habilitada, não use o lançamento automático de estoque ao salvar a nota fiscal.</li>
+<li>Uma empresa conectada sem envio de dados fica de fora dos saldos dos depósitos enviados à loja.</li>
+<li>Situações, formas de recebimento, formas de frete e categorias mapeadas usam cadastros já existentes no ERP e os códigos da loja.</li>
+<li>Os campos da configuração não são obrigatórios.</li>
+</ul>
+<h2>Instruções</h2>
+<h4>Instalar JetNEO</h4>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>Clique em <strong>adicionar integração</strong> e selecione JetNEO no grupo de plataformas de e-commerce.</li>
+<li>Siga <strong>instalar</strong> até a etapa <strong>Conexão</strong> e preencha o acesso da loja.</li>
+</ol>
+<h4>Conferir a conexão</h4>
+<ol start="4">
+<li>No card do JetNEO já instalado, clique em <strong>gerenciar</strong>.</li>
+<li>Na aba <strong>Conexão</strong>, confira <strong>Nome da integração no ERP</strong> e a situação da conexão.</li>
+</ol>
+<h4>Ajustar produtos</h4>
+<ol start="6">
+<li>Na aba <strong>Produtos</strong>, abra <strong>Regras de Estoque</strong>.</li>
+<li>Em <strong>Atualizar estoque na loja virtual a partir do ERP</strong>, escolha <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>.</li>
+<li>Em <strong>Lançamento de estoque para saídas</strong>, escolha <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong>, <strong>Automático ao autorizar a nota fiscal</strong>, <strong>Automático ao salvar a nota fiscal</strong>, <strong>Automático ao salvar o pedido</strong> ou <strong>Automático ao marcar pedido como enviado</strong>.</li>
+<li>Marque <strong>Utilizar estoque de segurança</strong> se quiser usar esse saldo.</li>
+<li>Abra <strong>Preços</strong> e, em <strong>Regra de utilização de preços</strong>, escolha <strong>Preço fixo</strong>, <strong>Conforme lista de preços</strong> ou <strong>Conforme regras de preço</strong>.</li>
+<li>Se escolher <strong>Conforme lista de preços</strong>, selecione <strong>Lista de preços utilizada nos produtos</strong>.</li>
+<li>Se escolher <strong>Conforme regras de preço</strong>, informe <strong>Percentual</strong> com vírgula e duas casas decimais e escolha <strong>Forma para aplicar os valores adicionais</strong>: <strong>Base simples</strong> ou <strong>Base por dentro</strong>.</li>
+<li>Clique em <strong>Adicionar regra de preço e pesos</strong> e defina <strong>Valor fixo</strong> ou <strong>Por faixa de peso</strong>, com limite de preço máximo, valor até, peso de/até e valor do frete, se precisar.</li>
+<li>Abra <strong>Fluxo de Produtos</strong>.</li>
+<li>Em <strong>Enviar imagens dos produtos ao sincronizar</strong>, escolha <strong>Sim</strong> ou <strong>Apenas para novos produtos</strong>.</li>
+<li>Em <strong>Ao importar produtos</strong>, escolha <strong>Importar imagens como anexos</strong> ou <strong>Apenas importar a URL externa das imagens</strong>.</li>
+<li>Marque <strong>Enviar dias para preparação ao sincronizar</strong> e <strong>Na importação, atualizar Código (SKU)</strong> se quiser esses envios.</li>
+</ol>
+<h4>Ajustar pedidos</h4>
+<ol start="18">
+<li>Na aba <strong>Pedidos</strong>, abra <strong>Fluxo de Pedidos</strong>.</li>
+<li>Ligue ou desligue <strong>Formatar nome dos contatos</strong>, <strong>Importar valor do frete</strong>, <strong>Sincronização automática de pedidos</strong>, <strong>Enviar e-mail ao alterar situação</strong>, <strong>Importar cashback como desconto</strong>, <strong>Enviar rastreamento ao marcar enviado</strong> e <strong>Marcar pedido como entregue</strong>.</li>
+<li>Em <strong>Valores diferentes entre nota e pagamento</strong>, escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal de venda (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>.</li>
+<li>Abra <strong>Dados Fiscais</strong>.</li>
+<li>Em <strong>Envio de dados da NFe</strong>, escolha <strong>Automático ao autorizar nota fiscal</strong> ou <strong>Manual</strong>.</li>
+<li>Selecione <strong>Natureza de operação para venda</strong>.</li>
+<li>Ligue <strong>Natureza diferente para contribuintes do ICMS</strong> e selecione a segunda natureza, se a venda exigir outra natureza.</li>
+<li>Abra <strong>Custos</strong>.</li>
+<li>Informe <strong>Valor fixo (R$)</strong> e <strong>Taxa (%)</strong> com vírgula decimal.</li>
+<li>Em <strong>Base de cálculo da comissão</strong>, escolha <strong>Total da venda</strong> ou <strong>Total da venda sem frete</strong>.</li>
+</ol>
+<h4>Mapear cadastros</h4>
+<ol start="28">
+<li>Na aba <strong>Mapeamentos</strong>, abra <strong>Situações de Pedidos</strong>.</li>
+<li>Informe <strong>Código da situação no E-commerce</strong> com o código da loja, sem repetir um código já gravado, e selecione <strong>Situação no Sistema ERP</strong>: <strong>Em aberto</strong>, <strong>Faturado</strong>, <strong>Cancelado</strong>, <strong>Aprovado</strong>, <strong>Preparando envio</strong>, <strong>Enviado</strong>, <strong>Entregue</strong>, <strong>Pronto para envio</strong>, <strong>Dados incompletos</strong>, <strong>Não entregue</strong> ou <strong>Em devolução</strong>.</li>
+<li>Ligue <strong>Permite retroceder situação</strong> só se a situação puder voltar.</li>
+<li>Abra <strong>Formas de Recebimento</strong>.</li>
+<li>Ligue <strong>Importar forma de recebimento nos pedidos</strong> se quiser trazer a forma do pedido.</li>
+<li>Selecione <strong>Forma padrão</strong>, <strong>Meio</strong> (<strong>Banco</strong> ou <strong>Gateway</strong>), <strong>Meio de recebimento</strong> e <strong>Categoria financeira padrão</strong>.</li>
+<li>Abra <strong>Formas de Frete</strong>.</li>
+<li>Informe <strong>Forma de envio</strong>, selecione <strong>Forma de frete</strong> e informe <strong>Código na integração</strong>.</li>
+<li>Abra <strong>Categorias</strong> e clique no ícone de corrente ao lado do código da categoria.</li>
+<li>Em <strong>Pesquise a categoria ou selecione abaixo</strong>, pesquise ou selecione a categoria da loja.</li>
+<li>Clique em <strong>Atribuir categoria</strong>.</li>
+<li>Clique em <strong>Salvar</strong> para gravar a configuração do conector.</li>
+</ol>
+<h2>Resultado</h2>
+<p>O card do JetNEO fica disponível em <strong>Início &gt; Integrações</strong> com <strong>gerenciar</strong>, e a aba <strong>Conexão</strong> mostra a integração conectada.</p>
+</article>
+</body>
+</html>
