@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como acessar e importar notas fiscais de entrada</title>
+</head>
+<body>
+<article>
+<div class="helpjuice-callout info">
+<div class="helpjuice-callout-body"><p><strong>Observação:</strong> Essa ação pode ser feita pelo chat da Lis.</p></div>
+<div class="helpjuice-callout-delete">&nbsp;</div>
+</div>
+<h1>Como acessar e importar notas fiscais de entrada</h1>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Se <strong>Notas de Entrada</strong> não aparecer, peça acesso ao administrador da conta.</li>
+<li><strong>Importação de XMLs em lote</strong> e <strong>Buscador de notas</strong> só aparecem com certificado digital armazenado no servidor.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Acessar e filtrar as notas</h3>
+<ol>
+<li>
+<p>Acesse <strong>Suprimentos &gt; Notas de Entrada</strong>.</p>
+</li>
+<li>
+<p>Na página <strong>Notas Fiscais de Entrada</strong>, use as abas <strong>Todas</strong>, <strong>Pendentes</strong>, <strong>Registradas</strong>, <strong>Emitidas</strong> e <strong>Canceladas</strong>, a busca por cliente ou número e o período.</p>
+<p><img src="screenshots/11.png" alt="Lista de notas fiscais de entrada" /></p>
+</li>
+<li>
+<p>Abra o período e escolha <strong>Últimos 30 dias</strong>, <strong>Sem filtro</strong>, <strong>Do dia</strong>, <strong>Do mês</strong> ou <strong>Do intervalo</strong>. Em <strong>Do dia</strong>, informe a data. Em <strong>Do mês</strong>, informe o mês. Em <strong>Do intervalo</strong>, informe <strong>De</strong> e <strong>Até</strong>.</p>
+</li>
+<li>
+<p>Abra os filtros. Em <strong>Ambiente</strong>, escolha <strong>Produção</strong> ou <strong>Homologação</strong>. Em <strong>Marcador</strong>, escolha <strong>Sem filtro por marcador</strong>, <strong>Sem marcadores</strong> ou um marcador da conta. Use também <strong>Produto</strong>, <strong>Série</strong>, <strong>Naturezas</strong> e <strong>Finalidade</strong>.</p>
+</li>
+<li>
+<p>Para notas de devolução, em <strong>Naturezas</strong> escolha a natureza de devolução cadastrada na conta. Em <strong>Finalidade</strong>, escolha <strong>Devolução</strong>, <strong>Devolução (cupom fiscal)</strong> ou <strong>NFe com chave de acesso referenciada</strong>. A finalidade também oferece <strong>Sem filtro</strong>, <strong>NF-e normal</strong>, <strong>NF-e complementar</strong>, <strong>NF-e de ajuste</strong> e <strong>Nota de crédito</strong>. O filtro fica nesta mesma tela.</p>
+</li>
+<li>
+<p>Para ordenar, abra <strong>data de emissão</strong> e escolha data de emissão ou número, em ordem <strong>decrescente</strong> ou <strong>crescente</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>Aplicar</strong>.</p>
+</li>
+</ol>
+<h3>Importar XML pela tela</h3>
+<ol>
+<li>Acesse <strong>Suprimentos &gt; Notas de Entrada</strong>.</li>
+<li>Clique em <strong>Importar XML</strong>.</li>
+<li>Escolha a aba <strong>NF-e</strong>, <strong>CT-e</strong> ou <strong>Ambos</strong>.</li>
+<li>Selecione os arquivos XML. O limite é de 50 XMLs de NF-e e/ou CT-e.</li>
+<li>Preencha a aba escolhida. <strong>Marcadores</strong> e <strong>CFOP do CTe</strong> não são obrigatórios.</li>
+</ol>
+<ul>
+<li>Na aba <strong>NF-e</strong>, informe <strong>Marcadores</strong> separados por vírgula ou tabulação.</li>
+<li>Na aba <strong>CT-e</strong>, em <strong>CFOP do CTe</strong>, mantenha utilizar o CFOP do XML ou substitua conforme a tabela de regras de CFOP.</li>
+<li>Na aba <strong>Ambos</strong>, preencha <strong>Marcadores da NF-e</strong>, <strong>CFOP do CTe</strong> e <strong>Marcadores do CT-e</strong>.</li>
+</ul>
+<h3>Importar XMLs em lote</h3>
+<ol>
+<li>Acesse <strong>Suprimentos &gt; Notas de Entrada</strong>.</li>
+<li>Abra <strong>Mais ações</strong> e clique em <strong>Importação de XMLs em lote</strong>.</li>
+<li>Confira o histórico, com as colunas <strong>Tipo</strong>, <strong>Nome do arquivo</strong>, <strong>Data</strong>, <strong>Data prevista</strong>, <strong>Marcadores</strong>, <strong>Notas importadas</strong> e <strong>Situação</strong>. A importação fica agendada.</li>
+<li>Clique em <strong>Incluir arquivo</strong>.</li>
+<li>Escolha <strong>NFe emissão própria</strong>, <strong>NFe emitidas por fornecedores</strong> ou <strong>CT-e</strong>. <strong>NFe emissão própria</strong> já vem marcada. Para compra de fornecedor, marque <strong>NFe emitidas por fornecedores</strong>. Nesse tipo não há campos extras.</li>
+<li>Selecione um arquivo ZIP de no máximo 5 Mb.</li>
+</ol>
+<h3>Importar pelo Buscador de notas</h3>
+<p>O <strong>Buscador de notas</strong> localiza NF-e de terceiros na Sefaz. Por ele, você chega à importação pela chave de acesso.</p>
+<ol>
+<li>Acesse <strong>Suprimentos &gt; Notas de Entrada</strong>.</li>
+<li>Clique em <strong>Buscador de notas</strong>. O mesmo atalho está em <strong>Mais ações</strong>.</li>
+<li>Busque por número, emitente ou CNPJ. O período pode ser <strong>Últimos 30 dias</strong>.</li>
+<li>Alterne o tipo entre <strong>NF-e</strong> e <strong>CT-e</strong>.</li>
+<li>Use as abas <strong>Todas</strong>, <strong>Sem manifestação</strong>, <strong>Confirmada</strong>, <strong>Ciência registrada</strong>, <strong>Desconhecida</strong>, <strong>Não realizada</strong> e <strong>Cancelada</strong>.</li>
+<li>Abra <strong>Filtros</strong>. Em <strong>Por importação</strong>, escolha <strong>Notas na Sefaz</strong>, <strong>Notas importadas</strong> ou <strong>Todas</strong>. Em <strong>Notas ignoradas</strong>, escolha <strong>Não exibir</strong>, <strong>Exibir notas ignoradas</strong> ou <strong>Exibir apenas notas ignoradas</strong>.</li>
+<li>Clique em <strong>Aplicar</strong>.</li>
+<li>Em <strong>Ações</strong>, clique em <strong>Buscar nota pela chave de acesso</strong>.</li>
+<li>Em <strong>Chave de Acesso</strong>, digite a chave com 44 dígitos.</li>
+<li>Clique em <strong>Continuar</strong>.</li>
+</ol>
+<p>No <strong>Buscador de notas</strong>, <strong>Ações</strong> também reúne <strong>Importar XML</strong> e <strong>Importação de XMLs em lote</strong>.</p>
+<h3>Configurar a importação automática</h3>
+<ol>
+<li>Acesse <strong>Suprimentos &gt; Notas de Entrada</strong> e abra o <strong>Buscador de notas</strong>.</li>
+<li>Abra <strong>Configurações de importação automática</strong>. A tela se chama <strong>Configurar importação automática de NF-e</strong>.</li>
+<li>Escolha o tipo <strong>NF-e</strong> ou <strong>CT-e</strong>.</li>
+<li>Escolha <strong>Todos os fornecedores</strong> ou <strong>Escolher individualmente</strong>.</li>
+<li>Em <strong>Todos os fornecedores</strong>, use <strong>Adicionar CNPJ</strong> para informar exceções. A manifestação padrão, <strong>Ciente da operação</strong> ou <strong>Operação confirmada</strong>, só aparece quando o escopo é todos os fornecedores e o tipo não é CT-e.</li>
+<li>Em <strong>Escolher individualmente</strong>, informe só os CNPJs que devem ser importados. NCM e CFOP são ajustados ao editar cada fornecedor.</li>
+</ol>
+<h2>Resultado</h2>
+<p>No histórico de <strong>Importação de XMLs em lote</strong>, um lote já processado aparece como <strong>Finalizado com sucesso</strong> ou <strong>Finalizado com erros, mais detalhes</strong>.</p>
+<h2>Informações adicionais</h2>
+<h3>A importação não lança o estoque</h3>
+<p>A tela de importação não tem campo de estoque. Na nota já listada, <strong>Lançar estoque</strong> e <strong>Estornar estoque</strong> são ações do menu da nota, separadas da importação.</p>
+</article>
+</body>
+</html>
