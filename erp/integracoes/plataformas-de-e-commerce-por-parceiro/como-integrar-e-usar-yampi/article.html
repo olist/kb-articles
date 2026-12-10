@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar Yampi</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar Yampi</h1>
+<p>A integração do Yampi com o ERP da Olist liga a loja ao ERP para sincronizar estoque, preços e produtos, importar pedidos e mapear situações, recebimento, frete e categorias.</p>
+<p>Em <strong>Início &gt; Integrações</strong>, você instala o canal e ajusta o conector nas abas <strong>Conexão</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Mapeamentos</strong>.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>O Yampi precisa aparecer em <strong>adicionar integração</strong>, no grupo de plataformas de ecommerce, ou já estar instalado.</li>
+<li>Para mapear, use situações, formas de recebimento, formas de frete e categorias já cadastradas no ERP, além dos códigos da loja.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Empresa conectada sem envio de dados fica de fora dos saldos enviados à loja.</li>
+<li>Com a reserva de estoque habilitada, não use o lançamento automático ao salvar a nota fiscal.</li>
+<li>Não reutilize um código de situação que já esteja gravado no mapeamento.</li>
+</ul>
+<h2>Instruções</h2>
+<ol>
+<li>
+<p>Acesse <strong>Início &gt; Integrações</strong>.</p>
+</li>
+<li>
+<p>Se o Yampi ainda não estiver instalado, clique em <strong>adicionar integração</strong>, selecione <strong>Yampi</strong> e clique em <strong>instalar</strong>.</p>
+</li>
+<li>
+<p>Na etapa <strong>Conexão</strong>, preencha o acesso da loja e conclua a instalação até o card do Yampi aparecer.</p>
+</li>
+<li>
+<p>No card do <strong>Yampi</strong>, clique em <strong>gerenciar</strong>.</p>
+</li>
+<li>
+<p>Na aba <strong>Conexão</strong>, confira <strong>Nome da integração no ERP</strong> e a situação da conexão. O campo não é obrigatório. A tela pode exibir o aviso <strong>Verificando autenticação</strong>.</p>
+<p><img src="screenshots/1.png" alt="Aba Conexão do Yampi com nome da integração e situação" /></p>
+</li>
+<li>
+<p>Abra <strong>Produtos</strong> e depois <strong>Regras de Estoque</strong>. Os campos não são obrigatórios.</p>
+</li>
+<li>
+<p>Em <strong>Atualizar estoque na loja virtual a partir do ERP</strong>, escolha uma opção:</p>
+</li>
+</ol>
+<ul>
+<li><strong>Não atualizar</strong></li>
+<li><strong>Enviar saldo físico</strong></li>
+<li><strong>Enviar saldo disponível</strong></li>
+</ul>
+<ol start="8">
+<li>Em <strong>Lançamento de estoque para saídas</strong>, escolha uma opção:</li>
+</ol>
+<ul>
+<li><strong>Usar configuração padrão da conta</strong></li>
+<li><strong>Manual</strong></li>
+<li><strong>Automático ao autorizar a nota fiscal</strong></li>
+<li><strong>Automático ao salvar a nota fiscal</strong></li>
+<li><strong>Automático ao salvar o pedido</strong></li>
+<li><strong>Automático ao marcar pedido como enviado</strong></li>
+</ul>
+<ol start="9">
+<li>
+<p>Marque <strong>Utilizar estoque de segurança</strong> se quiser usar esse saldo.</p>
+<p><img src="screenshots/2.png" alt="Regras de estoque do Yampi" /></p>
+</li>
+<li>
+<p>Em <strong>Preços</strong>, escolha <strong>Regra de utilização de preços</strong>. O campo não é obrigatório:</p>
+</li>
+</ol>
+<ul>
+<li><strong>Preço fixo</strong></li>
+<li><strong>Conforme lista de preços</strong></li>
+<li><strong>Conforme regras de preço</strong></li>
+</ul>
+<ol start="11">
+<li>Se escolher <strong>Conforme lista de preços</strong>, selecione <strong>Lista de preços utilizada nos produtos</strong>.</li>
+<li>Se escolher <strong>Conforme regras de preço</strong>, preencha <strong>Percentual</strong> com vírgula e duas casas decimais e escolha <strong>Forma para aplicar os valores adicionais</strong>: <strong>Base simples</strong> ou <strong>Base por dentro</strong>.</li>
+</ol>
+<p><img src="screenshots/3.png" alt="Regras de utilização de preços" /></p>
+<ol start="13">
+<li>Clique em <strong>Adicionar regra de preço e pesos</strong> para incluir <strong>Valor fixo</strong> ou <strong>Por faixa de peso</strong>. Informe, se quiser, o limite de preço máximo, o valor até, o peso de e até e o valor do frete. Use vírgula nos valores em R$.</li>
+</ol>
+<p><img src="screenshots/4.png" alt="Regra de preço e peso por faixa" /></p>
+<ol start="14">
+<li>Em <strong>Fluxo de Produtos</strong>, ajuste o envio e a importação de produtos. Os campos não são obrigatórios.</li>
+<li>Em <strong>Enviar imagens dos produtos ao sincronizar</strong>, escolha <strong>Sim</strong> ou <strong>Apenas para novos produtos</strong>.</li>
+<li>Em <strong>Ao importar produtos</strong>, escolha <strong>Importar imagens como anexos</strong> ou <strong>Apenas importar a URL externa das imagens</strong>.</li>
+<li>Marque <strong>Enviar dias para preparação ao sincronizar</strong> e <strong>Na importação, atualizar Código (SKU)</strong> se quiser esses envios.</li>
+</ol>
+<p><img src="screenshots/5.png" alt="Fluxo de produtos: imagens, preparação e SKU" /></p>
+<ol start="18">
+<li>Abra <strong>Pedidos</strong> e depois <strong>Fluxo de Pedidos</strong>. Ligue ou desligue cada interruptor. Nenhum é obrigatório:</li>
+</ol>
+<ul>
+<li><strong>Formatar nome dos contatos</strong></li>
+<li><strong>Importar valor do frete</strong></li>
+<li><strong>Sincronização automática de pedidos</strong></li>
+<li><strong>Enviar e-mail ao alterar situação</strong></li>
+<li><strong>Importar cashback como desconto</strong></li>
+<li><strong>Enviar rastreamento ao marcar enviado</strong></li>
+<li><strong>Marcar pedido como entregue</strong></li>
+</ul>
+<ol start="19">
+<li>Em <strong>Valores diferentes entre nota e pagamento</strong>, escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal de venda (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>.</li>
+</ol>
+<p><img src="screenshots/6.png" alt="Fluxo de pedidos do Yampi" /></p>
+<ol start="20">
+<li>Em <strong>Dados Fiscais</strong>, escolha <strong>Envio de dados da NFe</strong>: <strong>Automático ao autorizar nota fiscal</strong> ou <strong>Manual</strong>.</li>
+<li>Selecione <strong>Natureza de operação para venda</strong>.</li>
+<li>Ligue <strong>Natureza diferente para contribuintes do ICMS</strong> se a venda ao contribuinte usar outra natureza e selecione essa natureza.</li>
+</ol>
+<p><img src="screenshots/7.png" alt="Dados fiscais: NFe e natureza de operação" /></p>
+<ol start="23">
+<li>Em <strong>Custos</strong>, informe <strong>Valor fixo (R$)</strong> e <strong>Taxa (%)</strong> com vírgula decimal. Os campos não são obrigatórios.</li>
+<li>Em <strong>Base de cálculo da comissão</strong>, escolha <strong>Total da venda</strong> ou <strong>Total da venda sem frete</strong>.</li>
+</ol>
+<p><img src="screenshots/8.png" alt="Custos da integração: valor fixo, taxa e comissão" /></p>
+<ol start="25">
+<li>Abra <strong>Mapeamentos</strong> e depois <strong>Situações de Pedidos</strong>.</li>
+<li>Clique em <strong>adicionar mapeamento</strong>. Informe <strong>Código da situação no E-commerce</strong> e selecione <strong>Situação no Sistema ERP</strong>:</li>
+</ol>
+<ul>
+<li><strong>Em aberto</strong></li>
+<li><strong>Faturado</strong></li>
+<li><strong>Cancelado</strong></li>
+<li><strong>Aprovado</strong></li>
+<li><strong>Preparando envio</strong></li>
+<li><strong>Enviado</strong></li>
+<li><strong>Entregue</strong></li>
+<li><strong>Pronto para envio</strong></li>
+<li><strong>Dados incompletos</strong></li>
+<li><strong>Não entregue</strong></li>
+<li><strong>Em devolução</strong></li>
+</ul>
+<ol start="27">
+<li>Ligue <strong>Permite retroceder situação</strong> só se a situação puder voltar.</li>
+</ol>
+<p><img src="screenshots/9.png" alt="Mapeamento de situações de pedidos" /></p>
+<ol start="28">
+<li>Em <strong>Formas de Recebimento</strong>, ligue <strong>Importar forma de recebimento nos pedidos</strong> se quiser trazer a forma usada no pedido.</li>
+<li>Selecione <strong>Forma padrão</strong>, <strong>Meio</strong> (<strong>Banco</strong> ou <strong>Gateway</strong>), <strong>Meio de recebimento</strong> e <strong>Categoria financeira padrão</strong>.</li>
+</ol>
+<p><img src="screenshots/10.png" alt="Mapeamento de formas de recebimento" /></p>
+<ol start="30">
+<li>Em <strong>Formas de Frete</strong>, informe <strong>Forma de envio</strong>, selecione <strong>Forma de frete</strong> e preencha <strong>Código na integração</strong>.</li>
+</ol>
+<p><img src="screenshots/11.png" alt="Mapeamento de formas de frete" /></p>
+<ol start="31">
+<li>Em <strong>Categorias</strong>, clique no ícone de corrente ao lado do código da categoria no ecommerce.</li>
+<li>Em <strong>Pesquise a categoria ou selecione abaixo</strong>, pesquise ou selecione a categoria da loja.</li>
+</ol>
+<p><img src="screenshots/15.png" alt="Painel de categorias com a categoria selecionada" /></p>
+<ol start="33">
+<li>Clique em <strong>Atribuir categoria</strong>.</li>
+<li>Clique em <strong>Salvar</strong>. A configuração do conector fica gravada.</li>
+</ol>
+<h2>Resultado</h2>
+<p>O card do Yampi permanece em <strong>Início &gt; Integrações</strong>, com <strong>gerenciar</strong>. Na aba <strong>Conexão</strong>, a situação mostra a integração conectada.</p>
+<h2>Informações adicionais</h2>
+<p>No conector Yampi, as abas são <strong>Conexão</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Mapeamentos</strong>.</p>
+</article>
+</body>
+</html>
