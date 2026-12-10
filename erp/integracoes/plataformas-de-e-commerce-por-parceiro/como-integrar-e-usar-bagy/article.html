@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar Bagy</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar Bagy</h1>
+<p>A integração da Bagy liga a loja ao ERP da Olist para sincronizar estoque, preços e produtos, importar pedidos e mapear situações, recebimento, frete e categorias. No catálogo, o canal aparece como <strong>Bagy (BETA)</strong> e como <strong>Bagy 3.0</strong>.</p>
+<p>Você instala o canal em <strong>Início &gt; Integrações</strong> e ajusta o conector nas abas <strong>Conexão</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Mapeamentos</strong>.</p>
+<h2>Importante</h2>
+<ul>
+<li>Não é recomendado usar <strong>Automático ao salvar a nota fiscal</strong> em <strong>Lançamento de estoque para saídas</strong> quando a reserva de estoque está habilitada.</li>
+<li>Depósito de empresa conectada sem envio de dados não entra no saldo enviado à loja.</li>
+<li>O mapeamento usa situações, formas de recebimento, formas de frete e categorias já cadastradas no ERP, além dos códigos da loja.</li>
+<li>Os campos desta configuração não são obrigatórios.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Instalar a Bagy</h3>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>Clique em <strong>adicionar integração</strong>.</li>
+<li>No grupo de plataformas de e-commerce, selecione <strong>Bagy (BETA)</strong> ou <strong>Bagy 3.0</strong>.</li>
+<li>Clique em <strong>instalar</strong>.</li>
+<li>Na etapa <strong>Conexão</strong>, preencha o acesso da loja.</li>
+</ol>
+<h3>Configurar o conector</h3>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>No card da Bagy, clique em <strong>gerenciar</strong>.</li>
+<li>Na aba <strong>Conexão</strong>, confira o <strong>Nome da integração no ERP</strong> e a situação da conexão.</li>
+<li>Na aba <strong>Produtos</strong>, abra <strong>Regras de Estoque</strong>.</li>
+<li>Em <strong>Atualizar estoque na loja virtual a partir do ERP</strong>, escolha <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>.</li>
+<li>Em <strong>Lançamento de estoque para saídas</strong>, escolha <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong>, <strong>Automático ao autorizar a nota fiscal</strong>, <strong>Automático ao salvar a nota fiscal</strong>, <strong>Automático ao salvar o pedido</strong> ou <strong>Automático ao marcar pedido como enviado</strong>.</li>
+<li>Marque <strong>Utilizar estoque de segurança</strong> se quiser usar esse saldo.</li>
+<li>Abra <strong>Preços</strong>.</li>
+<li>Em <strong>Regra de utilização de preços</strong>, escolha <strong>Preço fixo</strong>, <strong>Conforme lista de preços</strong> ou <strong>Conforme regras de preço</strong>.</li>
+<li>Se escolher <strong>Conforme lista de preços</strong>, selecione a <strong>Lista de preços utilizada nos produtos</strong>.</li>
+<li>Se escolher <strong>Conforme regras de preço</strong>, informe o <strong>Percentual</strong> com vírgula e duas casas decimais, como 10,00.</li>
+<li>Em <strong>Forma para aplicar os valores adicionais</strong>, escolha <strong>Base simples</strong> ou <strong>Base por dentro</strong>.</li>
+<li>Clique em <strong>Adicionar regra de preço e pesos</strong>.</li>
+<li>Defina a regra como <strong>Valor fixo</strong> ou <strong>Por faixa de peso</strong>. Você pode informar limite de preço máximo, valor até, peso de/até e valor do frete, como até R$ 150,00, de 0,500 kg até 2,000 kg e frete de R$ 15,00.</li>
+<li>Abra <strong>Fluxo de Produtos</strong>.</li>
+<li>Em <strong>Enviar imagens dos produtos ao sincronizar</strong>, escolha <strong>Sim</strong> ou <strong>Apenas para novos produtos</strong>.</li>
+<li>Em <strong>Ao importar produtos</strong>, escolha <strong>Importar imagens como anexos</strong> ou <strong>Apenas importar a URL externa das imagens</strong>.</li>
+<li>Marque <strong>Enviar dias para preparação ao sincronizar</strong> se quiser enviar esse prazo.</li>
+<li>Marque <strong>Na importação, atualizar Código (SKU)</strong> se quiser atualizar o SKU na importação.</li>
+<li>Na aba <strong>Pedidos</strong>, abra <strong>Fluxo de Pedidos</strong>.</li>
+<li>Ajuste os interruptores <strong>Formatar nome dos contatos</strong>, <strong>Importar valor do frete</strong>, <strong>Sincronização automática de pedidos</strong>, <strong>Enviar e-mail ao alterar situação</strong>, <strong>Importar cashback como desconto</strong>, <strong>Enviar rastreamento ao marcar enviado</strong> e <strong>Marcar pedido como entregue</strong>.</li>
+<li>Em <strong>Valores diferentes entre nota e pagamento</strong>, escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal de venda (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>.</li>
+<li>Abra <strong>Dados Fiscais</strong>.</li>
+<li>Em <strong>Envio de dados da NFe</strong>, escolha <strong>Automático ao autorizar nota fiscal</strong> ou <strong>Manual</strong>.</li>
+<li>Em <strong>Natureza de operação para venda</strong>, selecione uma natureza já cadastrada.</li>
+<li>Se ligar <strong>Natureza diferente para contribuintes do ICMS</strong>, selecione a outra natureza no seletor que aparece.</li>
+<li>Abra <strong>Custos</strong>.</li>
+<li>Informe o <strong>Valor fixo (R$)</strong> e a <strong>Taxa (%)</strong> com vírgula decimal.</li>
+<li>Em <strong>Base de cálculo da comissão</strong>, escolha <strong>Total da venda</strong> ou <strong>Total da venda sem frete</strong>.</li>
+<li>Na aba <strong>Mapeamentos</strong>, abra <strong>Situações de Pedidos</strong>.</li>
+<li>Informe o <strong>Código da situação no E-commerce</strong>. Não use códigos já gravados.</li>
+<li>Em <strong>Situação no Sistema ERP</strong>, escolha <strong>Em aberto</strong>, <strong>Faturado</strong>, <strong>Cancelado</strong>, <strong>Aprovado</strong>, <strong>Preparando envio</strong>, <strong>Enviado</strong>, <strong>Entregue</strong>, <strong>Pronto para envio</strong>, <strong>Dados incompletos</strong>, <strong>Não entregue</strong> ou <strong>Em devolução</strong>.</li>
+<li>Ajuste <strong>Permite retroceder situação</strong>.</li>
+<li>Abra <strong>Formas de Recebimento</strong>.</li>
+<li>Ajuste <strong>Importar forma de recebimento nos pedidos</strong>.</li>
+<li>Selecione a <strong>Forma padrão</strong>.</li>
+<li>Em <strong>Meio</strong>, escolha <strong>Banco</strong> ou <strong>Gateway</strong>.</li>
+<li>Selecione o <strong>Meio de recebimento</strong> e a <strong>Categoria financeira padrão</strong>.</li>
+<li>Abra <strong>Formas de Frete</strong>.</li>
+<li>Informe a <strong>Forma de envio</strong>, selecione a <strong>Forma de frete</strong> já cadastrada no ERP e informe o <strong>Código na integração</strong>.</li>
+<li>Abra <strong>Categorias</strong>.</li>
+<li>Informe o <strong>Código da categoria no E-commerce</strong> ou clique no ícone de corrente ao lado do código.</li>
+<li>No painel <strong>Categorias</strong>, pesquise em <strong>Pesquise a categoria ou selecione abaixo</strong> e selecione a categoria da loja.</li>
+<li>Clique em <strong>Atribuir categoria</strong>.</li>
+<li>Clique em <strong>Salvar</strong>. A configuração do conector fica gravada.</li>
+</ol>
+<h2>Resultado</h2>
+<p>O card da Bagy em <strong>Início &gt; Integrações</strong> oferece <strong>gerenciar</strong>. Na aba <strong>Conexão</strong>, a integração aparece conectada.</p>
+</article>
+</body>
+</html>
