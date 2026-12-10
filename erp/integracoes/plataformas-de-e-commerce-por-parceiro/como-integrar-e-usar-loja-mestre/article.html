@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar Loja Mestre</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar Loja Mestre</h1>
+<p>A integração da Loja Mestre liga a loja ao ERP da Olist para sincronizar estoque, preços e produtos, importar pedidos e mapear situações, recebimento, frete e categorias.</p>
+<p>Você instala o canal em <strong>Início &gt; Integrações</strong> e ajusta o conector nas abas <strong>Conexão</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Mapeamentos</strong>.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>A Loja Mestre precisa aparecer em <strong>adicionar integração</strong>, no grupo de plataformas de e-commerce, ou já estar instalada no card com <strong>gerenciar</strong>.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Situações, formas de recebimento, formas de frete e categorias mapeadas usam cadastros já existentes no ERP e os códigos da loja.</li>
+<li>Uma empresa conectada sem envio de dados fica de fora dos saldos dos depósitos enviados à loja.</li>
+<li>Com a reserva de estoque habilitada, não use o lançamento automático de estoque ao salvar a nota.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Instalar o canal</h3>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>Clique em <strong>adicionar integração</strong>.</li>
+<li>Selecione a Loja Mestre no grupo de plataformas de e-commerce.</li>
+<li>Clique em <strong>instalar</strong> e, na etapa <strong>Conexão</strong>, preencha o acesso da loja.</li>
+<li>Na etapa de preços, escolha a regra, como percentual em regras de preço, e confirme a instalação no assistente.</li>
+</ol>
+<h3>Gerenciar a integração</h3>
+<ol>
+<li>Acesse <strong>Início &gt; Integrações</strong>.</li>
+<li>No card da Loja Mestre, clique em <strong>gerenciar</strong>.</li>
+<li>Na aba <strong>Conexão</strong>, confira o nome da integração e a situação. O campo <strong>Nome da integração no ERP</strong> não é obrigatório.</li>
+</ol>
+<h4>Regras de estoque</h4>
+<ol start="4">
+<li>Na aba <strong>Produtos</strong>, abra <strong>Regras de Estoque</strong>. Os campos abaixo não são obrigatórios.</li>
+<li>Em <strong>Atualizar estoque na loja virtual a partir do ERP</strong>, escolha <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>.</li>
+<li>Em <strong>Lançamento de estoque para saídas</strong>, escolha <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong>, <strong>Automático ao autorizar a nota fiscal</strong>, <strong>Automático ao salvar a nota fiscal</strong>, <strong>Automático ao salvar o pedido</strong> ou <strong>Automático ao marcar pedido como enviado</strong>.</li>
+<li>Marque <strong>Utilizar estoque de segurança</strong> se quiser usar esse saldo.</li>
+</ol>
+<h4>Preços</h4>
+<ol start="8">
+<li>Em <strong>Preços</strong>, escolha a <strong>Regra de utilização de preços</strong>: <strong>Preço fixo</strong>, <strong>Conforme lista de preços</strong> ou <strong>Conforme regras de preço</strong>. O campo não é obrigatório.</li>
+<li>Se escolher <strong>Conforme lista de preços</strong>, selecione a <strong>Lista de preços utilizada nos produtos</strong>.</li>
+<li>Se escolher <strong>Conforme regras de preço</strong>, informe o <strong>Percentual</strong> com vírgula e duas casas decimais e a <strong>Forma para aplicar os valores adicionais</strong>: <strong>Base simples</strong> ou <strong>Base por dentro</strong>.</li>
+<li>Clique em <strong>Adicionar regra de preço e pesos</strong> para incluir <strong>Valor fixo</strong> ou <strong>Por faixa de peso</strong>. Você pode definir limite de preço máximo, valor até, peso de/até e valor do frete.</li>
+</ol>
+<h4>Fluxo de produtos</h4>
+<ol start="12">
+<li>Em <strong>Fluxo de Produtos</strong>, ajuste os campos abaixo. Nenhum é obrigatório.</li>
+<li>Em <strong>Enviar imagens dos produtos ao sincronizar</strong>, escolha <strong>Sim</strong> ou <strong>Apenas para novos produtos</strong>.</li>
+<li>Em <strong>Ao importar produtos</strong>, escolha <strong>Importar imagens como anexos</strong> ou <strong>Apenas importar a URL externa das imagens</strong>.</li>
+<li>Marque <strong>Enviar dias para preparação ao sincronizar</strong> se quiser enviar esse prazo.</li>
+<li>Marque <strong>Na importação, atualizar Código (SKU)</strong> se quiser atualizar o código na importação.</li>
+</ol>
+<h4>Pedidos</h4>
+<ol start="17">
+<li>Na aba <strong>Pedidos</strong>, abra <strong>Fluxo de Pedidos</strong>. Os interruptores abaixo não são obrigatórios.</li>
+<li>Ajuste <strong>Formatar nome dos contatos</strong>, <strong>Importar valor do frete</strong>, <strong>Sincronização automática de pedidos</strong>, <strong>Enviar e-mail ao alterar situação</strong>, <strong>Importar cashback como desconto</strong>, <strong>Enviar rastreamento ao marcar enviado</strong> e <strong>Marcar pedido como entregue</strong>.</li>
+<li>Em <strong>Valores diferentes entre nota e pagamento</strong>, escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal de venda (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>.</li>
+<li>Em <strong>Dados Fiscais</strong>, escolha o <strong>Envio de dados da NFe</strong>: <strong>Automático ao autorizar nota fiscal</strong> ou <strong>Manual</strong>.</li>
+<li>Selecione a <strong>Natureza de operação para venda</strong> entre as naturezas já cadastradas.</li>
+<li>Se ligar <strong>Natureza diferente para contribuintes do ICMS</strong>, selecione a outra natureza no seletor que aparece.</li>
+<li>Em <strong>Custos</strong>, informe o <strong>Valor fixo (R$)</strong> e a <strong>Taxa (%)</strong> com vírgula decimal, se quiser. Escolha a <strong>Base de cálculo da comissão</strong>: <strong>Total da venda</strong> ou <strong>Total da venda sem frete</strong>. Esses campos não são obrigatórios.</li>
+</ol>
+<h4>Mapeamentos</h4>
+<ol start="24">
+<li>Na aba <strong>Mapeamentos</strong>, relacione <strong>Situações de Pedidos</strong>, <strong>Formas de Recebimento</strong>, <strong>Formas de Frete</strong> e <strong>Categorias</strong>. Os campos não são obrigatórios.</li>
+<li>Em situações, informe o <strong>Código da situação no E-commerce</strong> enviado pela loja, sem reutilizar códigos já gravados, e a <strong>Situação no Sistema ERP</strong>: <strong>Em aberto</strong>, <strong>Faturado</strong>, <strong>Cancelado</strong>, <strong>Aprovado</strong>, <strong>Preparando envio</strong>, <strong>Enviado</strong>, <strong>Entregue</strong>, <strong>Pronto para envio</strong>, <strong>Dados incompletos</strong>, <strong>Não entregue</strong> ou <strong>Em devolução</strong>. Ajuste <strong>Permite retroceder situação</strong> se quiser.</li>
+<li>Em recebimento, ajuste <strong>Importar forma de recebimento nos pedidos</strong>, a <strong>Forma padrão</strong>, o <strong>Meio</strong> (<strong>Banco</strong> ou <strong>Gateway</strong>), o <strong>Meio de recebimento</strong> já cadastrado e a <strong>Categoria financeira padrão</strong>.</li>
+<li>Em frete, informe a <strong>Forma de envio</strong> da loja, a <strong>Forma de frete</strong> já cadastrada no ERP e o <strong>Código na integração</strong>.</li>
+<li>Em <strong>Categorias</strong>, clique no ícone de corrente ao lado do código da categoria no e-commerce.</li>
+<li>No painel <strong>Categorias</strong>, pesquise em <strong>Pesquise a categoria ou selecione abaixo</strong> ou selecione a categoria da loja.</li>
+<li>Clique em <strong>Atribuir categoria</strong>.</li>
+<li>Clique em <strong>Salvar</strong> para gravar a configuração do conector.</li>
+</ol>
+<h2>Resultado</h2>
+<p>O card da Loja Mestre instalada oferece <strong>gerenciar</strong>, e a aba <strong>Conexão</strong> mostra a integração conectada.</p>
+</article>
+</body>
+</html>
