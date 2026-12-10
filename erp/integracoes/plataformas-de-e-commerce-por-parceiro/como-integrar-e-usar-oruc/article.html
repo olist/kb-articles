@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como integrar e usar Oruc</title>
+</head>
+<body>
+<article>
+<h1>Como integrar e usar Oruc</h1>
+<p>A integração liga a loja Oruc ao ERP da Olist para sincronizar estoque, preços e produtos, importar pedidos e mapear situações, recebimento, frete e categorias.</p>
+<p>Você instala o canal em <strong>Início &gt; Integrações</strong> e ajusta o conector nas abas <strong>Conexão</strong>, <strong>Produtos</strong>, <strong>Pedidos</strong> e <strong>Mapeamentos</strong>.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Cadastre no ERP as situações, formas de recebimento, formas de frete e categorias que vai relacionar, e tenha os códigos correspondentes da loja.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Com a reserva de estoque habilitada, evite o lançamento automático de estoque ao salvar a nota.</li>
+<li>Depósito de empresa conectada sem envio de dados não entra no saldo enviado à loja.</li>
+<li>Não reuse um código de situação já gravado.</li>
+<li>Os campos da configuração não estão marcados como obrigatórios.</li>
+</ul>
+<h2>Instruções</h2>
+<ol>
+<li>
+<p>Acesse <strong>Início &gt; Integrações</strong>.</p>
+</li>
+<li>
+<p>Clique em <strong>adicionar integração</strong>.</p>
+</li>
+<li>
+<p>Selecione Oruc no grupo de plataformas de ecommerce.</p>
+</li>
+<li>
+<p>Siga <strong>instalar</strong> e preencha o acesso da loja na etapa <strong>Conexão</strong>.</p>
+</li>
+<li>
+<p>Com o canal instalado, no card escolha <strong>gerenciar</strong>.</p>
+</li>
+<li>
+<p>Na aba <strong>Conexão</strong>, confira o <strong>Nome da integração no ERP</strong> e a situação da conexão.</p>
+<p><img src="screenshots/1.png" alt="Aba Conexão com nome da integração e situação" /></p>
+</li>
+<li>
+<p>Na aba <strong>Produtos</strong>, abra <strong>Regras de Estoque</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Atualizar estoque na loja virtual a partir do ERP</strong>, escolha <strong>Não atualizar</strong>, <strong>Enviar saldo físico</strong> ou <strong>Enviar saldo disponível</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Lançamento de estoque para saídas</strong>, escolha <strong>Usar configuração padrão da conta</strong>, <strong>Manual</strong>, <strong>Automático ao autorizar a nota fiscal</strong>, <strong>Automático ao salvar a nota fiscal</strong>, <strong>Automático ao salvar o pedido</strong> ou <strong>Automático ao marcar pedido como enviado</strong>.</p>
+</li>
+<li>
+<p>Marque <strong>Utilizar estoque de segurança</strong> se quiser reservar esse estoque.</p>
+</li>
+</ol>
+<p><img src="screenshots/2.png" alt="Regras de estoque do conector" /></p>
+<ol start="11">
+<li>Abra <strong>Preços</strong>.</li>
+<li>Em <strong>Regra de utilização de preços</strong>, escolha <strong>Preço fixo</strong>, <strong>Conforme lista de preços</strong> ou <strong>Conforme regras de preço</strong>.</li>
+<li>Se escolher <strong>Conforme lista de preços</strong>, selecione <strong>Lista de preços utilizada nos produtos</strong>.</li>
+<li>Se escolher <strong>Conforme regras de preço</strong>, informe <strong>Percentual</strong> com vírgula e duas casas decimais e escolha <strong>Forma para aplicar os valores adicionais</strong>: <strong>Base simples</strong> ou <strong>Base por dentro</strong>.</li>
+</ol>
+<p><img src="screenshots/3.png" alt="Regras de utilização de preços" /></p>
+<ol start="15">
+<li>Clique em <strong>Adicionar regra de preço e pesos</strong>.</li>
+<li>Defina <strong>Valor fixo</strong> ou <strong>Por faixa de peso</strong>. Você pode informar limite de preço máximo, valor até, peso de/até e valor do frete, com valores em R$ e vírgula decimal.</li>
+</ol>
+<p><img src="screenshots/4.png" alt="Regra de preço e peso" /></p>
+<ol start="17">
+<li>Abra <strong>Fluxo de Produtos</strong>.</li>
+<li>Em <strong>Enviar imagens dos produtos ao sincronizar</strong>, escolha <strong>Sim</strong> ou <strong>Apenas para novos produtos</strong>.</li>
+<li>Em <strong>Ao importar produtos</strong>, escolha <strong>Importar imagens como anexos</strong> ou <strong>Apenas importar a URL externa das imagens</strong>.</li>
+<li>Marque <strong>Enviar dias para preparação ao sincronizar</strong> e <strong>Na importação, atualizar Código (SKU)</strong> se quiser esses envios.</li>
+</ol>
+<p><img src="screenshots/5.png" alt="Fluxo de produtos" /></p>
+<ol start="21">
+<li>Na aba <strong>Pedidos</strong>, abra <strong>Fluxo de Pedidos</strong>.</li>
+<li>Ajuste os interruptores <strong>Formatar nome dos contatos</strong>, <strong>Importar valor do frete</strong>, <strong>Sincronização automática de pedidos</strong>, <strong>Enviar e-mail ao alterar situação</strong>, <strong>Importar cashback como desconto</strong>, <strong>Enviar rastreamento ao marcar enviado</strong> e <strong>Marcar pedido como entregue</strong>.</li>
+<li>Em <strong>Valores diferentes entre nota e pagamento</strong>, escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal de venda (Recomendado)</strong> ou <strong>Considerar pagamento como Não integrado</strong>.</li>
+</ol>
+<p><img src="screenshots/6.png" alt="Fluxo de pedidos" /></p>
+<ol start="24">
+<li>Abra <strong>Dados Fiscais</strong>.</li>
+<li>Em <strong>Envio de dados da NFe</strong>, escolha <strong>Automático ao autorizar nota fiscal</strong> ou <strong>Manual</strong>.</li>
+<li>Selecione <strong>Natureza de operação para venda</strong>.</li>
+<li>Ligue <strong>Natureza diferente para contribuintes do ICMS</strong> se a venda ao contribuinte usar outra natureza e selecione essa natureza.</li>
+</ol>
+<p><img src="screenshots/7.png" alt="Dados fiscais" /></p>
+<ol start="28">
+<li>Abra <strong>Custos</strong>.</li>
+<li>Informe <strong>Valor fixo (R$)</strong> e <strong>Taxa (%)</strong> com vírgula decimal.</li>
+<li>Em <strong>Base de cálculo da comissão</strong>, escolha <strong>Total da venda</strong> ou <strong>Total da venda sem frete</strong>.</li>
+</ol>
+<p><img src="screenshots/8.png" alt="Custos da integração" /></p>
+<ol start="31">
+<li>Na aba <strong>Mapeamentos</strong>, abra <strong>Situações de Pedidos</strong>.</li>
+<li>Informe <strong>Código da situação no E-commerce</strong> e selecione <strong>Situação no Sistema ERP</strong>: <strong>Em aberto</strong>, <strong>Faturado</strong>, <strong>Cancelado</strong>, <strong>Aprovado</strong>, <strong>Preparando envio</strong>, <strong>Enviado</strong>, <strong>Entregue</strong>, <strong>Pronto para envio</strong>, <strong>Dados incompletos</strong>, <strong>Não entregue</strong> ou <strong>Em devolução</strong>.</li>
+<li>Ajuste <strong>Permite retroceder situação</strong>.</li>
+</ol>
+<p><img src="screenshots/9.png" alt="Situações de pedidos" /></p>
+<ol start="34">
+<li>Abra <strong>Formas de Recebimento</strong>.</li>
+<li>Ajuste <strong>Importar forma de recebimento nos pedidos</strong>.</li>
+<li>Informe <strong>Forma padrão</strong>, <strong>Meio</strong> (<strong>Banco</strong> ou <strong>Gateway</strong>), <strong>Meio de recebimento</strong> e <strong>Categoria financeira padrão</strong>.</li>
+</ol>
+<p><img src="screenshots/10.png" alt="Formas de recebimento" /></p>
+<ol start="37">
+<li>Abra <strong>Formas de Frete</strong>.</li>
+<li>Relacione <strong>Forma de envio</strong>, <strong>Forma de frete</strong> e <strong>Código na integração</strong>.</li>
+</ol>
+<p><img src="screenshots/11.png" alt="Formas de frete" /></p>
+<ol start="39">
+<li>Abra <strong>Categorias</strong>.</li>
+<li>Clique no ícone de corrente ao lado do <strong>Código da categoria no E-commerce</strong>.</li>
+<li>Em <strong>Pesquise a categoria ou selecione abaixo</strong>, busque ou selecione a categoria da loja.</li>
+<li>Clique em <strong>Atribuir categoria</strong>.</li>
+</ol>
+<p><img src="screenshots/15.png" alt="Painel de categorias" /></p>
+<ol start="43">
+<li>Clique em <strong>Salvar</strong>. A configuração do conector fica gravada.</li>
+</ol>
+<h2>Resultado</h2>
+<p>No card do canal, <strong>gerenciar</strong> abre a aba <strong>Conexão</strong>, onde você consulta o nome da integração e a situação da conexão.</p>
+</article>
+</body>
+</html>
