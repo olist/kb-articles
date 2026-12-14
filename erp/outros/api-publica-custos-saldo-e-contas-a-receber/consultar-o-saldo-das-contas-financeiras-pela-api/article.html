@@ -7,35 +7,66 @@
 <body>
 <article>
 <h1>Consultar o saldo das contas financeiras pela API</h1>
-<p>Pela API pública v3 do ERP da Olist, você lista as contas financeiras e pode filtrar a consulta por descrição, situação, ordenação e paginação.</p>
-<p>A resposta não inclui saldo atual nem saldo conciliado.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Token da conta para a autenticação Bearer (HTTP Bearer) exigida por <strong>GET /caixa/saldos</strong>.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Antes de enviar informações ou compartilhar o token, consulte as políticas e os termos dos terceiros. Compartilhar o token dá a eles acesso aos dados da conta pela API.</li>
+</ul>
 <h2>Instruções</h2>
 <ol>
 <li>
-<p>Acesse <strong>Configurações &gt; Configurações ERP</strong>.</p>
-<p><img src="screenshots/33.png" alt="Lista de Configurações ERP com Token API na seção Outras configurações." /></p>
+<p>Acesse <strong>Configurações &gt; Configurações ERP &gt; Geral &gt; Token API</strong>.</p>
+<p><img src="screenshots/1.png" alt="Tela Token API com o campo Token, o texto de identificação da conta e o aviso de compartilhamento" /></p>
 </li>
 <li>
-<p>Na seção <strong>Outras configurações</strong>, clique em <strong>Token API</strong>.</p>
+<p>Confira o campo <strong>Token</strong>. Ele é o identificador único da sua conta e permite operações nesta conta através das APIs.</p>
 </li>
 <li>
-<p>Se o campo <strong>Token</strong> estiver vazio, clique em <strong>Gerar Token API</strong>.</p>
+<p>Clique em <strong>gerar token API</strong> se a conta ainda não tiver token.</p>
 </li>
 <li>
-<p>Autentique a chamada com bearerAuth (HTTP Bearer), usando o valor do campo <strong>Token</strong>. O token é o identificador único da sua conta no ERP e permite operações nesta conta pelas APIs.</p>
-<p><img src="screenshots/34.png" alt="Tela Token API com o campo Token." /></p>
+<p>Na tela <strong>Token API</strong>, acesse <strong>Ajuda &gt; Central de Suporte</strong>.</p>
 </li>
 <li>
-<p>Envie <strong>GET /contas-financeiras</strong>. A resposta 200 devolve cada conta somente com <strong>id</strong>, <strong>descricao</strong> e <strong>situacao</strong>, sem saldo atual nem saldo conciliado. Para filtrar a lista, informe os parâmetros opcionais:</p>
-<ul>
-<li><strong>descricao</strong>: pesquisa pela descrição da conta financeira</li>
-<li><strong>situacao</strong>: informe A (Ativa) ou I (Inativa)</li>
-<li><strong>orderBy</strong>: informe asc (Crescente) ou desc (Decrescente)</li>
-<li><strong>limit</strong> e <strong>offset</strong>: paginam o resultado</li>
-</ul>
-<p><img src="screenshots/35.png" alt="Listagem de contas financeiras com id, descricao e situacao, sem saldo." /></p>
+<p>Abra o artigo <strong>Aplicativos API V3 - Configurações e Utilização</strong>.</p>
+</li>
+<li>
+<p>Acesse o link <strong>documentação</strong> para abrir a documentação da API v3.</p>
+</li>
+<li>
+<p>Localize a operação <strong>GET /caixa/saldos</strong> (<strong>Listar saldos das contas financeiras</strong>). A descrição informa os mesmos totais por conta da tela do Caixa.</p>
+<p><img src="screenshots/3.png" alt="Operação GET /caixa/saldos com os totais da tela do Caixa e os parâmetros de período" /></p>
+</li>
+<li>
+<p>Autentique a chamada com Bearer (HTTP Bearer), usando o token da conta.</p>
 </li>
 </ol>
+<h4>Período</h4>
+<p><strong>dataInicial</strong> e <strong>dataFinal</strong> são opcionais, mas precisam ir juntas. A descrição de <strong>dataInicial</strong> exige <strong>dataFinal</strong>, e a de <strong>dataFinal</strong> exige <strong>dataInicial</strong>.</p>
+<ul>
+<li><strong>dataInicial</strong>: exemplo 2024-01-01.</li>
+<li><strong>dataFinal</strong>: exemplo 2024-01-31.</li>
+</ul>
+<p>Sem as duas datas, cada item traz <strong>id</strong>, <strong>descricao</strong> e <strong>saldoAtual</strong> (saldo na data de hoje).</p>
+<p>Com as duas datas, o item traz <strong>periodo</strong>, com <strong>saldoInicial</strong> (saldo no dia anterior à data inicial), <strong>entradas</strong>, <strong>saidas</strong> e <strong>saldoFinal</strong> (saldo na data final).</p>
+<h4>Filtros opcionais</h4>
+<ul>
+<li><strong>idContaFinanceira</strong>: número inteiro. Exemplo: 3.</li>
+<li><strong>descricao</strong>: pesquisa pela descrição da conta.</li>
+<li><strong>situacao</strong>: informe <strong>A</strong> para Ativa ou <strong>I</strong> para Inativa.</li>
+<li><strong>orderBy</strong>: informe <strong>asc</strong> para Crescente ou <strong>desc</strong> para Decrescente.</li>
+<li><strong>limit</strong>: quantidade de itens. Sem esse parâmetro, a documentação usa 100.</li>
+<li><strong>offset</strong>: início da página. Sem esse parâmetro, a documentação usa 0.</li>
+</ul>
+<ol start="9">
+<li>Envie <strong>GET /caixa/saldos</strong>. A resposta documentada é 200, com <strong>itens</strong> e <strong>paginacao</strong>. Cada item traz o saldo atual e, quando você envia as duas datas, o objeto <strong>periodo</strong>.</li>
+</ol>
+<h2>Informações adicionais</h2>
+<h3>O saldo não vem na listagem de contas financeiras</h3>
+<p><strong>GET /contas-financeiras</strong> lista contas com <strong>id</strong> e <strong>descricao</strong> e aceita os filtros <strong>descricao</strong>, <strong>situacao</strong>, <strong>orderBy</strong>, <strong>limit</strong> e <strong>offset</strong>. Essa listagem não traz saldo. O saldo atual e o saldo do período vêm de <strong>GET /caixa/saldos</strong>.</p>
 </article>
 </body>
 </html>
