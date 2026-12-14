@@ -1,57 +1,34 @@
 # Definir se os impostos da natureza de operação entram na DRE
 
-No ERP da Olist, o campo **Considerar impostos no DRE** define se os impostos das notas e dos pedidos de uma natureza de operação de saída entram nas deduções do DRE, mesmo quando a operação não é tratada como receita.
+No cadastro da natureza de operação de saída, você define se os impostos das notas e dos pedidos entram nas deduções do DRE. Com **Considerar impostos no DRE** em **Sim**, esses impostos entram nas deduções mesmo quando a operação não é tratada como receita, como em bonificação, doação ou brinde.
 
-Ele fica em **Configurações avançadas**, separado de **Considerar como receita no DRE**, que controla só a receita bruta, e de **Considerar CMV no DRE**. Você define esse valor na natureza já cadastrada ou ao incluir uma natureza, em **Configurações > Configurações ERP > Notas Fiscais > Naturezas de operação de saída (tributação)**.
+O campo fica em **Configurações avançadas** e não depende de **Considerar como receita no DRE**. Ao escolher a **Finalidade**, **Considerar impostos no DRE** recebe um padrão, que você pode ajustar no cadastro.
 
 ## Importante
-- Em bonificação, doação ou brinde, use **Sim** em **Considerar impostos no DRE** para incluir os impostos nas deduções.
-- Meses de DRE já salvos só passam a refletir a alteração depois que os valores forem recalculados.
+- Os meses já salvos do DRE só mudam depois de recalcular os valores.
+- Doação e brinde não são opções de **Finalidade**.
 
 ## Instruções
-### Na natureza já cadastrada
+1. Acesse a lista de **Naturezas de operação**.
+2. Clique em **Incluir** para cadastrar uma natureza de saída.
+3. Selecione a **Finalidade** entre **Normal**, **Devolução**, **Bonificação** e **Remessa**. Ao trocar a **Finalidade**, **Considerar impostos no DRE** passa ao padrão dessa finalidade.
+4. Clique em **exibir**, ao lado do título de **Configurações avançadas**, se a seção estiver recolhida.
 
-1. Acesse **Configurações > Configurações ERP > Notas Fiscais > Naturezas de operação de saída (tributação)**.
+   ![Configurações avançadas com Finalidade Normal e Considerar impostos no DRE em Sim](screenshots/4.png)
 
-   ![Lista de naturezas inativas vazia, com a mensagem Sua pesquisa não retornou resu](screenshots/21.png)
-2. Clique na natureza de saída.
-
-   ![Natureza Venda de mercadorias com finalidade Normal](screenshots/23.png)
-
-3. Em **Configurações avançadas**, clique em **exibir** se a seção estiver recolhida.
-4. Em **Considerar impostos no DRE**, selecione **Sim** ou **Não**. O campo não é obrigatório.
-
-   ![Configurações avançadas com os três campos de DRE em Sim](screenshots/22.png)
-
-5. Clique em **Salvar**.
-
-### Ao incluir uma natureza
-
-1. Acesse **Configurações > Configurações ERP > Notas Fiscais > Naturezas de operação de saída (tributação)**.
-2. Clique em **Incluir natureza de operação**.
-3. Informe a **Descrição** e selecione a **Finalidade** (**Normal**, **Devolução**, **Bonificação** ou **Remessa**). Os dois campos não são obrigatórios.
-
-   ![Inclusão de natureza com finalidade Bonificação](screenshots/16.png)
-
-4. Em **Configurações avançadas**, clique em **exibir** se a seção estiver recolhida.
-5. Confira **Considerar impostos no DRE** e selecione **Sim** ou **Não** se o padrão não servir. O campo não é obrigatório. A **Finalidade** preenche os três campos, e você pode alterar cada um antes de salvar.
- - **Normal** deixa os três campos em **Sim**.
- - **Bonificação** deixa **Considerar como receita no DRE** em **Não** e deixa **Considerar CMV no DRE** e **Considerar impostos no DRE** em **Sim**.
- - **Remessa** e **Devolução** deixam os três campos em **Não**.
-
-   ![Campos de DRE na finalidade Bonificação](screenshots/15.png)
-
-   ![Campos de DRE na finalidade Remessa](screenshots/18.png)
-
-   ![Campos de DRE na finalidade Devolução](screenshots/20.png)
-
-6. Clique em **Salvar**.
+5. Selecione **Sim** ou **Não** em **Considerar impostos no DRE**. O campo não é obrigatório. Essa escolha define se os impostos das notas e dos pedidos da natureza entram nas deduções do DRE.
 
 ## Informações adicionais
-### Impostos e estorno seguem o campo
+### Padrão conforme a finalidade
 
-Os impostos da nota fiscal, do pedido de venda e o estorno das devoluções entram nas deduções do DRE conforme **Considerar impostos no DRE**.
+- Com **Normal**, **Considerar impostos no DRE** fica em **Sim**.
+- Com **Bonificação**, **Considerar como receita no DRE** fica em **Não** e **Considerar impostos no DRE** fica em **Sim**.
+- Com **Remessa** e com **Devolução**, **Considerar impostos no DRE** fica em **Não**.
 
-### Nota de bonificação com o campo em Sim
+### O que o campo controla
 
-Em uma nota de bonificação de R$ 1.000,00, com ICMS de R$ 180,00 e custo de R$ 600,00, **Considerar impostos no DRE** em **Sim** deixa as deduções em R$ 180,00, o CMV em R$ 600,00 e o resultado em -R$ 780,00.
+Os impostos da nota fiscal, do pedido de venda e o estorno das devoluções entram nas deduções do DRE conforme **Considerar impostos no DRE**. **Considerar como receita no DRE** controla só a receita bruta.
+
+### Exemplo com nota de bonificação
+
+Em uma nota de bonificação de R$ 1.000,00, com ICMS de R$ 180,00 e custo de R$ 600,00, com **Considerar impostos no DRE** em **Sim**, as deduções ficam em R$ 180,00, o CMV em R$ 600,00 e o resultado em -R$ 780,00.
