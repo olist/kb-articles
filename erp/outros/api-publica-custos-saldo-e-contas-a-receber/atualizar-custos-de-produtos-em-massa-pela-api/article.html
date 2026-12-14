@@ -7,66 +7,66 @@
 <body>
 <article>
 <h1>Atualizar custos de produtos em massa pela API</h1>
+<p>Para atualizar custos de produtos em massa, inclua os registros de custo pela API v3 do ERP da Olist. Você pode incluir custos de produtos distintos em uma chamada ou incluir o mesmo custo em todas as variações de um produto.</p>
 <h2>Pré-requisitos</h2>
 <ul>
-<li>Token da conta para autenticar as chamadas em HTTP Bearer.</li>
-<li>Identificador numérico (<strong>idProduto</strong>) dos produtos já cadastrados.</li>
+<li>Autenticação Bearer (HTTP Bearer) nas chamadas.</li>
+<li>Identificador do produto (<strong>idProduto</strong>).</li>
+<li>Preço de custo (<strong>precoCusto</strong>) e custo médio (<strong>custoMedio</strong>) do lançamento.</li>
 </ul>
+<p>Para incluir custos pela API, é preciso a mesma permissão usada para custos do produto. Se você não tiver esse acesso, peça ao administrador da conta.</p>
 <h2>Importante</h2>
 <ul>
-<li>Essas operações usam caminhos próprios de custo, separados da atualização de produto, kit, fabricado ou variação.</li>
+<li>Não compartilhe o <strong>Token</strong> com terceiros: isso dá acesso aos dados da conta pela API. Consulte as políticas e os termos desses terceiros antes de enviar informações ou compartilhar o token.</li>
 </ul>
 <h2>Instruções</h2>
-<p>Confirme o token da conta antes das chamadas.</p>
-<ol>
-<li>
-<p>Acesse <strong>Configurações &gt; Configurações ERP</strong>.</p>
-<p><img src="screenshots/33.png" alt="Lista de Configurações ERP com Token API em Outras configurações" /></p>
-</li>
-<li>
-<p>Na seção <strong>Outras configurações</strong>, abra <strong>Token API</strong>.</p>
-<p><img src="screenshots/34.png" alt="Tela Token API com o campo Token e o botão Gerar Token API" /></p>
-</li>
-<li>
-<p>Leia o campo <strong>Token</strong> para autenticar as chamadas.</p>
-</li>
-<li>
-<p>Se o campo <strong>Token</strong> estiver vazio, clique em <strong>Gerar Token API</strong>.</p>
-</li>
-</ol>
 <h3>Incluir custos de produtos distintos</h3>
-<p>Esta chamada inclui o custo de produtos diferentes de uma só vez.</p>
 <ol>
-<li>Autentique a chamada enviando o token da conta como HTTP Bearer (bearerAuth).</li>
-<li>Na chamada <strong>POST /produtos/custos</strong>, informe os campos abaixo.</li>
+<li>Acesse <strong>Configurações &gt; Configurações ERP &gt; Geral &gt; Token API</strong>.</li>
+<li>Acesse <strong>Ajuda &gt; Central de Suporte</strong>.</li>
+<li>Abra o artigo <strong>Aplicativos API V3 - Configurações e Utilização</strong>.</li>
+<li>Acesse o link <strong>documentação</strong>.</li>
+<li>Localize a operação <strong>POST /produtos/custos</strong>.</li>
+<li>Preencha o corpo com um array JSON no modelo <strong>IncluirCustosProdutosRequestModel</strong>, usando um item para cada produto.</li>
 </ol>
 <h4>Campos obrigatórios</h4>
 <ul>
-<li><strong>idProduto</strong>: inteiro do produto, por exemplo 501</li>
-<li><strong>precoCusto</strong>: número do preço de custo, por exemplo 15.90</li>
-<li><strong>custoMedio</strong>: número do custo médio, por exemplo 14.20</li>
+<li><strong>idProduto</strong>: identificador inteiro do produto. Exemplo: 501.</li>
+<li><strong>precoCusto</strong>: preço de custo, número decimal. Exemplo: 12.50.</li>
+<li><strong>custoMedio</strong>: custo médio, número decimal. Exemplo: 11.80.</li>
 </ul>
 <h4>Campos opcionais</h4>
 <ul>
-<li><strong>data</strong></li>
-<li><strong>saldoAtual</strong>: número do saldo atual, por exemplo 10</li>
-<li><strong>saldoAnterior</strong>: número do saldo anterior, por exemplo 8</li>
-<li><strong>impostosRecuperaveis</strong>: número de impostos recuperáveis, por exemplo 1.50</li>
-<li><strong>precoVenda</strong>: número do preço de venda, por exemplo 29.90</li>
+<li><strong>data</strong>: data do custo. Exemplo: 2026-10-27.</li>
+<li><strong>saldoAtual</strong>: saldo atual do custo, número decimal. Exemplo: 10.</li>
+<li><strong>saldoAnterior</strong>: saldo anterior do custo, número decimal. Exemplo: 8.</li>
+<li><strong>impostosRecuperaveis</strong>: impostos recuperáveis, número decimal. Exemplo: 1.20.</li>
+<li><strong>precoVenda</strong>: preço de venda, número decimal. Exemplo: 29.90.</li>
 </ul>
-<ol start="3">
-<li>Envie a chamada. A resposta documentada é 201 Created.</li>
+<ol start="7">
+<li>Envie <strong>POST /produtos/custos</strong> com autenticação Bearer. A resposta de sucesso é 201.</li>
 </ol>
-<h3>Incluir custo em todas as variações</h3>
-<p>Esta chamada lança o mesmo preço de custo e o mesmo custo médio em todas as variações de um produto.</p>
+<h3>Incluir o mesmo custo em todas as variações</h3>
 <ol>
-<li>Autentique a chamada enviando o token da conta como HTTP Bearer (bearerAuth).</li>
-<li>Monte <strong>POST /produtos/{idProduto}/variacoes/custos</strong> e substitua <strong>idProduto</strong> pelo identificador inteiro do produto, por exemplo 501.</li>
-<li>Informe <strong>precoCusto</strong> e <strong>custoMedio</strong>. Os dois são obrigatórios e numéricos, por exemplo 15.90 e 14.20.</li>
-<li>Envie a chamada. A resposta documentada é 201 Created.</li>
+<li>Acesse <strong>Configurações &gt; Configurações ERP &gt; Geral &gt; Token API</strong>.</li>
+<li>Acesse <strong>Ajuda &gt; Central de Suporte</strong>.</li>
+<li>Abra o artigo <strong>Aplicativos API V3 - Configurações e Utilização</strong>.</li>
+<li>Acesse o link <strong>documentação</strong>.</li>
+<li>Localize a operação <strong>POST /produtos/{idProduto}/variacoes/custos</strong>.</li>
+<li>Substitua <strong>idProduto</strong> no caminho pelo identificador do produto.</li>
+<li>Preencha o corpo com um objeto JSON no modelo <strong>IncluirVariacoesCustoEmLoteRequestModel</strong>, e não com um array.
+<ul>
+<li><strong>precoCusto</strong>: preço de custo, número decimal, obrigatório. Exemplo: 12.50.</li>
+<li><strong>custoMedio</strong>: custo médio, número decimal, obrigatório. Exemplo: 11.80.</li>
+</ul>
+</li>
+<li>Envie <strong>POST /produtos/{idProduto}/variacoes/custos</strong> com autenticação Bearer. A resposta de sucesso é 201.</li>
 </ol>
-<h2>Resultado</h2>
-<p>A inclusão de custos de produtos distintos e a inclusão do mesmo custo em todas as variações respondem 201 Created.</p>
+<h2>Informações adicionais</h2>
+<ul>
+<li>A atualização do produto não usa os modelos de custo.</li>
+<li>O preço do produto fica na rota <strong>PUT /produtos/{idProduto}/preco</strong>.</li>
+</ul>
 </article>
 </body>
 </html>
