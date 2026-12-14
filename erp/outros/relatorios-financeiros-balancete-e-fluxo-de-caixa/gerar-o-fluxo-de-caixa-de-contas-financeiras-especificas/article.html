@@ -7,51 +7,57 @@
 <body>
 <article>
 <h1>Gerar o fluxo de caixa de contas financeiras específicas</h1>
-<p>No ERP da Olist, o <strong>Fluxo de Caixa</strong> prepara a projeção de um mês, até um mês ou de um intervalo. Você escolhe a visualização, o tipo de gráfico e se contas atrasadas entram no saldo inicial.</p>
-<p>Em <strong>Finanças &gt; Relatórios</strong>, a tela não tem filtro de conta financeira. Você não consegue limitar o fluxo a uma conta ou a várias contas específicas.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>Contas financeiras já cadastradas na empresa. O filtro lista as contas existentes.</li>
+</ul>
 <h2>Importante</h2>
 <ul>
-<li>Para gerar com <strong>Visualização</strong> em <strong>Por dia</strong>, o intervalo não pode ser maior que 2 meses.</li>
-<li>Para gerar com <strong>Visualização</strong> em <strong>Por semana</strong>, o intervalo não pode ser maior que 6 meses.</li>
-<li><strong>Contas atrasadas</strong> trata lançamentos em atraso no saldo inicial. Não substitui um filtro de conta financeira.</li>
+<li>Para gerar no modo <strong>Do mês</strong>, o relatório considera o período do dia atual até o último dia do mês.</li>
+<li>Para gerar no modo <strong>Até o mês</strong>, o período começa na data de hoje.</li>
+<li>Para gerar, as datas não podem ser anteriores à data atual.</li>
+<li>Para gerar, é preciso haver registros e o volume não pode ultrapassar o máximo aceito.</li>
 </ul>
 <h2>Instruções</h2>
 <ol>
-<li>
-<p>Acesse <strong>Finanças &gt; Relatórios</strong>.</p>
-</li>
-<li>
-<p>Na lista de relatórios, abra <strong>Fluxo de Caixa</strong>.</p>
-<p><img src="screenshots/6.png" alt="Fluxo de Caixa em do mês, sem campo de conta financeira" /></p>
-</li>
-<li>
-<p>Em <strong>Período</strong>, selecione <strong>do mês</strong>, <strong>até o mês</strong> ou <strong>intervalo</strong> e informe a data. Os campos de data não são obrigatórios.</p>
-</li>
+<li>Clique em <strong>Finanças</strong> e depois em <strong>Relatórios</strong>.</li>
+<li>Abra <strong>Fluxo de Caixa</strong> no grupo <strong>Geral</strong> da lista de relatórios.</li>
+<li>Escolha <strong>Do mês</strong>, <strong>Até o mês</strong> ou <strong>Intervalo</strong> em <strong>Períodos</strong>. Os campos de data não são obrigatórios.</li>
 </ol>
 <ul>
-<li>
-<p>Em <strong>do mês</strong>, preencha <strong>Mês</strong> no formato MM/AAAA.</p>
-</li>
-<li>
-<p>Em <strong>até o mês</strong>, preencha o mês em <strong>Até</strong>.</p>
-</li>
-<li>
-<p>Em <strong>intervalo</strong>, preencha <strong>De</strong> e <strong>Até</strong> no formato DD/MM/AAAA.</p>
-<p><img src="screenshots/7.png" alt="Fluxo de Caixa em até o mês, sem filtro de conta financeira" /></p>
-<p><img src="screenshots/8.png" alt="Fluxo de Caixa em intervalo, sem filtro de conta financeira" /></p>
-</li>
+<li><strong>Do mês</strong>: preencha <strong>Mês</strong> no formato MM/AAAA.</li>
+<li><strong>Até o mês</strong>: preencha <strong>Até</strong> no formato MM/AAAA.</li>
+<li><strong>Intervalo</strong>: preencha <strong>De</strong> e <strong>Até</strong> no formato DD/MM/AAAA.</li>
 </ul>
 <ol start="4">
-<li>Ajuste <strong>Visualização</strong>, <strong>Tipo do gráfico</strong> e <strong>Contas atrasadas</strong>. Nenhum desses campos é obrigatório.</li>
+<li>
+<p>Clique em <strong>Contas financeiras</strong> e marque uma ou mais contas, ou marque <strong>Selecionar todas</strong>. Sem conta específica marcada, <strong>Contas financeiras</strong> mostra <strong>Todas</strong>. Com uma conta, mostra o nome dela. Com várias, mostra os nomes separados por vírgula. A marcação filtra só o saldo inicial. Receitas e despesas previstas consideram todas as contas.</p>
+<p><img src="screenshots/1.png" alt="Filtro Contas financeiras com contas marcadas" /></p>
+</li>
+<li>
+<p>Ajuste <strong>Visualização</strong>, <strong>Tipo do gráfico</strong> e <strong>Contas atrasadas</strong>. Esses campos não são obrigatórios.</p>
+</li>
 </ol>
 <ul>
-<li>Em <strong>Visualização</strong>, selecione <strong>Automática</strong>, <strong>Por dia</strong>, <strong>Por semana</strong> ou <strong>Por mês</strong>.</li>
-<li>Em <strong>Tipo do gráfico</strong>, selecione <strong>Não exibir</strong>, <strong>Linhas</strong> ou <strong>Barras</strong>.</li>
-<li>Em <strong>Contas atrasadas</strong>, selecione <strong>Considerar no saldo inicial</strong> ou <strong>Não considerar</strong>.</li>
+<li><strong>Visualização</strong>: <strong>Automática</strong>, <strong>Por dia</strong>, <strong>Por semana</strong> ou <strong>Por mês</strong>.</li>
+<li><strong>Tipo do gráfico</strong>: <strong>Não exibir</strong>, <strong>Linhas</strong> ou <strong>Barras</strong>.</li>
+<li><strong>Contas atrasadas</strong>: <strong>Considerar no saldo inicial</strong> ou <strong>Não considerar</strong>.</li>
 </ul>
-<ol start="5">
-<li>Clique em <strong>gerar</strong> para concluir a geração no período escolhido, sem restrição a contas financeiras específicas.</li>
+<ol start="6">
+<li>
+<p>Clique em <strong>Gerar</strong>. O relatório é exibido na tela.</p>
+<p><img src="screenshots/3.png" alt="Fluxo de Caixa gerado, com tabela e gráfico" /></p>
+</li>
+<li>
+<p>Clique em <strong>Exibir filtros</strong> para rever a seleção, ou clique em <strong>Download</strong>, <strong>Compartilhar</strong> ou <strong>Imprimir</strong>. <strong>Exibir filtros</strong> mantém as mesmas contas marcadas e o relatório na página.</p>
+</li>
 </ol>
+<h2>Resultado</h2>
+<p>A tabela traz <strong>Categoria</strong>, a coluna do mês e <strong>Total</strong>, com as seções <strong>Receitas</strong>, <strong>Despesas</strong> e <strong>Resultado</strong>. Em <strong>Resultado</strong> aparecem <strong>Saldo inicial</strong>, <strong>Total das receitas</strong>, <strong>Total das despesas</strong> e <strong>Saldo acumulado</strong>. O gráfico usa a legenda <strong>Receitas</strong>, <strong>Despesas</strong> e <strong>Saldo</strong>.</p>
+<h2>Informações adicionais</h2>
+<ul>
+<li>Os valores de comissões liberadas e comissões bloqueadas são considerados no primeiro intervalo do período.</li>
+</ul>
 </article>
 </body>
 </html>
