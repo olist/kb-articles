@@ -1,30 +1,24 @@
 # Filtrar contas a receber por CPF ou CNPJ pela API
 
+Na API v3 do ERP da Olist (versão 3.1), você filtra as contas a receber pelo CPF ou CNPJ do cliente. O parâmetro **cpfCnpj** da operação **GET /contas-receber** pesquisa as contas pelo documento informado.
+
+## Pré-requisitos
+- Autenticação Bearer, identificada na documentação como **bearerAuth** (HTTP Bearer).
+- CPF ou CNPJ do cliente que você quer pesquisar.
+
 ## Importante
-- A listagem não tem o parâmetro **idContato**. Para filtrar pelo cliente, informe o CPF ou CNPJ em **cpfCnpj**.
+- O filtro por CPF ou CNPJ está na API v3. A documentação não traz esse filtro na API v2.
+- **GET /contas-receber** não tem o parâmetro **idContato**. Na documentação, **idContato** aparece em outras operações, como a pesquisa de contas a pagar, e não neste filtro.
 
 ## Instruções
-1. Acesse **Configurações > Configurações ERP**.
-2. Na seção **Outras configurações**, abra **Token API**.
+1. Acesse **Configurações > Configurações ERP > Geral > Token API**.
+2. Acesse o link **documentação** no artigo **Aplicativos API V3 - Configurações e Utilização**, em **Ajuda > Central de Suporte**.
+3. Localize a operação **GET /contas-receber**, descrita como **Listar contas a receber**.
+4. Informe o parâmetro opcional **cpfCnpj** com o CPF ou o CNPJ do cliente. Na documentação, a descrição é **Pesquisa por CPF ou CNPJ do cliente**.
 
-   ![Lista de Configurações ERP com Token API na seção Outras configurações](screenshots/33.png)
+   ![Operação GET /contas-receber com o parâmetro cpfCnpj](screenshots/4.png)
 
-3. Copie o valor do campo **Token**. Ele é o identificador único da conta e permite operações por API. Se o campo estiver vazio, clique em **Gerar Token API**.
+5. Chame **GET /contas-receber** com autenticação Bearer e o parâmetro **cpfCnpj**. A resposta documentada é 200, com itens e paginação. Sem **limit** e **offset**, os padrões são 100 e 0.
 
-   ![Tela Token API com o campo Token](screenshots/34.png)
-
-4. Autentique a chamada com o token no formato Bearer.
-5. Envie **GET /contas-receber** e informe o parâmetro opcional **cpfCnpj** com o CPF ou CNPJ do cliente. A API devolve a listagem de contas a receber filtrada por esse documento.
-
-   ![Parâmetro cpfCnpj na listagem de contas a receber da API v3](screenshots/36.png)
-
-## Informações adicionais
-### Outros filtros da mesma listagem
-
-Na chamada **GET /contas-receber**, estes parâmetros também são opcionais: **nomeCliente**, **situacao**, datas de emissão e vencimento, **numeroDocumento**, **numeroBanco**, **idNota**, **idVenda**, **marcadores**, **dataAtualizacao**, **orderBy**, **limit** e **offset**.
-
-### A API v2 não filtra por CPF ou CNPJ
-
-Na operação **Pesquisar Contas a Receber** da API v2, **token** e **formato** são obrigatórios. Informe ao menos um destes filtros: **nome_cliente**, **numero_doc**, **numero_banco**, data de emissão, data de vencimento, **situacao** (aberto, pago, cancelada, parcial) ou **id_origem**. O parâmetro **pagina** também existe. Essa pesquisa não filtra por CPF, CNPJ nem por id do contato.
-
-![Parâmetros de Pesquisar Contas a Receber na API v2, sem CPF, CNPJ ou id do contato](screenshots/37.png)
+## Resultado
+Em cada item, o objeto **cliente** pode trazer **cpfCnpj**, **nome** e outros dados de contato. A conta também pode trazer **valor**, **dataVencimento** e **saldo**.
