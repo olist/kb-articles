@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Como importar pedidos da Shopee</title>
+</head>
+<body>
+<article>
+<h1>Como importar pedidos da Shopee</h1>
+<p>A importação de pedidos da Shopee é configurada na integração já conectada no ERP da Olist. Com a sincronização automática, os pedidos do canal entram no ERP, e você define como frete, nome, endereço e valores são tratados nessa entrada.</p>
+<p>Em <strong>Fulfillment</strong>, você também importa pedidos de fulfillment e os identifica com um marcador, depois de vincular um depósito exclusivo.</p>
+<h2>Pré-requisitos</h2>
+<ul>
+<li>A integração da Shopee precisa estar conectada. Se houver mais de um card, use o card da integração que você vai configurar.</li>
+</ul>
+<h2>Importante</h2>
+<ul>
+<li>Não há botão para importar agora, importar por planilha ou importar pedidos antigos. Os pedidos entram pela sincronização automática da integração.</li>
+<li>Nenhum campo desta tela é obrigatório.</li>
+</ul>
+<h2>Instruções</h2>
+<h3>Pela sincronização automática</h3>
+<ol>
+<li>
+<p>Acesse <strong>Início &gt; Integrações</strong>.</p>
+</li>
+<li>
+<p>No card da integração Shopee conectada, clique em <strong>gerenciar</strong>.</p>
+</li>
+<li>
+<p>Abra a aba <strong>Pedidos</strong> e clique em <strong>Fluxo de Pedidos</strong>.</p>
+</li>
+<li>
+<p>Habilite <strong>Sincronização automática de pedidos</strong> e ajuste, se quiser, as regras de frete, nome, endereço e valores.</p>
+<p><img src="screenshots/2.png" alt="Fluxo de Pedidos com a sincronização automática e as regras dos pedidos importados" /></p>
+</li>
+</ol>
+<h4>Frete, nome e endereço</h4>
+<ul>
+<li><strong>Importar valor do frete nos pedidos</strong></li>
+<li><strong>Formatar nome dos contatos no recebimento dos pedidos</strong></li>
+<li><strong>Utiliza Interpretador de endereços não estruturados para tratar os endereços</strong></li>
+<li><strong>Completar endereço do cliente a partir do CEP na importação de pedidos</strong>: escolha <strong>Não</strong>, <strong>Apenas se bairro não está informado</strong> ou <strong>Sempre</strong>. O ERP consulta o CEP nos Correios.</li>
+</ul>
+<h4>Valores do pedido</h4>
+<ul>
+<li><strong>Importar moedas como desconto no pedido de venda</strong></li>
+<li><strong>Importar taxa de cartão de crédito como outras despesas</strong></li>
+<li><strong>Defina como processar valores diferentes entre nota fiscal e pagamento integrado</strong>: escolha <strong>Utilizar valor de pagamento integrado enviado pelo canal de venda (Recomendado)</strong> ou <strong>Considerar pagamento como 'Não integrado'</strong>.</li>
+</ul>
+<ol start="5">
+<li>
+<p>Ainda em <strong>Pedidos</strong>, abra <strong>Dados Fiscais</strong>.</p>
+</li>
+<li>
+<p>Em <strong>Bairro alternativo para emissão da nota fiscal</strong>, informe o bairro padrão usado quando a Shopee não envia o bairro.</p>
+</li>
+<li>
+<p>Em <strong>Natureza de operação para venda</strong>, escolha a natureza dos pedidos importados, entre as naturezas já cadastradas na conta.</p>
+</li>
+<li>
+<p>Se quiser outra natureza para contribuintes do ICMS, habilite <strong>Definir natureza de operação diferente para destinatários contribuintes do ICMS</strong> e selecione <strong>Natureza de operação de venda para destinatários contribuintes do ICMS</strong>.</p>
+<p><img src="screenshots/4.png" alt="Dados Fiscais com bairro alternativo e natureza para contribuintes do ICMS" /></p>
+</li>
+<li>
+<p>Clique em <strong>Salvar</strong>. A integração fica com as regras de recebimento dos pedidos da Shopee.</p>
+</li>
+</ol>
+<h3>Pelos pedidos de Fulfillment</h3>
+<p>Cadastre antes um depósito exclusivo para fulfillment no ERP. Só então selecione-o em <strong>Depósito do Fulfillment</strong>.</p>
+<ol>
+<li>
+<p>Acesse <strong>Início &gt; Integrações</strong>.</p>
+</li>
+<li>
+<p>No card da integração Shopee conectada, clique em <strong>gerenciar</strong>.</p>
+</li>
+<li>
+<p>Abra a aba <strong>Fulfillment</strong> e clique em <strong>Configurações do Fulfillment</strong>.</p>
+</li>
+<li>
+<p>Habilite <strong>Importar pedidos do Fulfillment</strong>. Os pedidos de fulfillment passam a ser importados e identificados com um marcador.</p>
+<p><img src="screenshots/1.png" alt="Configurações do Fulfillment com Importar pedidos do Fulfillment" /></p>
+</li>
+<li>
+<p>Em <strong>Depósito do Fulfillment</strong>, selecione o depósito exclusivo já cadastrado. Se ele ainda não existir, acesse o link <strong>Criar depósito</strong>, cadastre o depósito e depois selecione-o na lista.</p>
+<p><img src="screenshots/3.png" alt="Depósito do Fulfillment e o link Criar depósito" /></p>
+</li>
+<li>
+<p>Em <strong>Lançamento de estoque para saídas de pedidos Fulfillment</strong>, escolha uma opção:</p>
+</li>
+</ol>
+<ul>
+<li><strong>Usar configuração padrão da conta</strong></li>
+<li><strong>Manual</strong></li>
+<li><strong>Automático ao autorizar a nota fiscal</strong></li>
+<li><strong>Automático ao salvar a nota fiscal</strong></li>
+<li><strong>Automático ao salvar o pedido</strong></li>
+<li><strong>Automático ao marcar pedido como enviado</strong></li>
+</ul>
+<ol start="7">
+<li>Se a reserva de estoque estiver habilitada, não use o lançamento automático ao salvar o pedido. Isso invalida a reserva.</li>
+<li>Clique em <strong>Salvar</strong>. Os pedidos de fulfillment passam a ser importados, identificados com um marcador e vinculados ao depósito escolhido.</li>
+</ol>
+<h2>Resultado</h2>
+<p>A integração recebe os pedidos da Shopee pela sincronização automática, com as regras de frete, nome, endereço, valores, bairro e natureza que você gravou. Com a importação de fulfillment habilitada, esses pedidos entram identificados com um marcador e ligados ao depósito exclusivo.</p>
+<h2>Informações adicionais</h2>
+<h3>A tela usa o termo Fulfillment</h3>
+<p>A configuração fala em Fulfillment, não em Shopee Full.</p>
+</article>
+</body>
+</html>
