@@ -1,93 +1,24 @@
 # Filtrar o dashboard de Finanças por período
 
-No Dashboard de finanças (**Início > Dashboard**, aba **Finanças**), você consulta a situação financeira e filtra por período somente depois de abrir o detalhe de **Fluxo de caixa** ou de **Contas a receber e a pagar**. O filtro oferece **do mês**, **até o mes** ou **do intervalo**.
-
-Os cards resumidos não têm esse seletor. **Visão geral** e **Saldo atual de contas** mostram a posição atual. O card **Contas a receber e a pagar** usa faixas fixas em relação a hoje.
+No Dashboard de finanças, em **Início > Dashboard**, aba **Finanças**, você consulta a visão geral sem escolher período: saldo atual, contas a pagar, contas a receber, contas vencendo hoje e a conta com maior saldo. Para outro recorte, filtre os detalhes de **Fluxo de caixa** e de **Contas a receber e a pagar** pelos modos **do mês**, **até o mes** e **do intervalo**.
 
 ## Importante
-- No **Fluxo de caixa**, um intervalo anterior à data atual não é mantido. O aviso **Limite atingido** informa que o período deve ser maior do que a data atual e que a data da consulta é ajustada.
-- A data final do período precisa ser igual ou posterior à data inicial.
-- As contas a pagar e a receber do período escolhido só aparecem quando a data inicial é informada.
+- Nenhum card da visão geral tem seletor de período. O filtro só aparece depois de **expandir detalhes**.
+- A **Visão geral** e o **Saldo atual de contas** não aceitam mês nem intervalo. **Contas vencendo hoje** é o número do dia atual.
+- Na visão geral, **Fluxo de caixa** mostra **Saldo Atual**, **30 dias**, **60 dias** e **90 dias**.
+- Na visão geral, **Contas a receber e a pagar** permanece na janela **+30 dias atrás**, **30 dias atrás**, **15 dias atrás**, **7 dias atrás**, **Hoje**, **7 dias**, **15 dias**, **30 dias** e **+30 dias**, mesmo depois de você aplicar um período nos detalhes.
+- Não há cards separados de contas a pagar e de contas a receber. O período fica no card **Contas a receber e a pagar**.
 
 ## Instruções
-### Filtrar o Fluxo de caixa
-
-1. Acesse **Início > Dashboard** e selecione a aba **Finanças**.
-2. No card **Fluxo de caixa**, clique em **expandir detalhes**.
-3. Clique no período ao lado de **atualizado agora**. Na abertura, o rótulo é **do mês**.
-
-   ![Detalhe de Fluxo de caixa com o controle de período ao lado de atualizado agora](screenshots/2.png)
-
-4. Escolha **do mês**, **até o mes** ou **do intervalo**.
- - **do mês**: o mês aparece no formato MM/AAAA.
- - **até o mes**: o mês aparece no formato MM/AAAA.
- - **do intervalo**: preencha **De** e **Até** no formato DD/MM/AAAA. Os campos não são obrigatórios.
-
-   ![Período do Fluxo de caixa no modo do mês](screenshots/3.png)
-
-   ![Período do Fluxo de caixa no modo até o mes](screenshots/4.png)
-
-   ![Período do Fluxo de caixa no modo do intervalo](screenshots/5.png)
-
-   ![Intervalo do Fluxo de caixa preenchido em De e Até](screenshots/6.png)
-
-5. Clique em **Aplicar**. O gráfico de receitas e despesas é recalculado e o rótulo do período passa a mostrar a escolha. Um intervalo anterior à data atual exibe o aviso **Limite atingido** e a consulta é ajustada.
-
-   ![Fluxo de caixa com até o mes aplicado](screenshots/15.png)
-
-   ![Aviso Limite atingido no Fluxo de caixa](screenshots/7.png)
-
-   ![Fluxo de caixa com o período ajustado](screenshots/8.png)
-
-### Filtrar Contas a receber e a pagar
-
-1. Acesse **Início > Dashboard** e selecione a aba **Finanças**.
-2. No card **Contas a receber e a pagar**, clique em **expandir detalhes**.
-3. Clique no período ao lado de **atualizado agora**. Na abertura, o rótulo é **do mês**. Se não houver lançamentos, os totais aparecem zerados, com a mensagem **Sem dados para essa combinação de filtros** e os links **acessar relatório**.
-
-   ![Detalhe de Contas a receber e a pagar](screenshots/9.png)
-
-4. Escolha **do mês**, **até o mes** ou **do intervalo**.
- - **do mês**: o mês aparece no formato MM/AAAA.
- - **até o mes**: o mês aparece no formato MM/AAAA.
- - **do intervalo**: preencha **De** e **Até** no formato DD/MM/AAAA. Os campos não são obrigatórios.
-
-   ![Período de Contas a receber e a pagar no modo do mês](screenshots/10.png)
-
-   ![Período de Contas a receber e a pagar no modo até o mes](screenshots/11.png)
-
-   ![Período de Contas a receber e a pagar no modo do intervalo](screenshots/12.png)
-
-   ![Intervalo de Contas a receber e a pagar preenchido em De e Até](screenshots/13.png)
-
-5. Clique em **Aplicar**. O gráfico e os totais de contas a receber e a pagar passam a refletir o período, e o rótulo ao lado de **atualizado agora** mostra a escolha.
-
-   ![Contas a receber e a pagar com o período aplicado](screenshots/14.png)
-
-## Resultado
-O controle ao lado de **atualizado agora** mostra o período aplicado, como **do mês**, **até o mes**, o nome do mês ou o intervalo. O gráfico do detalhe é recalculado para esse período.
+1. Acesse **Início > Dashboard**.
+2. Selecione a aba **Finanças**.
+3. No card **Fluxo de caixa** ou no card **Contas a receber e a pagar**, clique em **expandir detalhes**.
+4. Clique no período exibido nos detalhes.
+5. Escolha **do mês**, **até o mes** ou **do intervalo**.
+6. Em **do mês** ou **até o mes**, confira o mês exibido, no formato mm/aaaa. Em **do intervalo**, informe **De** e **Até** no formato dd/mm/aaaa. Os campos podem exibir datas sugeridas. O mês, **De** e **Até** não são obrigatórios.
+7. Clique em **Aplicar**. O período passa a exibir o modo escolhido, como **do mês** ou **até o mes**, e o gráfico de detalhes é atualizado. No **Fluxo de caixa**, com **do mês**, as semanas do gráfico vão do dia atual até o fim do mês. Em **Contas a receber e a pagar**, com **do mês** ou **até o mes**, as semanas cobrem do dia 1 ao último dia do mês escolhido.
 
 ## Informações adicionais
-### Os cards resumidos mostram a posição atual
+### Receitas pode ficar sem dados
 
-Na **Visão geral**, você consulta **Contas vencendo hoje** e os totais atuais. Em **Saldo atual de contas**, você consulta o saldo atual e pode usar o link **acessar caixa**.
-
-No card resumido **Contas a receber e a pagar**, as faixas são relativas a **Hoje**:
-
-- + 30 dias atrás
-- 30 dias atrás
-- 15 dias atrás
-- 7 dias atrás
-- Hoje
-- 7 dias
-- 15 dias
-- 30 dias
-- + 30 dias
-
-O filtro por mês ou intervalo só existe em **expandir detalhes**.
-
-![Dashboard de finanças com faixas relativas a Hoje e sem seletor de período nos cards resumidos](screenshots/1.png)
-
-### O último período do Fluxo de caixa permanece na mesma visita
-
-Ao reabrir **Fluxo de caixa** na mesma visita, o último período aplicado continua selecionado.
+No **Fluxo de caixa**, **Receitas** pode exibir a mensagem **Sem dados para essa combinação de filtros, tente outra**.
