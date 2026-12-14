@@ -1,57 +1,56 @@
 # Atualizar custos de produtos em massa pela API
 
+Para atualizar custos de produtos em massa, inclua os registros de custo pela API v3 do ERP da Olist. Você pode incluir custos de produtos distintos em uma chamada ou incluir o mesmo custo em todas as variações de um produto.
+
 ## Pré-requisitos
-- Token da conta para autenticar as chamadas em HTTP Bearer.
-- Identificador numérico (**idProduto**) dos produtos já cadastrados.
+- Autenticação Bearer (HTTP Bearer) nas chamadas.
+- Identificador do produto (**idProduto**).
+- Preço de custo (**precoCusto**) e custo médio (**custoMedio**) do lançamento.
+
+Para incluir custos pela API, é preciso a mesma permissão usada para custos do produto. Se você não tiver esse acesso, peça ao administrador da conta.
 
 ## Importante
-- Essas operações usam caminhos próprios de custo, separados da atualização de produto, kit, fabricado ou variação.
+- Não compartilhe o **Token** com terceiros: isso dá acesso aos dados da conta pela API. Consulte as políticas e os termos desses terceiros antes de enviar informações ou compartilhar o token.
 
 ## Instruções
-Confirme o token da conta antes das chamadas.
-
-1. Acesse **Configurações > Configurações ERP**.
-
-   ![Lista de Configurações ERP com Token API em Outras configurações](screenshots/33.png)
-
-2. Na seção **Outras configurações**, abra **Token API**.
-
-   ![Tela Token API com o campo Token e o botão Gerar Token API](screenshots/34.png)
-
-3. Leia o campo **Token** para autenticar as chamadas.
-4. Se o campo **Token** estiver vazio, clique em **Gerar Token API**.
-
 ### Incluir custos de produtos distintos
 
-Esta chamada inclui o custo de produtos diferentes de uma só vez.
-
-1. Autentique a chamada enviando o token da conta como HTTP Bearer (bearerAuth).
-2. Na chamada **POST /produtos/custos**, informe os campos abaixo.
+1. Acesse **Configurações > Configurações ERP > Geral > Token API**.
+2. Acesse **Ajuda > Central de Suporte**.
+3. Abra o artigo **Aplicativos API V3 - Configurações e Utilização**.
+4. Acesse o link **documentação**.
+5. Localize a operação **POST /produtos/custos**.
+6. Preencha o corpo com um array JSON no modelo **IncluirCustosProdutosRequestModel**, usando um item para cada produto.
 
 #### Campos obrigatórios
 
-- **idProduto**: inteiro do produto, por exemplo 501
-- **precoCusto**: número do preço de custo, por exemplo 15.90
-- **custoMedio**: número do custo médio, por exemplo 14.20
+- **idProduto**: identificador inteiro do produto. Exemplo: 501.
+- **precoCusto**: preço de custo, número decimal. Exemplo: 12.50.
+- **custoMedio**: custo médio, número decimal. Exemplo: 11.80.
 
 #### Campos opcionais
 
-- **data**
-- **saldoAtual**: número do saldo atual, por exemplo 10
-- **saldoAnterior**: número do saldo anterior, por exemplo 8
-- **impostosRecuperaveis**: número de impostos recuperáveis, por exemplo 1.50
-- **precoVenda**: número do preço de venda, por exemplo 29.90
+- **data**: data do custo. Exemplo: 2026-10-27.
+- **saldoAtual**: saldo atual do custo, número decimal. Exemplo: 10.
+- **saldoAnterior**: saldo anterior do custo, número decimal. Exemplo: 8.
+- **impostosRecuperaveis**: impostos recuperáveis, número decimal. Exemplo: 1.20.
+- **precoVenda**: preço de venda, número decimal. Exemplo: 29.90.
 
-3. Envie a chamada. A resposta documentada é 201 Created.
+7. Envie **POST /produtos/custos** com autenticação Bearer. A resposta de sucesso é 201.
 
-### Incluir custo em todas as variações
+### Incluir o mesmo custo em todas as variações
 
-Esta chamada lança o mesmo preço de custo e o mesmo custo médio em todas as variações de um produto.
+1. Acesse **Configurações > Configurações ERP > Geral > Token API**.
+2. Acesse **Ajuda > Central de Suporte**.
+3. Abra o artigo **Aplicativos API V3 - Configurações e Utilização**.
+4. Acesse o link **documentação**.
+5. Localize a operação **POST /produtos/{idProduto}/variacoes/custos**.
+6. Substitua **idProduto** no caminho pelo identificador do produto.
+7. Preencha o corpo com um objeto JSON no modelo **IncluirVariacoesCustoEmLoteRequestModel**, e não com um array.
+   - **precoCusto**: preço de custo, número decimal, obrigatório. Exemplo: 12.50.
+   - **custoMedio**: custo médio, número decimal, obrigatório. Exemplo: 11.80.
+8. Envie **POST /produtos/{idProduto}/variacoes/custos** com autenticação Bearer. A resposta de sucesso é 201.
 
-1. Autentique a chamada enviando o token da conta como HTTP Bearer (bearerAuth).
-2. Monte **POST /produtos/{idProduto}/variacoes/custos** e substitua **idProduto** pelo identificador inteiro do produto, por exemplo 501.
-3. Informe **precoCusto** e **custoMedio**. Os dois são obrigatórios e numéricos, por exemplo 15.90 e 14.20.
-4. Envie a chamada. A resposta documentada é 201 Created.
-
-## Resultado
-A inclusão de custos de produtos distintos e a inclusão do mesmo custo em todas as variações respondem 201 Created.
+## Informações adicionais
+- A atualização do produto não usa os modelos de custo.
+- O preço do produto fica na rota **PUT /produtos/{idProduto}/preco**.
