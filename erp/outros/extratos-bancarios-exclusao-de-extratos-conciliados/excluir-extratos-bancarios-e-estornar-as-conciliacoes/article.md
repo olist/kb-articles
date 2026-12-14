@@ -1,36 +1,24 @@
 # Excluir extratos bancários e estornar as conciliações
 
 ## Importante
-- A exclusão do extrato só ocorre se todos os itens conciliados puderem ser estornados.
-- Extratos fora do período de consulta permitido pelo plano não podem ser estornados.
+- A exclusão parte da listagem. No extrato aberto não há ação para excluir o extrato.
+- Com **Estornar as conciliações antes de excluir** ativado, o extrato é mantido se algum lançamento conciliado não puder ser estornado, como os de período fechado.
 
 ## Instruções
-1. Acesse **Finanças > Extratos Bancários**. A listagem mostra **Data**, **Arquivo**, **Conta financeira** e **Conciliados/Total**.
+1. Acesse **Finanças > Extratos Bancários**.
+2. Marque um ou mais extratos na listagem.
 
-   ![Listagem de extratos bancários](screenshots/1.png)
+   ![Listagem com extrato selecionado e o botão Excluir extratos](screenshots/1.png)
 
-2. Localize o extrato pela busca por nome ou pelo controle por período.
+3. Clique em **Excluir extratos** na barra inferior.
+4. Leia a quantidade de itens conciliados, se a confirmação informar esse total. Ative **Estornar as conciliações antes de excluir** se quiser estornar essas conciliações junto com a exclusão. Com a opção ativada, os lançamentos no Caixa e as baixas em Contas a pagar e a receber feitos a partir do extrato serão estornados, exceto os de períodos fechados.
 
-3. Marque um ou mais extratos. A barra inferior mostra a quantidade marcada e o botão **Excluir extratos**.
+   ![Confirmação de exclusão com itens conciliados e a opção de estorno](screenshots/2.png)
 
-   ![Extrato marcado com o botão Excluir extratos](screenshots/2.png)
+5. Leia a pergunta **Confirma a exclusão dos extratos selecionados?** se nenhum item estiver conciliado. Nesse caso, a confirmação não mostra quantidade de conciliados nem **Estornar as conciliações antes de excluir**.
+6. Confira a tabela dos extratos selecionados: **Data**, **Arquivo**, **Conta financeira** e **Conciliados**.
+7. Clique em **confirmar** para concluir a exclusão.
 
-4. Clique em **Excluir extratos**.
-
-5. Leia **Confirma a exclusão dos extratos selecionados?** e o aviso com o total de itens conciliados, quando algum extrato marcado tiver o primeiro número de **Conciliados/Total** maior que zero. O interruptor **Estornar as conciliações antes de excluir** vem desligado.
-
-   ![Confirmação com item conciliado e o interruptor desligado](screenshots/3.png)
-
-6. Confira na tabela **Data**, **Arquivo**, **Conta financeira** e **Conciliados** de cada extrato marcado, quando houver itens conciliados. O aviso informa o total de itens conciliados, não a quantidade de extratos.
-
-   ![Confirmação com dois extratos e um item conciliado](screenshots/6.png)
-
-7. Ative **Estornar as conciliações antes de excluir** se o interruptor aparecer e você quiser estornar as conciliações antes de excluir. Ao ativar, os lançamentos no Caixa e as baixas em Contas a pagar e a receber feitos a partir do extrato serão estornados, exceto os de períodos fechados. Deixe o interruptor desligado para excluir sem estornar.
-
-   ![Estornar as conciliações antes de excluir ligado](screenshots/4.png)
-
-8. Confira **Confirma a exclusão dos extratos selecionados?** e a tabela com **Conciliados** em 0, quando não houver itens conciliados. O aviso e o interruptor não aparecem.
-
-   ![Confirmação de exclusão sem itens conciliados](screenshots/5.png)
-
-9. Clique em **Confirmar**.
+## Informações adicionais
+- O total de itens conciliados conta só o que gerou movimentação, como lançamentos no Caixa ou vínculos com contas a pagar e a receber. Itens ignorados não entram nessa conta.
+- Na listagem, a coluna **Conciliados/Total** mostra se o extrato tem itens conciliados. A confirmação com estorno aparece quando ao menos um extrato selecionado tem conciliados.
